@@ -42,12 +42,18 @@ updates:
     directory: "/docker"
     schedule:
       interval: weekly
+    # Production Dockerfiles pin exact linux/amd64 digests synchronized with
+    # security/release-inputs.json; Dependabot proposes multi-arch manifest-list
+    # digests and unsupported Python/CUDA minors without updating release-inputs.
+    open-pull-requests-limit: 0
     groups:
       production-images:
         patterns: ["*"]
     ignore:
-      # docker/Dockerfile.gpu and docker/Dockerfile.dev.gpu are pinned to
-      # environments/torch-2.6-cu124 (CUDA 12.4).
+      - dependency-name: "python"
+        update-types:
+          - "version-update:semver-major"
+          - "version-update:semver-minor"
       - dependency-name: "nvidia/cuda"
         update-types:
           - "version-update:semver-major"
