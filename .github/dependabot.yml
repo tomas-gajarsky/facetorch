@@ -15,6 +15,28 @@ updates:
     groups:
       python-dependencies:
         patterns: ["*"]
+    ignore:
+      # Compatibility matrix bounds are governed by facetorch/models/compatibility.json
+      # and require full CPU/CUDA cohort qualification before widening.
+      - dependency-name: "torch"
+      - dependency-name: "torchvision"
+      - dependency-name: "omegaconf"
+
+  - package-ecosystem: uv
+    directories:
+      - "/"
+      - "/environments/*"
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 0
+    groups:
+      uv-security-updates:
+        applies-to: security-updates
+        patterns: ["*"]
+    ignore:
+      - dependency-name: "torch"
+      - dependency-name: "torchvision"
+      - dependency-name: "omegaconf"
 
   - package-ecosystem: docker
     directory: "/docker"
@@ -23,3 +45,10 @@ updates:
     groups:
       production-images:
         patterns: ["*"]
+    ignore:
+      # docker/Dockerfile.gpu and docker/Dockerfile.dev.gpu are pinned to
+      # environments/torch-2.6-cu124 (CUDA 12.4).
+      - dependency-name: "nvidia/cuda"
+        update-types:
+          - "version-update:semver-major"
+          - "version-update:semver-minor"
