@@ -1,0 +1,1289 @@
+{
+  "schema_version": 1,
+  "status": "approved",
+  "approved_on": "2026-12-31",
+  "review_owner": "founder",
+  "authorization": "The owner approved the 90-day renewal of retained Torch 2.6-2.12 and setuptools 81.0.0 advisory exceptions plus bounded exceptions for unpatched Pillow 13.0.0 and setuptools 81.0.0 in this conversation.",
+  "authorization_quote": "Yeah, that sounds good and I would also do as you recommended. So you can go forward with that.",
+  "expires_on": "2027-03-31",
+  "decision_record": "docs/v1-risk-treatment-proposal.md",
+  "approved_proposal": {
+    "path": "security/v1-proposed-advisory-exceptions-2026-12-31.json",
+    "sha256": "56e63baf6e697808fe5f03c982346993029f06879d2c4ac63748d44f57961447"
+  },
+  "reviewed_commit": "24e7718a0e8d0c3759ece6196a56e484a812f95d",
+  "previous_policy_sha256": "fc9cbf4116362676a9b863e4e13e5d6fc5a7857275e61182fd022c9a363b6996",
+  "previous_exception_count": 9,
+  "new_advisory_count": 20,
+  "new_exact_profile_version_records": 98,
+  "preserves_previous_records": true,
+  "conditions": [
+    "Retain Torch 2.6 through 2.13 and recommend the qualified Torch 2.13 pair for new installations.",
+    "Use affected runtimes only with trusted model programs and metadata; never treat weights_only or artifact hashes as a sandbox for adversarial model uploads.",
+    "Keep built-in hash verification enabled, default model compilation disabled, and PIL.ImageMath unused in production code.",
+    "Custom models, compiler options and application-selected files require their own qualification and trust controls.",
+    "Review upstream patches (especially Pillow CVE-2026-137940) and advisory corrections before expiry; no automatic renewal."
+  ],
+  "authorization_excludes": [
+    "model publication",
+    "image publication",
+    "package publication",
+    "GA release"
+  ],
+  "approved_scopes": [
+    {
+      "vulnerability_id": "CVE-2025-2999",
+      "package": "torch",
+      "aliases": [
+        "GHSA-vgrw-7cvw-pwgx"
+      ],
+      "profile": "torch-2.7-cpu",
+      "version": "2.7.1+cpu",
+      "lock_path": "environments/torch-2.7-cpu/uv.lock",
+      "lock_sha256": "3c0162272be688c64280ef255419424e000d2b4ebb792b023e4aed26986297b6",
+      "audit_inventory_sha256": "206ede9208e654ebc51cb432d5fa8c5117590cc440d887c70ad256e09f9b80cf"
+    },
+    {
+      "vulnerability_id": "CVE-2025-2999",
+      "package": "torch",
+      "aliases": [
+        "GHSA-vgrw-7cvw-pwgx"
+      ],
+      "profile": "torch-2.8-cpu",
+      "version": "2.8.0+cpu",
+      "lock_path": "environments/torch-2.8-cpu/uv.lock",
+      "lock_sha256": "b2a88b3299673b21cd021ea86642d820ce63f045b4245a483362ffbcdaa8dda3",
+      "audit_inventory_sha256": "be05486d99cb21bf18877ba496aa320c54a64b296a724cc6619471366628bcc0"
+    },
+    {
+      "vulnerability_id": "CVE-2025-2999",
+      "package": "torch",
+      "aliases": [
+        "GHSA-vgrw-7cvw-pwgx"
+      ],
+      "profile": "torch-2.7-cu126",
+      "version": "2.7.1+cu126",
+      "lock_path": "environments/torch-2.7-cu126/uv.lock",
+      "lock_sha256": "18709190b3d7b816a4343c2e33028bdce8b8bf2024b44566ae6f77873abaad3d",
+      "audit_inventory_sha256": "d76f2c236430c5f877118aa3a147d07ce4ec8a8086e74c68e4875f2fd4a25e8c"
+    },
+    {
+      "vulnerability_id": "CVE-2025-2999",
+      "package": "torch",
+      "aliases": [
+        "GHSA-vgrw-7cvw-pwgx"
+      ],
+      "profile": "torch-2.8-cu126",
+      "version": "2.8.0+cu126",
+      "lock_path": "environments/torch-2.8-cu126/uv.lock",
+      "lock_sha256": "4efe3682a9c2b972b8ef865e6afabbe28ee8fe520c94c6b56b85d2ee83f01dfc",
+      "audit_inventory_sha256": "9be0941ea8421fc14993878e657a04af13a8af7bd624e79fa258afaeaa98c54d"
+    },
+    {
+      "vulnerability_id": "CVE-2025-3001",
+      "package": "torch",
+      "aliases": [
+        "GHSA-qfhq-4f3w-5fph"
+      ],
+      "profile": "torch-2.7-cpu",
+      "version": "2.7.1+cpu",
+      "lock_path": "environments/torch-2.7-cpu/uv.lock",
+      "lock_sha256": "3c0162272be688c64280ef255419424e000d2b4ebb792b023e4aed26986297b6",
+      "audit_inventory_sha256": "206ede9208e654ebc51cb432d5fa8c5117590cc440d887c70ad256e09f9b80cf"
+    },
+    {
+      "vulnerability_id": "CVE-2025-3001",
+      "package": "torch",
+      "aliases": [
+        "GHSA-qfhq-4f3w-5fph"
+      ],
+      "profile": "torch-2.8-cpu",
+      "version": "2.8.0+cpu",
+      "lock_path": "environments/torch-2.8-cpu/uv.lock",
+      "lock_sha256": "b2a88b3299673b21cd021ea86642d820ce63f045b4245a483362ffbcdaa8dda3",
+      "audit_inventory_sha256": "be05486d99cb21bf18877ba496aa320c54a64b296a724cc6619471366628bcc0"
+    },
+    {
+      "vulnerability_id": "CVE-2025-3001",
+      "package": "torch",
+      "aliases": [
+        "GHSA-qfhq-4f3w-5fph"
+      ],
+      "profile": "torch-2.9-cpu",
+      "version": "2.9.1+cpu",
+      "lock_path": "environments/torch-2.9-cpu/uv.lock",
+      "lock_sha256": "9a97dfc7f85160de309bbeafa3a9a29b1c727d3d494fcff5e5d37d1c52dc3a24",
+      "audit_inventory_sha256": "90b3c5a25c48e3eff93a5e008796041dd8ce8e161527b418a9c3b1889df4fe87"
+    },
+    {
+      "vulnerability_id": "CVE-2025-3001",
+      "package": "torch",
+      "aliases": [
+        "GHSA-qfhq-4f3w-5fph"
+      ],
+      "profile": "torch-2.7-cu126",
+      "version": "2.7.1+cu126",
+      "lock_path": "environments/torch-2.7-cu126/uv.lock",
+      "lock_sha256": "18709190b3d7b816a4343c2e33028bdce8b8bf2024b44566ae6f77873abaad3d",
+      "audit_inventory_sha256": "d76f2c236430c5f877118aa3a147d07ce4ec8a8086e74c68e4875f2fd4a25e8c"
+    },
+    {
+      "vulnerability_id": "CVE-2025-3001",
+      "package": "torch",
+      "aliases": [
+        "GHSA-qfhq-4f3w-5fph"
+      ],
+      "profile": "torch-2.8-cu126",
+      "version": "2.8.0+cu126",
+      "lock_path": "environments/torch-2.8-cu126/uv.lock",
+      "lock_sha256": "4efe3682a9c2b972b8ef865e6afabbe28ee8fe520c94c6b56b85d2ee83f01dfc",
+      "audit_inventory_sha256": "9be0941ea8421fc14993878e657a04af13a8af7bd624e79fa258afaeaa98c54d"
+    },
+    {
+      "vulnerability_id": "CVE-2025-3001",
+      "package": "torch",
+      "aliases": [
+        "GHSA-qfhq-4f3w-5fph"
+      ],
+      "profile": "torch-2.9-cu130",
+      "version": "2.9.1+cu130",
+      "lock_path": "environments/torch-2.9-cu130/uv.lock",
+      "lock_sha256": "50b446751c101e25deea87f1f3bf4e94043924586c03e31442af0a94bba445f0",
+      "audit_inventory_sha256": "6d01647e2292d6cae9bc2583f9c804555fcd0a5abc485001e2fefdec808bf81f"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-194",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-3000",
+        "CVE-2025-3000",
+        "GHSA-rrmf-rvhw-rf47"
+      ],
+      "profile": "torch-2.7-cpu",
+      "version": "2.7.1+cpu",
+      "lock_path": "environments/torch-2.7-cpu/uv.lock",
+      "lock_sha256": "3c0162272be688c64280ef255419424e000d2b4ebb792b023e4aed26986297b6",
+      "audit_inventory_sha256": "206ede9208e654ebc51cb432d5fa8c5117590cc440d887c70ad256e09f9b80cf"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-194",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-3000",
+        "CVE-2025-3000",
+        "GHSA-rrmf-rvhw-rf47"
+      ],
+      "profile": "torch-2.8-cpu",
+      "version": "2.8.0+cpu",
+      "lock_path": "environments/torch-2.8-cpu/uv.lock",
+      "lock_sha256": "b2a88b3299673b21cd021ea86642d820ce63f045b4245a483362ffbcdaa8dda3",
+      "audit_inventory_sha256": "be05486d99cb21bf18877ba496aa320c54a64b296a724cc6619471366628bcc0"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-194",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-3000",
+        "CVE-2025-3000",
+        "GHSA-rrmf-rvhw-rf47"
+      ],
+      "profile": "torch-2.9-cpu",
+      "version": "2.9.1+cpu",
+      "lock_path": "environments/torch-2.9-cpu/uv.lock",
+      "lock_sha256": "9a97dfc7f85160de309bbeafa3a9a29b1c727d3d494fcff5e5d37d1c52dc3a24",
+      "audit_inventory_sha256": "90b3c5a25c48e3eff93a5e008796041dd8ce8e161527b418a9c3b1889df4fe87"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-194",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-3000",
+        "CVE-2025-3000",
+        "GHSA-rrmf-rvhw-rf47"
+      ],
+      "profile": "torch-2.10-cpu",
+      "version": "2.10.0+cpu",
+      "lock_path": "environments/torch-2.10-cpu/uv.lock",
+      "lock_sha256": "45f3ebe40dc1f63438ef3b65152a2b05d305335fe364fcd9789b0d1f7eaac6e8",
+      "audit_inventory_sha256": "819130e70d338aaeee5416fc0e5b864c150f762763cba83a3e2b10febe6180fb"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-194",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-3000",
+        "CVE-2025-3000",
+        "GHSA-rrmf-rvhw-rf47"
+      ],
+      "profile": "torch-2.12-cpu",
+      "version": "2.12.1+cpu",
+      "lock_path": "environments/torch-2.12-cpu/uv.lock",
+      "lock_sha256": "9d7d6a4353e668faf8e35986af13b2f84bd2ed2f04349cf499a3ddf48b969037",
+      "audit_inventory_sha256": "c43ae7252c6f85597bedff9239638eabea1373b102e1236b6fedf8a323f8a93a"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-194",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-3000",
+        "CVE-2025-3000",
+        "GHSA-rrmf-rvhw-rf47"
+      ],
+      "profile": "torch-2.7-cu126",
+      "version": "2.7.1+cu126",
+      "lock_path": "environments/torch-2.7-cu126/uv.lock",
+      "lock_sha256": "18709190b3d7b816a4343c2e33028bdce8b8bf2024b44566ae6f77873abaad3d",
+      "audit_inventory_sha256": "d76f2c236430c5f877118aa3a147d07ce4ec8a8086e74c68e4875f2fd4a25e8c"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-194",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-3000",
+        "CVE-2025-3000",
+        "GHSA-rrmf-rvhw-rf47"
+      ],
+      "profile": "torch-2.8-cu126",
+      "version": "2.8.0+cu126",
+      "lock_path": "environments/torch-2.8-cu126/uv.lock",
+      "lock_sha256": "4efe3682a9c2b972b8ef865e6afabbe28ee8fe520c94c6b56b85d2ee83f01dfc",
+      "audit_inventory_sha256": "9be0941ea8421fc14993878e657a04af13a8af7bd624e79fa258afaeaa98c54d"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-194",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-3000",
+        "CVE-2025-3000",
+        "GHSA-rrmf-rvhw-rf47"
+      ],
+      "profile": "torch-2.9-cu130",
+      "version": "2.9.1+cu130",
+      "lock_path": "environments/torch-2.9-cu130/uv.lock",
+      "lock_sha256": "50b446751c101e25deea87f1f3bf4e94043924586c03e31442af0a94bba445f0",
+      "audit_inventory_sha256": "6d01647e2292d6cae9bc2583f9c804555fcd0a5abc485001e2fefdec808bf81f"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-194",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-3000",
+        "CVE-2025-3000",
+        "GHSA-rrmf-rvhw-rf47"
+      ],
+      "profile": "torch-2.10-cu130",
+      "version": "2.10.0+cu130",
+      "lock_path": "environments/torch-2.10-cu130/uv.lock",
+      "lock_sha256": "d7243add305793179d5e017aa7ddda93de3a9b0e0658da4baf888c8e6b83176f",
+      "audit_inventory_sha256": "4e82172e2da118d45c3e40d2b58da5c2dcd14d8ae2582c891cca14ce9de51457"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-194",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-3000",
+        "CVE-2025-3000",
+        "GHSA-rrmf-rvhw-rf47"
+      ],
+      "profile": "torch-2.12-cu130",
+      "version": "2.12.1+cu130",
+      "lock_path": "environments/torch-2.12-cu130/uv.lock",
+      "lock_sha256": "08e60a41c3e06933a475bcbd58839273f37c8a63c99bc56d2fe5debd71aec390",
+      "audit_inventory_sha256": "fc1ae6ebb436eb2004b6b6e3e0d78355b1a3fabdb6953b355c062bbee7b63de7"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-198",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-46148",
+        "CVE-2025-46148"
+      ],
+      "profile": "torch-2.6-cpu",
+      "version": "2.6.0+cpu",
+      "lock_path": "environments/torch-2.6-cpu/uv.lock",
+      "lock_sha256": "29a92202bde3b95c89e949b2597b9224315de9b4e5aa48343117d835b3f3a845",
+      "audit_inventory_sha256": "4cb1e10e17f487b00600c550d0cc8ba0d58da1b188624a68b5be84a0442f20ad"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-198",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-46148",
+        "CVE-2025-46148"
+      ],
+      "profile": "torch-2.6-cu124",
+      "version": "2.6.0+cu124",
+      "lock_path": "environments/torch-2.6-cu124/uv.lock",
+      "lock_sha256": "46a127bf004833b97b44445111bc45c710da0892fae0f604c9e867b6a84780a0",
+      "audit_inventory_sha256": "39e88ce511b4cee23899e0890c708ba30884546c3eadef34765491f46ffffc9b"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-199",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-46149",
+        "CVE-2025-46149"
+      ],
+      "profile": "torch-2.6-cpu",
+      "version": "2.6.0+cpu",
+      "lock_path": "environments/torch-2.6-cpu/uv.lock",
+      "lock_sha256": "29a92202bde3b95c89e949b2597b9224315de9b4e5aa48343117d835b3f3a845",
+      "audit_inventory_sha256": "4cb1e10e17f487b00600c550d0cc8ba0d58da1b188624a68b5be84a0442f20ad"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-199",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-46149",
+        "CVE-2025-46149"
+      ],
+      "profile": "torch-2.6-cu124",
+      "version": "2.6.0+cu124",
+      "lock_path": "environments/torch-2.6-cu124/uv.lock",
+      "lock_sha256": "46a127bf004833b97b44445111bc45c710da0892fae0f604c9e867b6a84780a0",
+      "audit_inventory_sha256": "39e88ce511b4cee23899e0890c708ba30884546c3eadef34765491f46ffffc9b"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-200",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-46150",
+        "CVE-2025-46150"
+      ],
+      "profile": "torch-2.6-cpu",
+      "version": "2.6.0+cpu",
+      "lock_path": "environments/torch-2.6-cpu/uv.lock",
+      "lock_sha256": "29a92202bde3b95c89e949b2597b9224315de9b4e5aa48343117d835b3f3a845",
+      "audit_inventory_sha256": "4cb1e10e17f487b00600c550d0cc8ba0d58da1b188624a68b5be84a0442f20ad"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-200",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-46150",
+        "CVE-2025-46150"
+      ],
+      "profile": "torch-2.6-cu124",
+      "version": "2.6.0+cu124",
+      "lock_path": "environments/torch-2.6-cu124/uv.lock",
+      "lock_sha256": "46a127bf004833b97b44445111bc45c710da0892fae0f604c9e867b6a84780a0",
+      "audit_inventory_sha256": "39e88ce511b4cee23899e0890c708ba30884546c3eadef34765491f46ffffc9b"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-201",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-46152",
+        "CVE-2025-46152"
+      ],
+      "profile": "torch-2.6-cpu",
+      "version": "2.6.0+cpu",
+      "lock_path": "environments/torch-2.6-cpu/uv.lock",
+      "lock_sha256": "29a92202bde3b95c89e949b2597b9224315de9b4e5aa48343117d835b3f3a845",
+      "audit_inventory_sha256": "4cb1e10e17f487b00600c550d0cc8ba0d58da1b188624a68b5be84a0442f20ad"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-201",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-46152",
+        "CVE-2025-46152"
+      ],
+      "profile": "torch-2.6-cu124",
+      "version": "2.6.0+cu124",
+      "lock_path": "environments/torch-2.6-cu124/uv.lock",
+      "lock_sha256": "46a127bf004833b97b44445111bc45c710da0892fae0f604c9e867b6a84780a0",
+      "audit_inventory_sha256": "39e88ce511b4cee23899e0890c708ba30884546c3eadef34765491f46ffffc9b"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-202",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-46153",
+        "CVE-2025-46153"
+      ],
+      "profile": "torch-2.6-cpu",
+      "version": "2.6.0+cpu",
+      "lock_path": "environments/torch-2.6-cpu/uv.lock",
+      "lock_sha256": "29a92202bde3b95c89e949b2597b9224315de9b4e5aa48343117d835b3f3a845",
+      "audit_inventory_sha256": "4cb1e10e17f487b00600c550d0cc8ba0d58da1b188624a68b5be84a0442f20ad"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-202",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-46153",
+        "CVE-2025-46153"
+      ],
+      "profile": "torch-2.6-cu124",
+      "version": "2.6.0+cu124",
+      "lock_path": "environments/torch-2.6-cu124/uv.lock",
+      "lock_sha256": "46a127bf004833b97b44445111bc45c710da0892fae0f604c9e867b6a84780a0",
+      "audit_inventory_sha256": "39e88ce511b4cee23899e0890c708ba30884546c3eadef34765491f46ffffc9b"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-203",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-55551",
+        "CVE-2025-55551"
+      ],
+      "profile": "torch-2.6-cpu",
+      "version": "2.6.0+cpu",
+      "lock_path": "environments/torch-2.6-cpu/uv.lock",
+      "lock_sha256": "29a92202bde3b95c89e949b2597b9224315de9b4e5aa48343117d835b3f3a845",
+      "audit_inventory_sha256": "4cb1e10e17f487b00600c550d0cc8ba0d58da1b188624a68b5be84a0442f20ad"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-203",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-55551",
+        "CVE-2025-55551"
+      ],
+      "profile": "torch-2.7-cpu",
+      "version": "2.7.1+cpu",
+      "lock_path": "environments/torch-2.7-cpu/uv.lock",
+      "lock_sha256": "3c0162272be688c64280ef255419424e000d2b4ebb792b023e4aed26986297b6",
+      "audit_inventory_sha256": "206ede9208e654ebc51cb432d5fa8c5117590cc440d887c70ad256e09f9b80cf"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-203",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-55551",
+        "CVE-2025-55551"
+      ],
+      "profile": "torch-2.8-cpu",
+      "version": "2.8.0+cpu",
+      "lock_path": "environments/torch-2.8-cpu/uv.lock",
+      "lock_sha256": "b2a88b3299673b21cd021ea86642d820ce63f045b4245a483362ffbcdaa8dda3",
+      "audit_inventory_sha256": "be05486d99cb21bf18877ba496aa320c54a64b296a724cc6619471366628bcc0"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-203",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-55551",
+        "CVE-2025-55551"
+      ],
+      "profile": "torch-2.6-cu124",
+      "version": "2.6.0+cu124",
+      "lock_path": "environments/torch-2.6-cu124/uv.lock",
+      "lock_sha256": "46a127bf004833b97b44445111bc45c710da0892fae0f604c9e867b6a84780a0",
+      "audit_inventory_sha256": "39e88ce511b4cee23899e0890c708ba30884546c3eadef34765491f46ffffc9b"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-203",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-55551",
+        "CVE-2025-55551"
+      ],
+      "profile": "torch-2.7-cu126",
+      "version": "2.7.1+cu126",
+      "lock_path": "environments/torch-2.7-cu126/uv.lock",
+      "lock_sha256": "18709190b3d7b816a4343c2e33028bdce8b8bf2024b44566ae6f77873abaad3d",
+      "audit_inventory_sha256": "d76f2c236430c5f877118aa3a147d07ce4ec8a8086e74c68e4875f2fd4a25e8c"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-203",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-55551",
+        "CVE-2025-55551"
+      ],
+      "profile": "torch-2.8-cu126",
+      "version": "2.8.0+cu126",
+      "lock_path": "environments/torch-2.8-cu126/uv.lock",
+      "lock_sha256": "4efe3682a9c2b972b8ef865e6afabbe28ee8fe520c94c6b56b85d2ee83f01dfc",
+      "audit_inventory_sha256": "9be0941ea8421fc14993878e657a04af13a8af7bd624e79fa258afaeaa98c54d"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-204",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-55552",
+        "CVE-2025-55552"
+      ],
+      "profile": "torch-2.6-cpu",
+      "version": "2.6.0+cpu",
+      "lock_path": "environments/torch-2.6-cpu/uv.lock",
+      "lock_sha256": "29a92202bde3b95c89e949b2597b9224315de9b4e5aa48343117d835b3f3a845",
+      "audit_inventory_sha256": "4cb1e10e17f487b00600c550d0cc8ba0d58da1b188624a68b5be84a0442f20ad"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-204",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-55552",
+        "CVE-2025-55552"
+      ],
+      "profile": "torch-2.7-cpu",
+      "version": "2.7.1+cpu",
+      "lock_path": "environments/torch-2.7-cpu/uv.lock",
+      "lock_sha256": "3c0162272be688c64280ef255419424e000d2b4ebb792b023e4aed26986297b6",
+      "audit_inventory_sha256": "206ede9208e654ebc51cb432d5fa8c5117590cc440d887c70ad256e09f9b80cf"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-204",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-55552",
+        "CVE-2025-55552"
+      ],
+      "profile": "torch-2.8-cpu",
+      "version": "2.8.0+cpu",
+      "lock_path": "environments/torch-2.8-cpu/uv.lock",
+      "lock_sha256": "b2a88b3299673b21cd021ea86642d820ce63f045b4245a483362ffbcdaa8dda3",
+      "audit_inventory_sha256": "be05486d99cb21bf18877ba496aa320c54a64b296a724cc6619471366628bcc0"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-204",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-55552",
+        "CVE-2025-55552"
+      ],
+      "profile": "torch-2.6-cu124",
+      "version": "2.6.0+cu124",
+      "lock_path": "environments/torch-2.6-cu124/uv.lock",
+      "lock_sha256": "46a127bf004833b97b44445111bc45c710da0892fae0f604c9e867b6a84780a0",
+      "audit_inventory_sha256": "39e88ce511b4cee23899e0890c708ba30884546c3eadef34765491f46ffffc9b"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-204",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-55552",
+        "CVE-2025-55552"
+      ],
+      "profile": "torch-2.7-cu126",
+      "version": "2.7.1+cu126",
+      "lock_path": "environments/torch-2.7-cu126/uv.lock",
+      "lock_sha256": "18709190b3d7b816a4343c2e33028bdce8b8bf2024b44566ae6f77873abaad3d",
+      "audit_inventory_sha256": "d76f2c236430c5f877118aa3a147d07ce4ec8a8086e74c68e4875f2fd4a25e8c"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-204",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-55552",
+        "CVE-2025-55552"
+      ],
+      "profile": "torch-2.8-cu126",
+      "version": "2.8.0+cu126",
+      "lock_path": "environments/torch-2.8-cu126/uv.lock",
+      "lock_sha256": "4efe3682a9c2b972b8ef865e6afabbe28ee8fe520c94c6b56b85d2ee83f01dfc",
+      "audit_inventory_sha256": "9be0941ea8421fc14993878e657a04af13a8af7bd624e79fa258afaeaa98c54d"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-205",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-55553",
+        "CVE-2025-55553"
+      ],
+      "profile": "torch-2.6-cpu",
+      "version": "2.6.0+cpu",
+      "lock_path": "environments/torch-2.6-cpu/uv.lock",
+      "lock_sha256": "29a92202bde3b95c89e949b2597b9224315de9b4e5aa48343117d835b3f3a845",
+      "audit_inventory_sha256": "4cb1e10e17f487b00600c550d0cc8ba0d58da1b188624a68b5be84a0442f20ad"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-205",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-55553",
+        "CVE-2025-55553"
+      ],
+      "profile": "torch-2.6-cu124",
+      "version": "2.6.0+cu124",
+      "lock_path": "environments/torch-2.6-cu124/uv.lock",
+      "lock_sha256": "46a127bf004833b97b44445111bc45c710da0892fae0f604c9e867b6a84780a0",
+      "audit_inventory_sha256": "39e88ce511b4cee23899e0890c708ba30884546c3eadef34765491f46ffffc9b"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-206",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-55554",
+        "CVE-2025-55554"
+      ],
+      "profile": "torch-2.6-cpu",
+      "version": "2.6.0+cpu",
+      "lock_path": "environments/torch-2.6-cpu/uv.lock",
+      "lock_sha256": "29a92202bde3b95c89e949b2597b9224315de9b4e5aa48343117d835b3f3a845",
+      "audit_inventory_sha256": "4cb1e10e17f487b00600c550d0cc8ba0d58da1b188624a68b5be84a0442f20ad"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-206",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-55554",
+        "CVE-2025-55554"
+      ],
+      "profile": "torch-2.7-cpu",
+      "version": "2.7.1+cpu",
+      "lock_path": "environments/torch-2.7-cpu/uv.lock",
+      "lock_sha256": "3c0162272be688c64280ef255419424e000d2b4ebb792b023e4aed26986297b6",
+      "audit_inventory_sha256": "206ede9208e654ebc51cb432d5fa8c5117590cc440d887c70ad256e09f9b80cf"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-206",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-55554",
+        "CVE-2025-55554"
+      ],
+      "profile": "torch-2.8-cpu",
+      "version": "2.8.0+cpu",
+      "lock_path": "environments/torch-2.8-cpu/uv.lock",
+      "lock_sha256": "b2a88b3299673b21cd021ea86642d820ce63f045b4245a483362ffbcdaa8dda3",
+      "audit_inventory_sha256": "be05486d99cb21bf18877ba496aa320c54a64b296a724cc6619471366628bcc0"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-206",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-55554",
+        "CVE-2025-55554"
+      ],
+      "profile": "torch-2.6-cu124",
+      "version": "2.6.0+cu124",
+      "lock_path": "environments/torch-2.6-cu124/uv.lock",
+      "lock_sha256": "46a127bf004833b97b44445111bc45c710da0892fae0f604c9e867b6a84780a0",
+      "audit_inventory_sha256": "39e88ce511b4cee23899e0890c708ba30884546c3eadef34765491f46ffffc9b"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-206",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-55554",
+        "CVE-2025-55554"
+      ],
+      "profile": "torch-2.7-cu126",
+      "version": "2.7.1+cu126",
+      "lock_path": "environments/torch-2.7-cu126/uv.lock",
+      "lock_sha256": "18709190b3d7b816a4343c2e33028bdce8b8bf2024b44566ae6f77873abaad3d",
+      "audit_inventory_sha256": "d76f2c236430c5f877118aa3a147d07ce4ec8a8086e74c68e4875f2fd4a25e8c"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-206",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-55554",
+        "CVE-2025-55554"
+      ],
+      "profile": "torch-2.8-cu126",
+      "version": "2.8.0+cu126",
+      "lock_path": "environments/torch-2.8-cu126/uv.lock",
+      "lock_sha256": "4efe3682a9c2b972b8ef865e6afabbe28ee8fe520c94c6b56b85d2ee83f01dfc",
+      "audit_inventory_sha256": "9be0941ea8421fc14993878e657a04af13a8af7bd624e79fa258afaeaa98c54d"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-207",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-55557",
+        "CVE-2025-55557"
+      ],
+      "profile": "torch-2.6-cpu",
+      "version": "2.6.0+cpu",
+      "lock_path": "environments/torch-2.6-cpu/uv.lock",
+      "lock_sha256": "29a92202bde3b95c89e949b2597b9224315de9b4e5aa48343117d835b3f3a845",
+      "audit_inventory_sha256": "4cb1e10e17f487b00600c550d0cc8ba0d58da1b188624a68b5be84a0442f20ad"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-207",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-55557",
+        "CVE-2025-55557"
+      ],
+      "profile": "torch-2.6-cu124",
+      "version": "2.6.0+cu124",
+      "lock_path": "environments/torch-2.6-cu124/uv.lock",
+      "lock_sha256": "46a127bf004833b97b44445111bc45c710da0892fae0f604c9e867b6a84780a0",
+      "audit_inventory_sha256": "39e88ce511b4cee23899e0890c708ba30884546c3eadef34765491f46ffffc9b"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-208",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-55558",
+        "CVE-2025-55558"
+      ],
+      "profile": "torch-2.6-cpu",
+      "version": "2.6.0+cpu",
+      "lock_path": "environments/torch-2.6-cpu/uv.lock",
+      "lock_sha256": "29a92202bde3b95c89e949b2597b9224315de9b4e5aa48343117d835b3f3a845",
+      "audit_inventory_sha256": "4cb1e10e17f487b00600c550d0cc8ba0d58da1b188624a68b5be84a0442f20ad"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-208",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-55558",
+        "CVE-2025-55558"
+      ],
+      "profile": "torch-2.6-cu124",
+      "version": "2.6.0+cu124",
+      "lock_path": "environments/torch-2.6-cu124/uv.lock",
+      "lock_sha256": "46a127bf004833b97b44445111bc45c710da0892fae0f604c9e867b6a84780a0",
+      "audit_inventory_sha256": "39e88ce511b4cee23899e0890c708ba30884546c3eadef34765491f46ffffc9b"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-209",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-55560",
+        "CVE-2025-55560"
+      ],
+      "profile": "torch-2.6-cpu",
+      "version": "2.6.0+cpu",
+      "lock_path": "environments/torch-2.6-cpu/uv.lock",
+      "lock_sha256": "29a92202bde3b95c89e949b2597b9224315de9b4e5aa48343117d835b3f3a845",
+      "audit_inventory_sha256": "4cb1e10e17f487b00600c550d0cc8ba0d58da1b188624a68b5be84a0442f20ad"
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-209",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-55560",
+        "CVE-2025-55560"
+      ],
+      "profile": "torch-2.6-cu124",
+      "version": "2.6.0+cu124",
+      "lock_path": "environments/torch-2.6-cu124/uv.lock",
+      "lock_sha256": "46a127bf004833b97b44445111bc45c710da0892fae0f604c9e867b6a84780a0",
+      "audit_inventory_sha256": "39e88ce511b4cee23899e0890c708ba30884546c3eadef34765491f46ffffc9b"
+    },
+    {
+      "vulnerability_id": "PYSEC-2026-139",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2026-4538",
+        "CVE-2026-4538"
+      ],
+      "profile": "torch-2.6-cpu",
+      "version": "2.6.0+cpu",
+      "lock_path": "environments/torch-2.6-cpu/uv.lock",
+      "lock_sha256": "29a92202bde3b95c89e949b2597b9224315de9b4e5aa48343117d835b3f3a845",
+      "audit_inventory_sha256": "4cb1e10e17f487b00600c550d0cc8ba0d58da1b188624a68b5be84a0442f20ad"
+    },
+    {
+      "vulnerability_id": "PYSEC-2026-139",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2026-4538",
+        "CVE-2026-4538"
+      ],
+      "profile": "torch-2.7-cpu",
+      "version": "2.7.1+cpu",
+      "lock_path": "environments/torch-2.7-cpu/uv.lock",
+      "lock_sha256": "3c0162272be688c64280ef255419424e000d2b4ebb792b023e4aed26986297b6",
+      "audit_inventory_sha256": "206ede9208e654ebc51cb432d5fa8c5117590cc440d887c70ad256e09f9b80cf"
+    },
+    {
+      "vulnerability_id": "PYSEC-2026-139",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2026-4538",
+        "CVE-2026-4538"
+      ],
+      "profile": "torch-2.8-cpu",
+      "version": "2.8.0+cpu",
+      "lock_path": "environments/torch-2.8-cpu/uv.lock",
+      "lock_sha256": "b2a88b3299673b21cd021ea86642d820ce63f045b4245a483362ffbcdaa8dda3",
+      "audit_inventory_sha256": "be05486d99cb21bf18877ba496aa320c54a64b296a724cc6619471366628bcc0"
+    },
+    {
+      "vulnerability_id": "PYSEC-2026-139",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2026-4538",
+        "CVE-2026-4538"
+      ],
+      "profile": "torch-2.9-cpu",
+      "version": "2.9.1+cpu",
+      "lock_path": "environments/torch-2.9-cpu/uv.lock",
+      "lock_sha256": "9a97dfc7f85160de309bbeafa3a9a29b1c727d3d494fcff5e5d37d1c52dc3a24",
+      "audit_inventory_sha256": "90b3c5a25c48e3eff93a5e008796041dd8ce8e161527b418a9c3b1889df4fe87"
+    },
+    {
+      "vulnerability_id": "PYSEC-2026-139",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2026-4538",
+        "CVE-2026-4538"
+      ],
+      "profile": "torch-2.10-cpu",
+      "version": "2.10.0+cpu",
+      "lock_path": "environments/torch-2.10-cpu/uv.lock",
+      "lock_sha256": "45f3ebe40dc1f63438ef3b65152a2b05d305335fe364fcd9789b0d1f7eaac6e8",
+      "audit_inventory_sha256": "819130e70d338aaeee5416fc0e5b864c150f762763cba83a3e2b10febe6180fb"
+    },
+    {
+      "vulnerability_id": "PYSEC-2026-139",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2026-4538",
+        "CVE-2026-4538"
+      ],
+      "profile": "torch-2.6-cu124",
+      "version": "2.6.0+cu124",
+      "lock_path": "environments/torch-2.6-cu124/uv.lock",
+      "lock_sha256": "46a127bf004833b97b44445111bc45c710da0892fae0f604c9e867b6a84780a0",
+      "audit_inventory_sha256": "39e88ce511b4cee23899e0890c708ba30884546c3eadef34765491f46ffffc9b"
+    },
+    {
+      "vulnerability_id": "PYSEC-2026-139",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2026-4538",
+        "CVE-2026-4538"
+      ],
+      "profile": "torch-2.7-cu126",
+      "version": "2.7.1+cu126",
+      "lock_path": "environments/torch-2.7-cu126/uv.lock",
+      "lock_sha256": "18709190b3d7b816a4343c2e33028bdce8b8bf2024b44566ae6f77873abaad3d",
+      "audit_inventory_sha256": "d76f2c236430c5f877118aa3a147d07ce4ec8a8086e74c68e4875f2fd4a25e8c"
+    },
+    {
+      "vulnerability_id": "PYSEC-2026-139",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2026-4538",
+        "CVE-2026-4538"
+      ],
+      "profile": "torch-2.8-cu126",
+      "version": "2.8.0+cu126",
+      "lock_path": "environments/torch-2.8-cu126/uv.lock",
+      "lock_sha256": "4efe3682a9c2b972b8ef865e6afabbe28ee8fe520c94c6b56b85d2ee83f01dfc",
+      "audit_inventory_sha256": "9be0941ea8421fc14993878e657a04af13a8af7bd624e79fa258afaeaa98c54d"
+    },
+    {
+      "vulnerability_id": "PYSEC-2026-139",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2026-4538",
+        "CVE-2026-4538"
+      ],
+      "profile": "torch-2.9-cu130",
+      "version": "2.9.1+cu130",
+      "lock_path": "environments/torch-2.9-cu130/uv.lock",
+      "lock_sha256": "50b446751c101e25deea87f1f3bf4e94043924586c03e31442af0a94bba445f0",
+      "audit_inventory_sha256": "6d01647e2292d6cae9bc2583f9c804555fcd0a5abc485001e2fefdec808bf81f"
+    },
+    {
+      "vulnerability_id": "PYSEC-2026-139",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2026-4538",
+        "CVE-2026-4538"
+      ],
+      "profile": "torch-2.10-cu130",
+      "version": "2.10.0+cu130",
+      "lock_path": "environments/torch-2.10-cu130/uv.lock",
+      "lock_sha256": "d7243add305793179d5e017aa7ddda93de3a9b0e0658da4baf888c8e6b83176f",
+      "audit_inventory_sha256": "4e82172e2da118d45c3e40d2b58da5c2dcd14d8ae2582c891cca14ce9de51457"
+    },
+    {
+      "vulnerability_id": "PYSEC-2026-1970",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-3730",
+        "CVE-2025-3730",
+        "GHSA-887c-mr87-cxwp"
+      ],
+      "profile": "torch-2.7-cpu",
+      "version": "2.7.1+cpu",
+      "lock_path": "environments/torch-2.7-cpu/uv.lock",
+      "lock_sha256": "3c0162272be688c64280ef255419424e000d2b4ebb792b023e4aed26986297b6",
+      "audit_inventory_sha256": "206ede9208e654ebc51cb432d5fa8c5117590cc440d887c70ad256e09f9b80cf"
+    },
+    {
+      "vulnerability_id": "PYSEC-2026-1970",
+      "package": "torch",
+      "aliases": [
+        "BIT-pytorch-2025-3730",
+        "CVE-2025-3730",
+        "GHSA-887c-mr87-cxwp"
+      ],
+      "profile": "torch-2.7-cu126",
+      "version": "2.7.1+cu126",
+      "lock_path": "environments/torch-2.7-cu126/uv.lock",
+      "lock_sha256": "18709190b3d7b816a4343c2e33028bdce8b8bf2024b44566ae6f77873abaad3d",
+      "audit_inventory_sha256": "d76f2c236430c5f877118aa3a147d07ce4ec8a8086e74c68e4875f2fd4a25e8c"
+    },
+    {
+      "vulnerability_id": "PYSEC-2026-2286",
+      "package": "torch",
+      "aliases": [
+        "CVE-2026-24747",
+        "GHSA-63cw-57p8-fm3p"
+      ],
+      "profile": "torch-2.6-cpu",
+      "version": "2.6.0+cpu",
+      "lock_path": "environments/torch-2.6-cpu/uv.lock",
+      "lock_sha256": "29a92202bde3b95c89e949b2597b9224315de9b4e5aa48343117d835b3f3a845",
+      "audit_inventory_sha256": "4cb1e10e17f487b00600c550d0cc8ba0d58da1b188624a68b5be84a0442f20ad"
+    },
+    {
+      "vulnerability_id": "PYSEC-2026-2286",
+      "package": "torch",
+      "aliases": [
+        "CVE-2026-24747",
+        "GHSA-63cw-57p8-fm3p"
+      ],
+      "profile": "torch-2.7-cpu",
+      "version": "2.7.1+cpu",
+      "lock_path": "environments/torch-2.7-cpu/uv.lock",
+      "lock_sha256": "3c0162272be688c64280ef255419424e000d2b4ebb792b023e4aed26986297b6",
+      "audit_inventory_sha256": "206ede9208e654ebc51cb432d5fa8c5117590cc440d887c70ad256e09f9b80cf"
+    },
+    {
+      "vulnerability_id": "PYSEC-2026-2286",
+      "package": "torch",
+      "aliases": [
+        "CVE-2026-24747",
+        "GHSA-63cw-57p8-fm3p"
+      ],
+      "profile": "torch-2.8-cpu",
+      "version": "2.8.0+cpu",
+      "lock_path": "environments/torch-2.8-cpu/uv.lock",
+      "lock_sha256": "b2a88b3299673b21cd021ea86642d820ce63f045b4245a483362ffbcdaa8dda3",
+      "audit_inventory_sha256": "be05486d99cb21bf18877ba496aa320c54a64b296a724cc6619471366628bcc0"
+    },
+    {
+      "vulnerability_id": "PYSEC-2026-2286",
+      "package": "torch",
+      "aliases": [
+        "CVE-2026-24747",
+        "GHSA-63cw-57p8-fm3p"
+      ],
+      "profile": "torch-2.9-cpu",
+      "version": "2.9.1+cpu",
+      "lock_path": "environments/torch-2.9-cpu/uv.lock",
+      "lock_sha256": "9a97dfc7f85160de309bbeafa3a9a29b1c727d3d494fcff5e5d37d1c52dc3a24",
+      "audit_inventory_sha256": "90b3c5a25c48e3eff93a5e008796041dd8ce8e161527b418a9c3b1889df4fe87"
+    },
+    {
+      "vulnerability_id": "PYSEC-2026-2286",
+      "package": "torch",
+      "aliases": [
+        "CVE-2026-24747",
+        "GHSA-63cw-57p8-fm3p"
+      ],
+      "profile": "torch-2.6-cu124",
+      "version": "2.6.0+cu124",
+      "lock_path": "environments/torch-2.6-cu124/uv.lock",
+      "lock_sha256": "46a127bf004833b97b44445111bc45c710da0892fae0f604c9e867b6a84780a0",
+      "audit_inventory_sha256": "39e88ce511b4cee23899e0890c708ba30884546c3eadef34765491f46ffffc9b"
+    },
+    {
+      "vulnerability_id": "PYSEC-2026-2286",
+      "package": "torch",
+      "aliases": [
+        "CVE-2026-24747",
+        "GHSA-63cw-57p8-fm3p"
+      ],
+      "profile": "torch-2.7-cu126",
+      "version": "2.7.1+cu126",
+      "lock_path": "environments/torch-2.7-cu126/uv.lock",
+      "lock_sha256": "18709190b3d7b816a4343c2e33028bdce8b8bf2024b44566ae6f77873abaad3d",
+      "audit_inventory_sha256": "d76f2c236430c5f877118aa3a147d07ce4ec8a8086e74c68e4875f2fd4a25e8c"
+    },
+    {
+      "vulnerability_id": "PYSEC-2026-2286",
+      "package": "torch",
+      "aliases": [
+        "CVE-2026-24747",
+        "GHSA-63cw-57p8-fm3p"
+      ],
+      "profile": "torch-2.8-cu126",
+      "version": "2.8.0+cu126",
+      "lock_path": "environments/torch-2.8-cu126/uv.lock",
+      "lock_sha256": "4efe3682a9c2b972b8ef865e6afabbe28ee8fe520c94c6b56b85d2ee83f01dfc",
+      "audit_inventory_sha256": "9be0941ea8421fc14993878e657a04af13a8af7bd624e79fa258afaeaa98c54d"
+    },
+    {
+      "vulnerability_id": "PYSEC-2026-2286",
+      "package": "torch",
+      "aliases": [
+        "CVE-2026-24747",
+        "GHSA-63cw-57p8-fm3p"
+      ],
+      "profile": "torch-2.9-cu130",
+      "version": "2.9.1+cu130",
+      "lock_path": "environments/torch-2.9-cu130/uv.lock",
+      "lock_sha256": "50b446751c101e25deea87f1f3bf4e94043924586c03e31442af0a94bba445f0",
+      "audit_inventory_sha256": "6d01647e2292d6cae9bc2583f9c804555fcd0a5abc485001e2fefdec808bf81f"
+    },
+    {
+      "vulnerability_id": "CVE-2026-137940",
+      "package": "pillow",
+      "aliases": [
+        "GHSA-rr9w-vmjp-9cg9"
+      ],
+      "profile": "root",
+      "version": "13.0.0",
+      "lock_path": "uv.lock",
+      "lock_sha256": "c02ec9993692a6bde4d1b62de3ecfa6de9103b8469e9713820076a99d199cdee",
+      "audit_inventory_sha256": "443282a44ca2730eb7622556faa922ffc89e532b6f6d777b513d6f8b052da9c2"
+    },
+    {
+      "vulnerability_id": "CVE-2026-137940",
+      "package": "pillow",
+      "aliases": [
+        "GHSA-rr9w-vmjp-9cg9"
+      ],
+      "profile": "torch-2.6-cpu",
+      "version": "13.0.0",
+      "lock_path": "environments/torch-2.6-cpu/uv.lock",
+      "lock_sha256": "29a92202bde3b95c89e949b2597b9224315de9b4e5aa48343117d835b3f3a845",
+      "audit_inventory_sha256": "4cb1e10e17f487b00600c550d0cc8ba0d58da1b188624a68b5be84a0442f20ad"
+    },
+    {
+      "vulnerability_id": "CVE-2026-137940",
+      "package": "pillow",
+      "aliases": [
+        "GHSA-rr9w-vmjp-9cg9"
+      ],
+      "profile": "torch-2.7-cpu",
+      "version": "13.0.0",
+      "lock_path": "environments/torch-2.7-cpu/uv.lock",
+      "lock_sha256": "3c0162272be688c64280ef255419424e000d2b4ebb792b023e4aed26986297b6",
+      "audit_inventory_sha256": "206ede9208e654ebc51cb432d5fa8c5117590cc440d887c70ad256e09f9b80cf"
+    },
+    {
+      "vulnerability_id": "CVE-2026-137940",
+      "package": "pillow",
+      "aliases": [
+        "GHSA-rr9w-vmjp-9cg9"
+      ],
+      "profile": "torch-2.8-cpu",
+      "version": "13.0.0",
+      "lock_path": "environments/torch-2.8-cpu/uv.lock",
+      "lock_sha256": "b2a88b3299673b21cd021ea86642d820ce63f045b4245a483362ffbcdaa8dda3",
+      "audit_inventory_sha256": "be05486d99cb21bf18877ba496aa320c54a64b296a724cc6619471366628bcc0"
+    },
+    {
+      "vulnerability_id": "CVE-2026-137940",
+      "package": "pillow",
+      "aliases": [
+        "GHSA-rr9w-vmjp-9cg9"
+      ],
+      "profile": "torch-2.9-cpu",
+      "version": "13.0.0",
+      "lock_path": "environments/torch-2.9-cpu/uv.lock",
+      "lock_sha256": "9a97dfc7f85160de309bbeafa3a9a29b1c727d3d494fcff5e5d37d1c52dc3a24",
+      "audit_inventory_sha256": "90b3c5a25c48e3eff93a5e008796041dd8ce8e161527b418a9c3b1889df4fe87"
+    },
+    {
+      "vulnerability_id": "CVE-2026-137940",
+      "package": "pillow",
+      "aliases": [
+        "GHSA-rr9w-vmjp-9cg9"
+      ],
+      "profile": "torch-2.10-cpu",
+      "version": "13.0.0",
+      "lock_path": "environments/torch-2.10-cpu/uv.lock",
+      "lock_sha256": "45f3ebe40dc1f63438ef3b65152a2b05d305335fe364fcd9789b0d1f7eaac6e8",
+      "audit_inventory_sha256": "819130e70d338aaeee5416fc0e5b864c150f762763cba83a3e2b10febe6180fb"
+    },
+    {
+      "vulnerability_id": "CVE-2026-137940",
+      "package": "pillow",
+      "aliases": [
+        "GHSA-rr9w-vmjp-9cg9"
+      ],
+      "profile": "torch-2.11-cpu",
+      "version": "13.0.0",
+      "lock_path": "environments/torch-2.11-cpu/uv.lock",
+      "lock_sha256": "165743e56f68f677baad5b5b169d14bf8bcfee2689bfb4a33109898630017c1b",
+      "audit_inventory_sha256": "443282a44ca2730eb7622556faa922ffc89e532b6f6d777b513d6f8b052da9c2"
+    },
+    {
+      "vulnerability_id": "CVE-2026-137940",
+      "package": "pillow",
+      "aliases": [
+        "GHSA-rr9w-vmjp-9cg9"
+      ],
+      "profile": "torch-2.12-cpu",
+      "version": "13.0.0",
+      "lock_path": "environments/torch-2.12-cpu/uv.lock",
+      "lock_sha256": "9d7d6a4353e668faf8e35986af13b2f84bd2ed2f04349cf499a3ddf48b969037",
+      "audit_inventory_sha256": "c43ae7252c6f85597bedff9239638eabea1373b102e1236b6fedf8a323f8a93a"
+    },
+    {
+      "vulnerability_id": "CVE-2026-137940",
+      "package": "pillow",
+      "aliases": [
+        "GHSA-rr9w-vmjp-9cg9"
+      ],
+      "profile": "torch-2.13-cpu",
+      "version": "13.0.0",
+      "lock_path": "environments/torch-2.13-cpu/uv.lock",
+      "lock_sha256": "39b4e569d08f641bcd848f038c55a29250f3d5694d2e5039e11d85f0bc8b31d8",
+      "audit_inventory_sha256": "b44bb54d91807fa4d427df192b266e24006f60a8cb806565bd99d45f79d94627"
+    },
+    {
+      "vulnerability_id": "CVE-2026-137940",
+      "package": "pillow",
+      "aliases": [
+        "GHSA-rr9w-vmjp-9cg9"
+      ],
+      "profile": "torch-2.6-cu124",
+      "version": "13.0.0",
+      "lock_path": "environments/torch-2.6-cu124/uv.lock",
+      "lock_sha256": "46a127bf004833b97b44445111bc45c710da0892fae0f604c9e867b6a84780a0",
+      "audit_inventory_sha256": "39e88ce511b4cee23899e0890c708ba30884546c3eadef34765491f46ffffc9b"
+    },
+    {
+      "vulnerability_id": "CVE-2026-137940",
+      "package": "pillow",
+      "aliases": [
+        "GHSA-rr9w-vmjp-9cg9"
+      ],
+      "profile": "torch-2.7-cu126",
+      "version": "13.0.0",
+      "lock_path": "environments/torch-2.7-cu126/uv.lock",
+      "lock_sha256": "18709190b3d7b816a4343c2e33028bdce8b8bf2024b44566ae6f77873abaad3d",
+      "audit_inventory_sha256": "d76f2c236430c5f877118aa3a147d07ce4ec8a8086e74c68e4875f2fd4a25e8c"
+    },
+    {
+      "vulnerability_id": "CVE-2026-137940",
+      "package": "pillow",
+      "aliases": [
+        "GHSA-rr9w-vmjp-9cg9"
+      ],
+      "profile": "torch-2.8-cu126",
+      "version": "13.0.0",
+      "lock_path": "environments/torch-2.8-cu126/uv.lock",
+      "lock_sha256": "4efe3682a9c2b972b8ef865e6afabbe28ee8fe520c94c6b56b85d2ee83f01dfc",
+      "audit_inventory_sha256": "9be0941ea8421fc14993878e657a04af13a8af7bd624e79fa258afaeaa98c54d"
+    },
+    {
+      "vulnerability_id": "CVE-2026-137940",
+      "package": "pillow",
+      "aliases": [
+        "GHSA-rr9w-vmjp-9cg9"
+      ],
+      "profile": "torch-2.9-cu130",
+      "version": "13.0.0",
+      "lock_path": "environments/torch-2.9-cu130/uv.lock",
+      "lock_sha256": "50b446751c101e25deea87f1f3bf4e94043924586c03e31442af0a94bba445f0",
+      "audit_inventory_sha256": "6d01647e2292d6cae9bc2583f9c804555fcd0a5abc485001e2fefdec808bf81f"
+    },
+    {
+      "vulnerability_id": "CVE-2026-137940",
+      "package": "pillow",
+      "aliases": [
+        "GHSA-rr9w-vmjp-9cg9"
+      ],
+      "profile": "torch-2.10-cu130",
+      "version": "13.0.0",
+      "lock_path": "environments/torch-2.10-cu130/uv.lock",
+      "lock_sha256": "d7243add305793179d5e017aa7ddda93de3a9b0e0658da4baf888c8e6b83176f",
+      "audit_inventory_sha256": "4e82172e2da118d45c3e40d2b58da5c2dcd14d8ae2582c891cca14ce9de51457"
+    },
+    {
+      "vulnerability_id": "CVE-2026-137940",
+      "package": "pillow",
+      "aliases": [
+        "GHSA-rr9w-vmjp-9cg9"
+      ],
+      "profile": "torch-2.11-cu130",
+      "version": "13.0.0",
+      "lock_path": "environments/torch-2.11-cu130/uv.lock",
+      "lock_sha256": "8471198dbe637a3587a1f72e22774f6bdca734e55dd90797e9bcf466196537f9",
+      "audit_inventory_sha256": "e2626c21617bd81088628f427dcf31b787ba822fb46fd06c6329d174cc36ac67"
+    },
+    {
+      "vulnerability_id": "CVE-2026-137940",
+      "package": "pillow",
+      "aliases": [
+        "GHSA-rr9w-vmjp-9cg9"
+      ],
+      "profile": "torch-2.12-cu130",
+      "version": "13.0.0",
+      "lock_path": "environments/torch-2.12-cu130/uv.lock",
+      "lock_sha256": "08e60a41c3e06933a475bcbd58839273f37c8a63c99bc56d2fe5debd71aec390",
+      "audit_inventory_sha256": "fc1ae6ebb436eb2004b6b6e3e0d78355b1a3fabdb6953b355c062bbee7b63de7"
+    },
+    {
+      "vulnerability_id": "CVE-2026-137940",
+      "package": "pillow",
+      "aliases": [
+        "GHSA-rr9w-vmjp-9cg9"
+      ],
+      "profile": "torch-2.13-cu130",
+      "version": "13.0.0",
+      "lock_path": "environments/torch-2.13-cu130/uv.lock",
+      "lock_sha256": "a9c925cb1e95c3e347fe4ac5ce23e6f61c290f299b3aa9bb247788f5b09417df",
+      "audit_inventory_sha256": "dd78319094f9bdb67a97050383d83d3ddc88dad4bfcbea0801421ff0c5f1064a"
+    },
+    {
+      "vulnerability_id": "GHSA-xmj3-9gf7-h52w",
+      "package": "setuptools",
+      "aliases": [
+        "GHSA-xmj3-9gf7-h52w"
+      ],
+      "profile": "root",
+      "version": "81.0.0",
+      "lock_path": "uv.lock",
+      "lock_sha256": "c02ec9993692a6bde4d1b62de3ecfa6de9103b8469e9713820076a99d199cdee",
+      "audit_inventory_sha256": "443282a44ca2730eb7622556faa922ffc89e532b6f6d777b513d6f8b052da9c2"
+    },
+    {
+      "vulnerability_id": "GHSA-xmj3-9gf7-h52w",
+      "package": "setuptools",
+      "aliases": [
+        "GHSA-xmj3-9gf7-h52w"
+      ],
+      "profile": "torch-2.11-cpu",
+      "version": "81.0.0",
+      "lock_path": "environments/torch-2.11-cpu/uv.lock",
+      "lock_sha256": "165743e56f68f677baad5b5b169d14bf8bcfee2689bfb4a33109898630017c1b",
+      "audit_inventory_sha256": "443282a44ca2730eb7622556faa922ffc89e532b6f6d777b513d6f8b052da9c2"
+    },
+    {
+      "vulnerability_id": "GHSA-xmj3-9gf7-h52w",
+      "package": "setuptools",
+      "aliases": [
+        "GHSA-xmj3-9gf7-h52w"
+      ],
+      "profile": "torch-2.11-cu130",
+      "version": "81.0.0",
+      "lock_path": "environments/torch-2.11-cu130/uv.lock",
+      "lock_sha256": "8471198dbe637a3587a1f72e22774f6bdca734e55dd90797e9bcf466196537f9",
+      "audit_inventory_sha256": "e2626c21617bd81088628f427dcf31b787ba822fb46fd06c6329d174cc36ac67"
+    },
+    {
+      "vulnerability_id": "GHSA-xmj3-9gf7-h52w",
+      "package": "setuptools",
+      "aliases": [
+        "GHSA-xmj3-9gf7-h52w"
+      ],
+      "profile": "torch-2.12-cpu",
+      "version": "81.0.0",
+      "lock_path": "environments/torch-2.12-cpu/uv.lock",
+      "lock_sha256": "9d7d6a4353e668faf8e35986af13b2f84bd2ed2f04349cf499a3ddf48b969037",
+      "audit_inventory_sha256": "c43ae7252c6f85597bedff9239638eabea1373b102e1236b6fedf8a323f8a93a"
+    },
+    {
+      "vulnerability_id": "GHSA-xmj3-9gf7-h52w",
+      "package": "setuptools",
+      "aliases": [
+        "GHSA-xmj3-9gf7-h52w"
+      ],
+      "profile": "torch-2.12-cu130",
+      "version": "81.0.0",
+      "lock_path": "environments/torch-2.12-cu130/uv.lock",
+      "lock_sha256": "08e60a41c3e06933a475bcbd58839273f37c8a63c99bc56d2fe5debd71aec390",
+      "audit_inventory_sha256": "fc1ae6ebb436eb2004b6b6e3e0d78355b1a3fabdb6953b355c062bbee7b63de7"
+    }
+  ]
+}

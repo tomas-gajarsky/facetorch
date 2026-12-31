@@ -380,22 +380,14 @@ def test_torch_advisory_exceptions_are_exact_scoped_and_mitigated():
         path.read_text(encoding="utf-8")
         for path in sorted((REPO_ROOT / "facetorch").rglob("*.py"))
     )
-    original_exceptions = {
-        "CVE-2025-3730",
-        "CVE-2025-2999",
-        "CVE-2025-2998",
-    }
     for vulnerability_id, (ghsa, affected_api) in unused_affected_apis.items():
         exception = torch_exceptions[vulnerability_id]
         assert exception["aliases"] == [ghsa]
         assert exception["versions"] == ["2.6.0", "2.6.0+cpu", "2.6.0+cu124"]
         assert exception["profiles"] == ["torch-2.6-cpu", "torch-2.6-cu124"]
         assert exception["status"] == "approved"
-        expected_date = (
-            "2026-08-22" if vulnerability_id in original_exceptions else "2026-08-30"
-        )
-        assert exception["approved_on"] == expected_date
-        assert exception["expires_on"] == "2026-11-20"
+        assert exception["approved_on"] == "2026-12-31"
+        assert exception["expires_on"] == "2027-03-31"
         assert affected_api not in production_source
 
     jit_exception = torch_exceptions[jit_vulnerability]
@@ -416,8 +408,8 @@ def test_torch_advisory_exceptions_are_exact_scoped_and_mitigated():
         "torch-2.11-cu130",
     ]
     assert jit_exception["status"] == "approved"
-    assert jit_exception["approved_on"] == "2026-08-30"
-    assert jit_exception["expires_on"] == "2026-11-20"
+    assert jit_exception["approved_on"] == "2026-12-31"
+    assert jit_exception["expires_on"] == "2027-03-31"
     transform_source = (REPO_ROOT / "facetorch" / "transforms.py").read_text(
         encoding="utf-8"
     )
@@ -425,6 +417,7 @@ def test_torch_advisory_exceptions_are_exact_scoped_and_mitigated():
     assert "torch.nn.Sequential(*transform.transforms)" in transform_source
     assert "torch.jit.script(transform_seq)" in transform_source
     assert "@torch.jit.script" not in production_source
+    assert "ImageMath" not in production_source
 
 
 @pytest.mark.release_blocker
