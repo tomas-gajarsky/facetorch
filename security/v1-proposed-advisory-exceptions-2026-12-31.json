@@ -1,0 +1,1154 @@
+{
+  "schema_version": 1,
+  "status": "proposed_not_approved",
+  "prepared_on": "2026-12-31",
+  "policy_effect": "None. This file is not an input to the release dependency auditor. It does not authorize a push, merge or publication.",
+  "supersedes": "security/v1-proposed-advisory-exceptions-2026-09-05.json",
+  "decision_record": "docs/v1-risk-treatment-proposal.md",
+  "review_owner": "founder",
+  "proposed_expires_on": "2027-03-31",
+  "proposals": [
+    {
+      "vulnerability_id": "CVE-2025-2999",
+      "aliases": [
+        "GHSA-vgrw-7cvw-pwgx"
+      ],
+      "package": "torch",
+      "status": "proposed_not_approved",
+      "subject": "unpack_sequence: memory corruption",
+      "upstream_record": "https://api.osv.dev/v1/vulns/CVE-2025-2999",
+      "scopes": [
+        {
+          "profile": "torch-2.7-cpu",
+          "version": "2.7.1+cpu",
+          "lock_path": "environments/torch-2.7-cpu/uv.lock",
+          "lock_sha256": "3c0162272be688c64280ef255419424e000d2b4ebb792b023e4aed26986297b6",
+          "audit_inventory_sha256": "206ede9208e654ebc51cb432d5fa8c5117590cc440d887c70ad256e09f9b80cf"
+        },
+        {
+          "profile": "torch-2.8-cpu",
+          "version": "2.8.0+cpu",
+          "lock_path": "environments/torch-2.8-cpu/uv.lock",
+          "lock_sha256": "b2a88b3299673b21cd021ea86642d820ce63f045b4245a483362ffbcdaa8dda3",
+          "audit_inventory_sha256": "be05486d99cb21bf18877ba496aa320c54a64b296a724cc6619471366628bcc0"
+        },
+        {
+          "profile": "torch-2.7-cu126",
+          "version": "2.7.1+cu126",
+          "lock_path": "environments/torch-2.7-cu126/uv.lock",
+          "lock_sha256": "18709190b3d7b816a4343c2e33028bdce8b8bf2024b44566ae6f77873abaad3d",
+          "audit_inventory_sha256": "d76f2c236430c5f877118aa3a147d07ce4ec8a8086e74c68e4875f2fd4a25e8c"
+        },
+        {
+          "profile": "torch-2.8-cu126",
+          "version": "2.8.0+cu126",
+          "lock_path": "environments/torch-2.8-cu126/uv.lock",
+          "lock_sha256": "4efe3682a9c2b972b8ef865e6afabbe28ee8fe520c94c6b56b85d2ee83f01dfc",
+          "audit_inventory_sha256": "9be0941ea8421fc14993878e657a04af13a8af7bd624e79fa258afaeaa98c54d"
+        }
+      ],
+      "assessment": "See the individual CVE-2025-2999 row in docs/v1-risk-treatment-proposal.md.",
+      "risk_category": "operator_or_compiler_path",
+      "mitigations": [
+        "Recommend the qualified Torch 2.13 pair for new installations.",
+        "Keep built-in model and metadata hash verification enabled.",
+        "Load only trusted models and metadata; do not accept adversarial model uploads.",
+        "Keep default model compilation disabled; qualify custom models and compiler options separately."
+      ],
+      "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision."
+    },
+    {
+      "vulnerability_id": "CVE-2025-3001",
+      "aliases": [
+        "GHSA-qfhq-4f3w-5fph"
+      ],
+      "package": "torch",
+      "status": "proposed_not_approved",
+      "subject": "lstm_cell: memory corruption",
+      "upstream_record": "https://api.osv.dev/v1/vulns/CVE-2025-3001",
+      "scopes": [
+        {
+          "profile": "torch-2.7-cpu",
+          "version": "2.7.1+cpu",
+          "lock_path": "environments/torch-2.7-cpu/uv.lock",
+          "lock_sha256": "3c0162272be688c64280ef255419424e000d2b4ebb792b023e4aed26986297b6",
+          "audit_inventory_sha256": "206ede9208e654ebc51cb432d5fa8c5117590cc440d887c70ad256e09f9b80cf"
+        },
+        {
+          "profile": "torch-2.8-cpu",
+          "version": "2.8.0+cpu",
+          "lock_path": "environments/torch-2.8-cpu/uv.lock",
+          "lock_sha256": "b2a88b3299673b21cd021ea86642d820ce63f045b4245a483362ffbcdaa8dda3",
+          "audit_inventory_sha256": "be05486d99cb21bf18877ba496aa320c54a64b296a724cc6619471366628bcc0"
+        },
+        {
+          "profile": "torch-2.9-cpu",
+          "version": "2.9.1+cpu",
+          "lock_path": "environments/torch-2.9-cpu/uv.lock",
+          "lock_sha256": "9a97dfc7f85160de309bbeafa3a9a29b1c727d3d494fcff5e5d37d1c52dc3a24",
+          "audit_inventory_sha256": "90b3c5a25c48e3eff93a5e008796041dd8ce8e161527b418a9c3b1889df4fe87"
+        },
+        {
+          "profile": "torch-2.7-cu126",
+          "version": "2.7.1+cu126",
+          "lock_path": "environments/torch-2.7-cu126/uv.lock",
+          "lock_sha256": "18709190b3d7b816a4343c2e33028bdce8b8bf2024b44566ae6f77873abaad3d",
+          "audit_inventory_sha256": "d76f2c236430c5f877118aa3a147d07ce4ec8a8086e74c68e4875f2fd4a25e8c"
+        },
+        {
+          "profile": "torch-2.8-cu126",
+          "version": "2.8.0+cu126",
+          "lock_path": "environments/torch-2.8-cu126/uv.lock",
+          "lock_sha256": "4efe3682a9c2b972b8ef865e6afabbe28ee8fe520c94c6b56b85d2ee83f01dfc",
+          "audit_inventory_sha256": "9be0941ea8421fc14993878e657a04af13a8af7bd624e79fa258afaeaa98c54d"
+        },
+        {
+          "profile": "torch-2.9-cu130",
+          "version": "2.9.1+cu130",
+          "lock_path": "environments/torch-2.9-cu130/uv.lock",
+          "lock_sha256": "50b446751c101e25deea87f1f3bf4e94043924586c03e31442af0a94bba445f0",
+          "audit_inventory_sha256": "6d01647e2292d6cae9bc2583f9c804555fcd0a5abc485001e2fefdec808bf81f"
+        }
+      ],
+      "assessment": "See the individual CVE-2025-3001 row in docs/v1-risk-treatment-proposal.md.",
+      "risk_category": "operator_or_compiler_path",
+      "mitigations": [
+        "Recommend the qualified Torch 2.13 pair for new installations.",
+        "Keep built-in model and metadata hash verification enabled.",
+        "Load only trusted models and metadata; do not accept adversarial model uploads.",
+        "Keep default model compilation disabled; qualify custom models and compiler options separately."
+      ],
+      "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision."
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-194",
+      "aliases": [
+        "BIT-pytorch-2025-3000",
+        "CVE-2025-3000",
+        "GHSA-rrmf-rvhw-rf47"
+      ],
+      "package": "torch",
+      "status": "proposed_not_approved",
+      "subject": "TorchScript class annotation: memory corruption",
+      "upstream_record": "https://raw.githubusercontent.com/pypa/advisory-database/main/vulns/torch/PYSEC-2025-194.yaml",
+      "scopes": [
+        {
+          "profile": "torch-2.7-cpu",
+          "version": "2.7.1+cpu",
+          "lock_path": "environments/torch-2.7-cpu/uv.lock",
+          "lock_sha256": "3c0162272be688c64280ef255419424e000d2b4ebb792b023e4aed26986297b6",
+          "audit_inventory_sha256": "206ede9208e654ebc51cb432d5fa8c5117590cc440d887c70ad256e09f9b80cf"
+        },
+        {
+          "profile": "torch-2.8-cpu",
+          "version": "2.8.0+cpu",
+          "lock_path": "environments/torch-2.8-cpu/uv.lock",
+          "lock_sha256": "b2a88b3299673b21cd021ea86642d820ce63f045b4245a483362ffbcdaa8dda3",
+          "audit_inventory_sha256": "be05486d99cb21bf18877ba496aa320c54a64b296a724cc6619471366628bcc0"
+        },
+        {
+          "profile": "torch-2.9-cpu",
+          "version": "2.9.1+cpu",
+          "lock_path": "environments/torch-2.9-cpu/uv.lock",
+          "lock_sha256": "9a97dfc7f85160de309bbeafa3a9a29b1c727d3d494fcff5e5d37d1c52dc3a24",
+          "audit_inventory_sha256": "90b3c5a25c48e3eff93a5e008796041dd8ce8e161527b418a9c3b1889df4fe87"
+        },
+        {
+          "profile": "torch-2.10-cpu",
+          "version": "2.10.0+cpu",
+          "lock_path": "environments/torch-2.10-cpu/uv.lock",
+          "lock_sha256": "45f3ebe40dc1f63438ef3b65152a2b05d305335fe364fcd9789b0d1f7eaac6e8",
+          "audit_inventory_sha256": "819130e70d338aaeee5416fc0e5b864c150f762763cba83a3e2b10febe6180fb"
+        },
+        {
+          "profile": "torch-2.12-cpu",
+          "version": "2.12.1+cpu",
+          "lock_path": "environments/torch-2.12-cpu/uv.lock",
+          "lock_sha256": "9d7d6a4353e668faf8e35986af13b2f84bd2ed2f04349cf499a3ddf48b969037",
+          "audit_inventory_sha256": "c43ae7252c6f85597bedff9239638eabea1373b102e1236b6fedf8a323f8a93a"
+        },
+        {
+          "profile": "torch-2.7-cu126",
+          "version": "2.7.1+cu126",
+          "lock_path": "environments/torch-2.7-cu126/uv.lock",
+          "lock_sha256": "18709190b3d7b816a4343c2e33028bdce8b8bf2024b44566ae6f77873abaad3d",
+          "audit_inventory_sha256": "d76f2c236430c5f877118aa3a147d07ce4ec8a8086e74c68e4875f2fd4a25e8c"
+        },
+        {
+          "profile": "torch-2.8-cu126",
+          "version": "2.8.0+cu126",
+          "lock_path": "environments/torch-2.8-cu126/uv.lock",
+          "lock_sha256": "4efe3682a9c2b972b8ef865e6afabbe28ee8fe520c94c6b56b85d2ee83f01dfc",
+          "audit_inventory_sha256": "9be0941ea8421fc14993878e657a04af13a8af7bd624e79fa258afaeaa98c54d"
+        },
+        {
+          "profile": "torch-2.9-cu130",
+          "version": "2.9.1+cu130",
+          "lock_path": "environments/torch-2.9-cu130/uv.lock",
+          "lock_sha256": "50b446751c101e25deea87f1f3bf4e94043924586c03e31442af0a94bba445f0",
+          "audit_inventory_sha256": "6d01647e2292d6cae9bc2583f9c804555fcd0a5abc485001e2fefdec808bf81f"
+        },
+        {
+          "profile": "torch-2.10-cu130",
+          "version": "2.10.0+cu130",
+          "lock_path": "environments/torch-2.10-cu130/uv.lock",
+          "lock_sha256": "d7243add305793179d5e017aa7ddda93de3a9b0e0658da4baf888c8e6b83176f",
+          "audit_inventory_sha256": "4e82172e2da118d45c3e40d2b58da5c2dcd14d8ae2582c891cca14ce9de51457"
+        },
+        {
+          "profile": "torch-2.12-cu130",
+          "version": "2.12.1+cu130",
+          "lock_path": "environments/torch-2.12-cu130/uv.lock",
+          "lock_sha256": "08e60a41c3e06933a475bcbd58839273f37c8a63c99bc56d2fe5debd71aec390",
+          "audit_inventory_sha256": "fc1ae6ebb436eb2004b6b6e3e0d78355b1a3fabdb6953b355c062bbee7b63de7"
+        }
+      ],
+      "assessment": "See the individual PYSEC-2025-194 row in docs/v1-risk-treatment-proposal.md.",
+      "risk_category": "operator_or_compiler_path",
+      "mitigations": [
+        "Recommend the qualified Torch 2.13 pair for new installations.",
+        "Keep built-in model and metadata hash verification enabled.",
+        "Load only trusted models and metadata; do not accept adversarial model uploads.",
+        "Keep default model compilation disabled; qualify custom models and compiler options separately."
+      ],
+      "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision."
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-198",
+      "aliases": [
+        "BIT-pytorch-2025-46148",
+        "CVE-2025-46148"
+      ],
+      "package": "torch",
+      "status": "proposed_not_approved",
+      "subject": "PairwiseDistance eager numerical mismatch",
+      "upstream_record": "https://raw.githubusercontent.com/pypa/advisory-database/main/vulns/torch/PYSEC-2025-198.yaml",
+      "scopes": [
+        {
+          "profile": "torch-2.6-cpu",
+          "version": "2.6.0+cpu",
+          "lock_path": "environments/torch-2.6-cpu/uv.lock",
+          "lock_sha256": "29a92202bde3b95c89e949b2597b9224315de9b4e5aa48343117d835b3f3a845",
+          "audit_inventory_sha256": "4cb1e10e17f487b00600c550d0cc8ba0d58da1b188624a68b5be84a0442f20ad"
+        },
+        {
+          "profile": "torch-2.6-cu124",
+          "version": "2.6.0+cu124",
+          "lock_path": "environments/torch-2.6-cu124/uv.lock",
+          "lock_sha256": "46a127bf004833b97b44445111bc45c710da0892fae0f604c9e867b6a84780a0",
+          "audit_inventory_sha256": "39e88ce511b4cee23899e0890c708ba30884546c3eadef34765491f46ffffc9b"
+        }
+      ],
+      "assessment": "See the individual PYSEC-2025-198 row in docs/v1-risk-treatment-proposal.md.",
+      "risk_category": "operator_or_compiler_path",
+      "mitigations": [
+        "Recommend the qualified Torch 2.13 pair for new installations.",
+        "Keep built-in model and metadata hash verification enabled.",
+        "Load only trusted models and metadata; do not accept adversarial model uploads.",
+        "Keep default model compilation disabled; qualify custom models and compiler options separately."
+      ],
+      "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision."
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-199",
+      "aliases": [
+        "BIT-pytorch-2025-46149",
+        "CVE-2025-46149"
+      ],
+      "package": "torch",
+      "status": "proposed_not_approved",
+      "subject": "Fold under Inductor: assertion failure",
+      "upstream_record": "https://raw.githubusercontent.com/pypa/advisory-database/main/vulns/torch/PYSEC-2025-199.yaml",
+      "scopes": [
+        {
+          "profile": "torch-2.6-cpu",
+          "version": "2.6.0+cpu",
+          "lock_path": "environments/torch-2.6-cpu/uv.lock",
+          "lock_sha256": "29a92202bde3b95c89e949b2597b9224315de9b4e5aa48343117d835b3f3a845",
+          "audit_inventory_sha256": "4cb1e10e17f487b00600c550d0cc8ba0d58da1b188624a68b5be84a0442f20ad"
+        },
+        {
+          "profile": "torch-2.6-cu124",
+          "version": "2.6.0+cu124",
+          "lock_path": "environments/torch-2.6-cu124/uv.lock",
+          "lock_sha256": "46a127bf004833b97b44445111bc45c710da0892fae0f604c9e867b6a84780a0",
+          "audit_inventory_sha256": "39e88ce511b4cee23899e0890c708ba30884546c3eadef34765491f46ffffc9b"
+        }
+      ],
+      "assessment": "See the individual PYSEC-2025-199 row in docs/v1-risk-treatment-proposal.md.",
+      "risk_category": "operator_or_compiler_path",
+      "mitigations": [
+        "Recommend the qualified Torch 2.13 pair for new installations.",
+        "Keep built-in model and metadata hash verification enabled.",
+        "Load only trusted models and metadata; do not accept adversarial model uploads.",
+        "Keep default model compilation disabled; qualify custom models and compiler options separately."
+      ],
+      "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision."
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-200",
+      "aliases": [
+        "BIT-pytorch-2025-46150",
+        "CVE-2025-46150"
+      ],
+      "package": "torch",
+      "status": "proposed_not_approved",
+      "subject": "Compiled FractionalMaxPool2d numerical mismatch",
+      "upstream_record": "https://raw.githubusercontent.com/pypa/advisory-database/main/vulns/torch/PYSEC-2025-200.yaml",
+      "scopes": [
+        {
+          "profile": "torch-2.6-cpu",
+          "version": "2.6.0+cpu",
+          "lock_path": "environments/torch-2.6-cpu/uv.lock",
+          "lock_sha256": "29a92202bde3b95c89e949b2597b9224315de9b4e5aa48343117d835b3f3a845",
+          "audit_inventory_sha256": "4cb1e10e17f487b00600c550d0cc8ba0d58da1b188624a68b5be84a0442f20ad"
+        },
+        {
+          "profile": "torch-2.6-cu124",
+          "version": "2.6.0+cu124",
+          "lock_path": "environments/torch-2.6-cu124/uv.lock",
+          "lock_sha256": "46a127bf004833b97b44445111bc45c710da0892fae0f604c9e867b6a84780a0",
+          "audit_inventory_sha256": "39e88ce511b4cee23899e0890c708ba30884546c3eadef34765491f46ffffc9b"
+        }
+      ],
+      "assessment": "See the individual PYSEC-2025-200 row in docs/v1-risk-treatment-proposal.md.",
+      "risk_category": "operator_or_compiler_path",
+      "mitigations": [
+        "Recommend the qualified Torch 2.13 pair for new installations.",
+        "Keep built-in model and metadata hash verification enabled.",
+        "Load only trusted models and metadata; do not accept adversarial model uploads.",
+        "Keep default model compilation disabled; qualify custom models and compiler options separately."
+      ],
+      "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision."
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-201",
+      "aliases": [
+        "BIT-pytorch-2025-46152",
+        "CVE-2025-46152"
+      ],
+      "package": "torch",
+      "status": "proposed_not_approved",
+      "subject": "Out-of-range bitwise right shift output",
+      "upstream_record": "https://raw.githubusercontent.com/pypa/advisory-database/main/vulns/torch/PYSEC-2025-201.yaml",
+      "scopes": [
+        {
+          "profile": "torch-2.6-cpu",
+          "version": "2.6.0+cpu",
+          "lock_path": "environments/torch-2.6-cpu/uv.lock",
+          "lock_sha256": "29a92202bde3b95c89e949b2597b9224315de9b4e5aa48343117d835b3f3a845",
+          "audit_inventory_sha256": "4cb1e10e17f487b00600c550d0cc8ba0d58da1b188624a68b5be84a0442f20ad"
+        },
+        {
+          "profile": "torch-2.6-cu124",
+          "version": "2.6.0+cu124",
+          "lock_path": "environments/torch-2.6-cu124/uv.lock",
+          "lock_sha256": "46a127bf004833b97b44445111bc45c710da0892fae0f604c9e867b6a84780a0",
+          "audit_inventory_sha256": "39e88ce511b4cee23899e0890c708ba30884546c3eadef34765491f46ffffc9b"
+        }
+      ],
+      "assessment": "See the individual PYSEC-2025-201 row in docs/v1-risk-treatment-proposal.md.",
+      "risk_category": "operator_or_compiler_path",
+      "mitigations": [
+        "Recommend the qualified Torch 2.13 pair for new installations.",
+        "Keep built-in model and metadata hash verification enabled.",
+        "Load only trusted models and metadata; do not accept adversarial model uploads.",
+        "Keep default model compilation disabled; qualify custom models and compiler options separately."
+      ],
+      "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision."
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-202",
+      "aliases": [
+        "BIT-pytorch-2025-46153",
+        "CVE-2025-46153"
+      ],
+      "package": "torch",
+      "status": "proposed_not_approved",
+      "subject": "Dropout random fallback decomposition mismatch",
+      "upstream_record": "https://raw.githubusercontent.com/pypa/advisory-database/main/vulns/torch/PYSEC-2025-202.yaml",
+      "scopes": [
+        {
+          "profile": "torch-2.6-cpu",
+          "version": "2.6.0+cpu",
+          "lock_path": "environments/torch-2.6-cpu/uv.lock",
+          "lock_sha256": "29a92202bde3b95c89e949b2597b9224315de9b4e5aa48343117d835b3f3a845",
+          "audit_inventory_sha256": "4cb1e10e17f487b00600c550d0cc8ba0d58da1b188624a68b5be84a0442f20ad"
+        },
+        {
+          "profile": "torch-2.6-cu124",
+          "version": "2.6.0+cu124",
+          "lock_path": "environments/torch-2.6-cu124/uv.lock",
+          "lock_sha256": "46a127bf004833b97b44445111bc45c710da0892fae0f604c9e867b6a84780a0",
+          "audit_inventory_sha256": "39e88ce511b4cee23899e0890c708ba30884546c3eadef34765491f46ffffc9b"
+        }
+      ],
+      "assessment": "See the individual PYSEC-2025-202 row in docs/v1-risk-treatment-proposal.md.",
+      "risk_category": "operator_or_compiler_path",
+      "mitigations": [
+        "Recommend the qualified Torch 2.13 pair for new installations.",
+        "Keep built-in model and metadata hash verification enabled.",
+        "Load only trusted models and metadata; do not accept adversarial model uploads.",
+        "Keep default model compilation disabled; qualify custom models and compiler options separately."
+      ],
+      "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision."
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-203",
+      "aliases": [
+        "BIT-pytorch-2025-55551",
+        "CVE-2025-55551"
+      ],
+      "package": "torch",
+      "status": "proposed_not_approved",
+      "subject": "LU with sliced tensors: denial of service",
+      "upstream_record": "https://raw.githubusercontent.com/pypa/advisory-database/main/vulns/torch/PYSEC-2025-203.yaml",
+      "scopes": [
+        {
+          "profile": "torch-2.6-cpu",
+          "version": "2.6.0+cpu",
+          "lock_path": "environments/torch-2.6-cpu/uv.lock",
+          "lock_sha256": "29a92202bde3b95c89e949b2597b9224315de9b4e5aa48343117d835b3f3a845",
+          "audit_inventory_sha256": "4cb1e10e17f487b00600c550d0cc8ba0d58da1b188624a68b5be84a0442f20ad"
+        },
+        {
+          "profile": "torch-2.7-cpu",
+          "version": "2.7.1+cpu",
+          "lock_path": "environments/torch-2.7-cpu/uv.lock",
+          "lock_sha256": "3c0162272be688c64280ef255419424e000d2b4ebb792b023e4aed26986297b6",
+          "audit_inventory_sha256": "206ede9208e654ebc51cb432d5fa8c5117590cc440d887c70ad256e09f9b80cf"
+        },
+        {
+          "profile": "torch-2.8-cpu",
+          "version": "2.8.0+cpu",
+          "lock_path": "environments/torch-2.8-cpu/uv.lock",
+          "lock_sha256": "b2a88b3299673b21cd021ea86642d820ce63f045b4245a483362ffbcdaa8dda3",
+          "audit_inventory_sha256": "be05486d99cb21bf18877ba496aa320c54a64b296a724cc6619471366628bcc0"
+        },
+        {
+          "profile": "torch-2.6-cu124",
+          "version": "2.6.0+cu124",
+          "lock_path": "environments/torch-2.6-cu124/uv.lock",
+          "lock_sha256": "46a127bf004833b97b44445111bc45c710da0892fae0f604c9e867b6a84780a0",
+          "audit_inventory_sha256": "39e88ce511b4cee23899e0890c708ba30884546c3eadef34765491f46ffffc9b"
+        },
+        {
+          "profile": "torch-2.7-cu126",
+          "version": "2.7.1+cu126",
+          "lock_path": "environments/torch-2.7-cu126/uv.lock",
+          "lock_sha256": "18709190b3d7b816a4343c2e33028bdce8b8bf2024b44566ae6f77873abaad3d",
+          "audit_inventory_sha256": "d76f2c236430c5f877118aa3a147d07ce4ec8a8086e74c68e4875f2fd4a25e8c"
+        },
+        {
+          "profile": "torch-2.8-cu126",
+          "version": "2.8.0+cu126",
+          "lock_path": "environments/torch-2.8-cu126/uv.lock",
+          "lock_sha256": "4efe3682a9c2b972b8ef865e6afabbe28ee8fe520c94c6b56b85d2ee83f01dfc",
+          "audit_inventory_sha256": "9be0941ea8421fc14993878e657a04af13a8af7bd624e79fa258afaeaa98c54d"
+        }
+      ],
+      "assessment": "See the individual PYSEC-2025-203 row in docs/v1-risk-treatment-proposal.md.",
+      "risk_category": "operator_or_compiler_path",
+      "mitigations": [
+        "Recommend the qualified Torch 2.13 pair for new installations.",
+        "Keep built-in model and metadata hash verification enabled.",
+        "Load only trusted models and metadata; do not accept adversarial model uploads.",
+        "Keep default model compilation disabled; qualify custom models and compiler options separately."
+      ],
+      "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision."
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-204",
+      "aliases": [
+        "BIT-pytorch-2025-55552",
+        "CVE-2025-55552"
+      ],
+      "package": "torch",
+      "status": "proposed_not_approved",
+      "subject": "Combined rot90/randn_like behavior",
+      "upstream_record": "https://raw.githubusercontent.com/pypa/advisory-database/main/vulns/torch/PYSEC-2025-204.yaml",
+      "scopes": [
+        {
+          "profile": "torch-2.6-cpu",
+          "version": "2.6.0+cpu",
+          "lock_path": "environments/torch-2.6-cpu/uv.lock",
+          "lock_sha256": "29a92202bde3b95c89e949b2597b9224315de9b4e5aa48343117d835b3f3a845",
+          "audit_inventory_sha256": "4cb1e10e17f487b00600c550d0cc8ba0d58da1b188624a68b5be84a0442f20ad"
+        },
+        {
+          "profile": "torch-2.7-cpu",
+          "version": "2.7.1+cpu",
+          "lock_path": "environments/torch-2.7-cpu/uv.lock",
+          "lock_sha256": "3c0162272be688c64280ef255419424e000d2b4ebb792b023e4aed26986297b6",
+          "audit_inventory_sha256": "206ede9208e654ebc51cb432d5fa8c5117590cc440d887c70ad256e09f9b80cf"
+        },
+        {
+          "profile": "torch-2.8-cpu",
+          "version": "2.8.0+cpu",
+          "lock_path": "environments/torch-2.8-cpu/uv.lock",
+          "lock_sha256": "b2a88b3299673b21cd021ea86642d820ce63f045b4245a483362ffbcdaa8dda3",
+          "audit_inventory_sha256": "be05486d99cb21bf18877ba496aa320c54a64b296a724cc6619471366628bcc0"
+        },
+        {
+          "profile": "torch-2.6-cu124",
+          "version": "2.6.0+cu124",
+          "lock_path": "environments/torch-2.6-cu124/uv.lock",
+          "lock_sha256": "46a127bf004833b97b44445111bc45c710da0892fae0f604c9e867b6a84780a0",
+          "audit_inventory_sha256": "39e88ce511b4cee23899e0890c708ba30884546c3eadef34765491f46ffffc9b"
+        },
+        {
+          "profile": "torch-2.7-cu126",
+          "version": "2.7.1+cu126",
+          "lock_path": "environments/torch-2.7-cu126/uv.lock",
+          "lock_sha256": "18709190b3d7b816a4343c2e33028bdce8b8bf2024b44566ae6f77873abaad3d",
+          "audit_inventory_sha256": "d76f2c236430c5f877118aa3a147d07ce4ec8a8086e74c68e4875f2fd4a25e8c"
+        },
+        {
+          "profile": "torch-2.8-cu126",
+          "version": "2.8.0+cu126",
+          "lock_path": "environments/torch-2.8-cu126/uv.lock",
+          "lock_sha256": "4efe3682a9c2b972b8ef865e6afabbe28ee8fe520c94c6b56b85d2ee83f01dfc",
+          "audit_inventory_sha256": "9be0941ea8421fc14993878e657a04af13a8af7bd624e79fa258afaeaa98c54d"
+        }
+      ],
+      "assessment": "See the individual PYSEC-2025-204 row in docs/v1-risk-treatment-proposal.md.",
+      "risk_category": "operator_or_compiler_path",
+      "mitigations": [
+        "Recommend the qualified Torch 2.13 pair for new installations.",
+        "Keep built-in model and metadata hash verification enabled.",
+        "Load only trusted models and metadata; do not accept adversarial model uploads.",
+        "Keep default model compilation disabled; qualify custom models and compiler options separately."
+      ],
+      "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision."
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-205",
+      "aliases": [
+        "BIT-pytorch-2025-55553",
+        "CVE-2025-55553"
+      ],
+      "package": "torch",
+      "status": "proposed_not_approved",
+      "subject": "proxy_tensor syntax failure",
+      "upstream_record": "https://raw.githubusercontent.com/pypa/advisory-database/main/vulns/torch/PYSEC-2025-205.yaml",
+      "scopes": [
+        {
+          "profile": "torch-2.6-cpu",
+          "version": "2.6.0+cpu",
+          "lock_path": "environments/torch-2.6-cpu/uv.lock",
+          "lock_sha256": "29a92202bde3b95c89e949b2597b9224315de9b4e5aa48343117d835b3f3a845",
+          "audit_inventory_sha256": "4cb1e10e17f487b00600c550d0cc8ba0d58da1b188624a68b5be84a0442f20ad"
+        },
+        {
+          "profile": "torch-2.6-cu124",
+          "version": "2.6.0+cu124",
+          "lock_path": "environments/torch-2.6-cu124/uv.lock",
+          "lock_sha256": "46a127bf004833b97b44445111bc45c710da0892fae0f604c9e867b6a84780a0",
+          "audit_inventory_sha256": "39e88ce511b4cee23899e0890c708ba30884546c3eadef34765491f46ffffc9b"
+        }
+      ],
+      "assessment": "See the individual PYSEC-2025-205 row in docs/v1-risk-treatment-proposal.md.",
+      "risk_category": "operator_or_compiler_path",
+      "mitigations": [
+        "Recommend the qualified Torch 2.13 pair for new installations.",
+        "Keep built-in model and metadata hash verification enabled.",
+        "Load only trusted models and metadata; do not accept adversarial model uploads.",
+        "Keep default model compilation disabled; qualify custom models and compiler options separately."
+      ],
+      "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision."
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-206",
+      "aliases": [
+        "BIT-pytorch-2025-55554",
+        "CVE-2025-55554"
+      ],
+      "package": "torch",
+      "status": "proposed_not_approved",
+      "subject": "nan_to_num followed by integer conversion: overflow",
+      "upstream_record": "https://raw.githubusercontent.com/pypa/advisory-database/main/vulns/torch/PYSEC-2025-206.yaml",
+      "scopes": [
+        {
+          "profile": "torch-2.6-cpu",
+          "version": "2.6.0+cpu",
+          "lock_path": "environments/torch-2.6-cpu/uv.lock",
+          "lock_sha256": "29a92202bde3b95c89e949b2597b9224315de9b4e5aa48343117d835b3f3a845",
+          "audit_inventory_sha256": "4cb1e10e17f487b00600c550d0cc8ba0d58da1b188624a68b5be84a0442f20ad"
+        },
+        {
+          "profile": "torch-2.7-cpu",
+          "version": "2.7.1+cpu",
+          "lock_path": "environments/torch-2.7-cpu/uv.lock",
+          "lock_sha256": "3c0162272be688c64280ef255419424e000d2b4ebb792b023e4aed26986297b6",
+          "audit_inventory_sha256": "206ede9208e654ebc51cb432d5fa8c5117590cc440d887c70ad256e09f9b80cf"
+        },
+        {
+          "profile": "torch-2.8-cpu",
+          "version": "2.8.0+cpu",
+          "lock_path": "environments/torch-2.8-cpu/uv.lock",
+          "lock_sha256": "b2a88b3299673b21cd021ea86642d820ce63f045b4245a483362ffbcdaa8dda3",
+          "audit_inventory_sha256": "be05486d99cb21bf18877ba496aa320c54a64b296a724cc6619471366628bcc0"
+        },
+        {
+          "profile": "torch-2.6-cu124",
+          "version": "2.6.0+cu124",
+          "lock_path": "environments/torch-2.6-cu124/uv.lock",
+          "lock_sha256": "46a127bf004833b97b44445111bc45c710da0892fae0f604c9e867b6a84780a0",
+          "audit_inventory_sha256": "39e88ce511b4cee23899e0890c708ba30884546c3eadef34765491f46ffffc9b"
+        },
+        {
+          "profile": "torch-2.7-cu126",
+          "version": "2.7.1+cu126",
+          "lock_path": "environments/torch-2.7-cu126/uv.lock",
+          "lock_sha256": "18709190b3d7b816a4343c2e33028bdce8b8bf2024b44566ae6f77873abaad3d",
+          "audit_inventory_sha256": "d76f2c236430c5f877118aa3a147d07ce4ec8a8086e74c68e4875f2fd4a25e8c"
+        },
+        {
+          "profile": "torch-2.8-cu126",
+          "version": "2.8.0+cu126",
+          "lock_path": "environments/torch-2.8-cu126/uv.lock",
+          "lock_sha256": "4efe3682a9c2b972b8ef865e6afabbe28ee8fe520c94c6b56b85d2ee83f01dfc",
+          "audit_inventory_sha256": "9be0941ea8421fc14993878e657a04af13a8af7bd624e79fa258afaeaa98c54d"
+        }
+      ],
+      "assessment": "See the individual PYSEC-2025-206 row in docs/v1-risk-treatment-proposal.md.",
+      "risk_category": "operator_or_compiler_path",
+      "mitigations": [
+        "Recommend the qualified Torch 2.13 pair for new installations.",
+        "Keep built-in model and metadata hash verification enabled.",
+        "Load only trusted models and metadata; do not accept adversarial model uploads.",
+        "Keep default model compilation disabled; qualify custom models and compiler options separately."
+      ],
+      "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision."
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-207",
+      "aliases": [
+        "BIT-pytorch-2025-55557",
+        "CVE-2025-55557"
+      ],
+      "package": "torch",
+      "status": "proposed_not_approved",
+      "subject": "Compiled cummin: name error",
+      "upstream_record": "https://raw.githubusercontent.com/pypa/advisory-database/main/vulns/torch/PYSEC-2025-207.yaml",
+      "scopes": [
+        {
+          "profile": "torch-2.6-cpu",
+          "version": "2.6.0+cpu",
+          "lock_path": "environments/torch-2.6-cpu/uv.lock",
+          "lock_sha256": "29a92202bde3b95c89e949b2597b9224315de9b4e5aa48343117d835b3f3a845",
+          "audit_inventory_sha256": "4cb1e10e17f487b00600c550d0cc8ba0d58da1b188624a68b5be84a0442f20ad"
+        },
+        {
+          "profile": "torch-2.6-cu124",
+          "version": "2.6.0+cu124",
+          "lock_path": "environments/torch-2.6-cu124/uv.lock",
+          "lock_sha256": "46a127bf004833b97b44445111bc45c710da0892fae0f604c9e867b6a84780a0",
+          "audit_inventory_sha256": "39e88ce511b4cee23899e0890c708ba30884546c3eadef34765491f46ffffc9b"
+        }
+      ],
+      "assessment": "See the individual PYSEC-2025-207 row in docs/v1-risk-treatment-proposal.md.",
+      "risk_category": "operator_or_compiler_path",
+      "mitigations": [
+        "Recommend the qualified Torch 2.13 pair for new installations.",
+        "Keep built-in model and metadata hash verification enabled.",
+        "Load only trusted models and metadata; do not accept adversarial model uploads.",
+        "Keep default model compilation disabled; qualify custom models and compiler options separately."
+      ],
+      "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision."
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-208",
+      "aliases": [
+        "BIT-pytorch-2025-55558",
+        "CVE-2025-55558"
+      ],
+      "package": "torch",
+      "status": "proposed_not_approved",
+      "subject": "Compiled Conv2d/hardshrink/view/mv combination",
+      "upstream_record": "https://raw.githubusercontent.com/pypa/advisory-database/main/vulns/torch/PYSEC-2025-208.yaml",
+      "scopes": [
+        {
+          "profile": "torch-2.6-cpu",
+          "version": "2.6.0+cpu",
+          "lock_path": "environments/torch-2.6-cpu/uv.lock",
+          "lock_sha256": "29a92202bde3b95c89e949b2597b9224315de9b4e5aa48343117d835b3f3a845",
+          "audit_inventory_sha256": "4cb1e10e17f487b00600c550d0cc8ba0d58da1b188624a68b5be84a0442f20ad"
+        },
+        {
+          "profile": "torch-2.6-cu124",
+          "version": "2.6.0+cu124",
+          "lock_path": "environments/torch-2.6-cu124/uv.lock",
+          "lock_sha256": "46a127bf004833b97b44445111bc45c710da0892fae0f604c9e867b6a84780a0",
+          "audit_inventory_sha256": "39e88ce511b4cee23899e0890c708ba30884546c3eadef34765491f46ffffc9b"
+        }
+      ],
+      "assessment": "See the individual PYSEC-2025-208 row in docs/v1-risk-treatment-proposal.md.",
+      "risk_category": "operator_or_compiler_path",
+      "mitigations": [
+        "Recommend the qualified Torch 2.13 pair for new installations.",
+        "Keep built-in model and metadata hash verification enabled.",
+        "Load only trusted models and metadata; do not accept adversarial model uploads.",
+        "Keep default model compilation disabled; qualify custom models and compiler options separately."
+      ],
+      "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision."
+    },
+    {
+      "vulnerability_id": "PYSEC-2025-209",
+      "aliases": [
+        "BIT-pytorch-2025-55560",
+        "CVE-2025-55560"
+      ],
+      "package": "torch",
+      "status": "proposed_not_approved",
+      "subject": "Compiled sparse/dense conversion failure",
+      "upstream_record": "https://raw.githubusercontent.com/pypa/advisory-database/main/vulns/torch/PYSEC-2025-209.yaml",
+      "scopes": [
+        {
+          "profile": "torch-2.6-cpu",
+          "version": "2.6.0+cpu",
+          "lock_path": "environments/torch-2.6-cpu/uv.lock",
+          "lock_sha256": "29a92202bde3b95c89e949b2597b9224315de9b4e5aa48343117d835b3f3a845",
+          "audit_inventory_sha256": "4cb1e10e17f487b00600c550d0cc8ba0d58da1b188624a68b5be84a0442f20ad"
+        },
+        {
+          "profile": "torch-2.6-cu124",
+          "version": "2.6.0+cu124",
+          "lock_path": "environments/torch-2.6-cu124/uv.lock",
+          "lock_sha256": "46a127bf004833b97b44445111bc45c710da0892fae0f604c9e867b6a84780a0",
+          "audit_inventory_sha256": "39e88ce511b4cee23899e0890c708ba30884546c3eadef34765491f46ffffc9b"
+        }
+      ],
+      "assessment": "See the individual PYSEC-2025-209 row in docs/v1-risk-treatment-proposal.md.",
+      "risk_category": "operator_or_compiler_path",
+      "mitigations": [
+        "Recommend the qualified Torch 2.13 pair for new installations.",
+        "Keep built-in model and metadata hash verification enabled.",
+        "Load only trusted models and metadata; do not accept adversarial model uploads.",
+        "Keep default model compilation disabled; qualify custom models and compiler options separately."
+      ],
+      "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision."
+    },
+    {
+      "vulnerability_id": "PYSEC-2026-139",
+      "aliases": [
+        "BIT-pytorch-2026-4538",
+        "CVE-2026-4538"
+      ],
+      "package": "torch",
+      "status": "proposed_not_approved",
+      "subject": "PT2 deserialization: code execution concern",
+      "upstream_record": "https://raw.githubusercontent.com/pypa/advisory-database/main/vulns/torch/PYSEC-2026-139.yaml",
+      "scopes": [
+        {
+          "profile": "torch-2.6-cpu",
+          "version": "2.6.0+cpu",
+          "lock_path": "environments/torch-2.6-cpu/uv.lock",
+          "lock_sha256": "29a92202bde3b95c89e949b2597b9224315de9b4e5aa48343117d835b3f3a845",
+          "audit_inventory_sha256": "4cb1e10e17f487b00600c550d0cc8ba0d58da1b188624a68b5be84a0442f20ad"
+        },
+        {
+          "profile": "torch-2.7-cpu",
+          "version": "2.7.1+cpu",
+          "lock_path": "environments/torch-2.7-cpu/uv.lock",
+          "lock_sha256": "3c0162272be688c64280ef255419424e000d2b4ebb792b023e4aed26986297b6",
+          "audit_inventory_sha256": "206ede9208e654ebc51cb432d5fa8c5117590cc440d887c70ad256e09f9b80cf"
+        },
+        {
+          "profile": "torch-2.8-cpu",
+          "version": "2.8.0+cpu",
+          "lock_path": "environments/torch-2.8-cpu/uv.lock",
+          "lock_sha256": "b2a88b3299673b21cd021ea86642d820ce63f045b4245a483362ffbcdaa8dda3",
+          "audit_inventory_sha256": "be05486d99cb21bf18877ba496aa320c54a64b296a724cc6619471366628bcc0"
+        },
+        {
+          "profile": "torch-2.9-cpu",
+          "version": "2.9.1+cpu",
+          "lock_path": "environments/torch-2.9-cpu/uv.lock",
+          "lock_sha256": "9a97dfc7f85160de309bbeafa3a9a29b1c727d3d494fcff5e5d37d1c52dc3a24",
+          "audit_inventory_sha256": "90b3c5a25c48e3eff93a5e008796041dd8ce8e161527b418a9c3b1889df4fe87"
+        },
+        {
+          "profile": "torch-2.10-cpu",
+          "version": "2.10.0+cpu",
+          "lock_path": "environments/torch-2.10-cpu/uv.lock",
+          "lock_sha256": "45f3ebe40dc1f63438ef3b65152a2b05d305335fe364fcd9789b0d1f7eaac6e8",
+          "audit_inventory_sha256": "819130e70d338aaeee5416fc0e5b864c150f762763cba83a3e2b10febe6180fb"
+        },
+        {
+          "profile": "torch-2.6-cu124",
+          "version": "2.6.0+cu124",
+          "lock_path": "environments/torch-2.6-cu124/uv.lock",
+          "lock_sha256": "46a127bf004833b97b44445111bc45c710da0892fae0f604c9e867b6a84780a0",
+          "audit_inventory_sha256": "39e88ce511b4cee23899e0890c708ba30884546c3eadef34765491f46ffffc9b"
+        },
+        {
+          "profile": "torch-2.7-cu126",
+          "version": "2.7.1+cu126",
+          "lock_path": "environments/torch-2.7-cu126/uv.lock",
+          "lock_sha256": "18709190b3d7b816a4343c2e33028bdce8b8bf2024b44566ae6f77873abaad3d",
+          "audit_inventory_sha256": "d76f2c236430c5f877118aa3a147d07ce4ec8a8086e74c68e4875f2fd4a25e8c"
+        },
+        {
+          "profile": "torch-2.8-cu126",
+          "version": "2.8.0+cu126",
+          "lock_path": "environments/torch-2.8-cu126/uv.lock",
+          "lock_sha256": "4efe3682a9c2b972b8ef865e6afabbe28ee8fe520c94c6b56b85d2ee83f01dfc",
+          "audit_inventory_sha256": "9be0941ea8421fc14993878e657a04af13a8af7bd624e79fa258afaeaa98c54d"
+        },
+        {
+          "profile": "torch-2.9-cu130",
+          "version": "2.9.1+cu130",
+          "lock_path": "environments/torch-2.9-cu130/uv.lock",
+          "lock_sha256": "50b446751c101e25deea87f1f3bf4e94043924586c03e31442af0a94bba445f0",
+          "audit_inventory_sha256": "6d01647e2292d6cae9bc2583f9c804555fcd0a5abc485001e2fefdec808bf81f"
+        },
+        {
+          "profile": "torch-2.10-cu130",
+          "version": "2.10.0+cu130",
+          "lock_path": "environments/torch-2.10-cu130/uv.lock",
+          "lock_sha256": "d7243add305793179d5e017aa7ddda93de3a9b0e0658da4baf888c8e6b83176f",
+          "audit_inventory_sha256": "4e82172e2da118d45c3e40d2b58da5c2dcd14d8ae2582c891cca14ce9de51457"
+        }
+      ],
+      "assessment": "See the individual PYSEC-2026-139 row in docs/v1-risk-treatment-proposal.md.",
+      "risk_category": "active_model_loading",
+      "mitigations": [
+        "Recommend the qualified Torch 2.13 pair for new installations.",
+        "Keep built-in model and metadata hash verification enabled.",
+        "Load only trusted models and metadata; do not accept adversarial model uploads.",
+        "Keep default model compilation disabled; qualify custom models and compiler options separately."
+      ],
+      "residual_risk": "The affected loader is active. Hashes authenticate selected bytes but do not make a malicious custom or trusted-source model safe.",
+      "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision."
+    },
+    {
+      "vulnerability_id": "PYSEC-2026-1970",
+      "aliases": [
+        "BIT-pytorch-2025-3730",
+        "CVE-2025-3730",
+        "GHSA-887c-mr87-cxwp"
+      ],
+      "package": "torch",
+      "status": "proposed_not_approved",
+      "subject": "ctc_loss: denial of service",
+      "upstream_record": "https://raw.githubusercontent.com/pypa/advisory-database/main/vulns/torch/PYSEC-2026-1970.yaml",
+      "scopes": [
+        {
+          "profile": "torch-2.7-cpu",
+          "version": "2.7.1+cpu",
+          "lock_path": "environments/torch-2.7-cpu/uv.lock",
+          "lock_sha256": "3c0162272be688c64280ef255419424e000d2b4ebb792b023e4aed26986297b6",
+          "audit_inventory_sha256": "206ede9208e654ebc51cb432d5fa8c5117590cc440d887c70ad256e09f9b80cf"
+        },
+        {
+          "profile": "torch-2.7-cu126",
+          "version": "2.7.1+cu126",
+          "lock_path": "environments/torch-2.7-cu126/uv.lock",
+          "lock_sha256": "18709190b3d7b816a4343c2e33028bdce8b8bf2024b44566ae6f77873abaad3d",
+          "audit_inventory_sha256": "d76f2c236430c5f877118aa3a147d07ce4ec8a8086e74c68e4875f2fd4a25e8c"
+        }
+      ],
+      "assessment": "See the individual PYSEC-2026-1970 row in docs/v1-risk-treatment-proposal.md.",
+      "risk_category": "operator_or_compiler_path",
+      "mitigations": [
+        "Recommend the qualified Torch 2.13 pair for new installations.",
+        "Keep built-in model and metadata hash verification enabled.",
+        "Load only trusted models and metadata; do not accept adversarial model uploads.",
+        "Keep default model compilation disabled; qualify custom models and compiler options separately."
+      ],
+      "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision."
+    },
+    {
+      "vulnerability_id": "PYSEC-2026-2286",
+      "aliases": [
+        "CVE-2026-24747",
+        "GHSA-63cw-57p8-fm3p"
+      ],
+      "package": "torch",
+      "status": "proposed_not_approved",
+      "subject": "weights_only checkpoint unpickler: memory corruption/code execution",
+      "upstream_record": "https://raw.githubusercontent.com/pypa/advisory-database/main/vulns/torch/PYSEC-2026-2286.yaml",
+      "scopes": [
+        {
+          "profile": "torch-2.6-cpu",
+          "version": "2.6.0+cpu",
+          "lock_path": "environments/torch-2.6-cpu/uv.lock",
+          "lock_sha256": "29a92202bde3b95c89e949b2597b9224315de9b4e5aa48343117d835b3f3a845",
+          "audit_inventory_sha256": "4cb1e10e17f487b00600c550d0cc8ba0d58da1b188624a68b5be84a0442f20ad"
+        },
+        {
+          "profile": "torch-2.7-cpu",
+          "version": "2.7.1+cpu",
+          "lock_path": "environments/torch-2.7-cpu/uv.lock",
+          "lock_sha256": "3c0162272be688c64280ef255419424e000d2b4ebb792b023e4aed26986297b6",
+          "audit_inventory_sha256": "206ede9208e654ebc51cb432d5fa8c5117590cc440d887c70ad256e09f9b80cf"
+        },
+        {
+          "profile": "torch-2.8-cpu",
+          "version": "2.8.0+cpu",
+          "lock_path": "environments/torch-2.8-cpu/uv.lock",
+          "lock_sha256": "b2a88b3299673b21cd021ea86642d820ce63f045b4245a483362ffbcdaa8dda3",
+          "audit_inventory_sha256": "be05486d99cb21bf18877ba496aa320c54a64b296a724cc6619471366628bcc0"
+        },
+        {
+          "profile": "torch-2.9-cpu",
+          "version": "2.9.1+cpu",
+          "lock_path": "environments/torch-2.9-cpu/uv.lock",
+          "lock_sha256": "9a97dfc7f85160de309bbeafa3a9a29b1c727d3d494fcff5e5d37d1c52dc3a24",
+          "audit_inventory_sha256": "90b3c5a25c48e3eff93a5e008796041dd8ce8e161527b418a9c3b1889df4fe87"
+        },
+        {
+          "profile": "torch-2.6-cu124",
+          "version": "2.6.0+cu124",
+          "lock_path": "environments/torch-2.6-cu124/uv.lock",
+          "lock_sha256": "46a127bf004833b97b44445111bc45c710da0892fae0f604c9e867b6a84780a0",
+          "audit_inventory_sha256": "39e88ce511b4cee23899e0890c708ba30884546c3eadef34765491f46ffffc9b"
+        },
+        {
+          "profile": "torch-2.7-cu126",
+          "version": "2.7.1+cu126",
+          "lock_path": "environments/torch-2.7-cu126/uv.lock",
+          "lock_sha256": "18709190b3d7b816a4343c2e33028bdce8b8bf2024b44566ae6f77873abaad3d",
+          "audit_inventory_sha256": "d76f2c236430c5f877118aa3a147d07ce4ec8a8086e74c68e4875f2fd4a25e8c"
+        },
+        {
+          "profile": "torch-2.8-cu126",
+          "version": "2.8.0+cu126",
+          "lock_path": "environments/torch-2.8-cu126/uv.lock",
+          "lock_sha256": "4efe3682a9c2b972b8ef865e6afabbe28ee8fe520c94c6b56b85d2ee83f01dfc",
+          "audit_inventory_sha256": "9be0941ea8421fc14993878e657a04af13a8af7bd624e79fa258afaeaa98c54d"
+        },
+        {
+          "profile": "torch-2.9-cu130",
+          "version": "2.9.1+cu130",
+          "lock_path": "environments/torch-2.9-cu130/uv.lock",
+          "lock_sha256": "50b446751c101e25deea87f1f3bf4e94043924586c03e31442af0a94bba445f0",
+          "audit_inventory_sha256": "6d01647e2292d6cae9bc2583f9c804555fcd0a5abc485001e2fefdec808bf81f"
+        }
+      ],
+      "assessment": "See the individual PYSEC-2026-2286 row in docs/v1-risk-treatment-proposal.md.",
+      "risk_category": "active_model_loading",
+      "mitigations": [
+        "Recommend the qualified Torch 2.13 pair for new installations.",
+        "Keep built-in model and metadata hash verification enabled.",
+        "Load only trusted models and metadata; do not accept adversarial model uploads.",
+        "Keep default model compilation disabled; qualify custom models and compiler options separately."
+      ],
+      "residual_risk": "The affected loader is active. Hashes authenticate selected bytes but do not make a malicious custom or trusted-source model safe.",
+      "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision."
+    },
+    {
+      "vulnerability_id": "CVE-2026-137940",
+      "aliases": [
+        "GHSA-rr9w-vmjp-9cg9"
+      ],
+      "package": "pillow",
+      "status": "proposed_not_approved",
+      "subject": "Pillow ImageMath integer division and modulo hardware exception",
+      "upstream_record": "https://github.com/advisories/GHSA-rr9w-vmjp-9cg9",
+      "scopes": [
+        {
+          "profile": "root",
+          "version": "13.0.0",
+          "lock_path": "uv.lock",
+          "lock_sha256": "c02ec9993692a6bde4d1b62de3ecfa6de9103b8469e9713820076a99d199cdee",
+          "audit_inventory_sha256": "443282a44ca2730eb7622556faa922ffc89e532b6f6d777b513d6f8b052da9c2"
+        },
+        {
+          "profile": "torch-2.6-cpu",
+          "version": "13.0.0",
+          "lock_path": "environments/torch-2.6-cpu/uv.lock",
+          "lock_sha256": "29a92202bde3b95c89e949b2597b9224315de9b4e5aa48343117d835b3f3a845",
+          "audit_inventory_sha256": "4cb1e10e17f487b00600c550d0cc8ba0d58da1b188624a68b5be84a0442f20ad"
+        },
+        {
+          "profile": "torch-2.7-cpu",
+          "version": "13.0.0",
+          "lock_path": "environments/torch-2.7-cpu/uv.lock",
+          "lock_sha256": "3c0162272be688c64280ef255419424e000d2b4ebb792b023e4aed26986297b6",
+          "audit_inventory_sha256": "206ede9208e654ebc51cb432d5fa8c5117590cc440d887c70ad256e09f9b80cf"
+        },
+        {
+          "profile": "torch-2.8-cpu",
+          "version": "13.0.0",
+          "lock_path": "environments/torch-2.8-cpu/uv.lock",
+          "lock_sha256": "b2a88b3299673b21cd021ea86642d820ce63f045b4245a483362ffbcdaa8dda3",
+          "audit_inventory_sha256": "be05486d99cb21bf18877ba496aa320c54a64b296a724cc6619471366628bcc0"
+        },
+        {
+          "profile": "torch-2.9-cpu",
+          "version": "13.0.0",
+          "lock_path": "environments/torch-2.9-cpu/uv.lock",
+          "lock_sha256": "9a97dfc7f85160de309bbeafa3a9a29b1c727d3d494fcff5e5d37d1c52dc3a24",
+          "audit_inventory_sha256": "90b3c5a25c48e3eff93a5e008796041dd8ce8e161527b418a9c3b1889df4fe87"
+        },
+        {
+          "profile": "torch-2.10-cpu",
+          "version": "13.0.0",
+          "lock_path": "environments/torch-2.10-cpu/uv.lock",
+          "lock_sha256": "45f3ebe40dc1f63438ef3b65152a2b05d305335fe364fcd9789b0d1f7eaac6e8",
+          "audit_inventory_sha256": "819130e70d338aaeee5416fc0e5b864c150f762763cba83a3e2b10febe6180fb"
+        },
+        {
+          "profile": "torch-2.11-cpu",
+          "version": "13.0.0",
+          "lock_path": "environments/torch-2.11-cpu/uv.lock",
+          "lock_sha256": "165743e56f68f677baad5b5b169d14bf8bcfee2689bfb4a33109898630017c1b",
+          "audit_inventory_sha256": "443282a44ca2730eb7622556faa922ffc89e532b6f6d777b513d6f8b052da9c2"
+        },
+        {
+          "profile": "torch-2.12-cpu",
+          "version": "13.0.0",
+          "lock_path": "environments/torch-2.12-cpu/uv.lock",
+          "lock_sha256": "9d7d6a4353e668faf8e35986af13b2f84bd2ed2f04349cf499a3ddf48b969037",
+          "audit_inventory_sha256": "c43ae7252c6f85597bedff9239638eabea1373b102e1236b6fedf8a323f8a93a"
+        },
+        {
+          "profile": "torch-2.13-cpu",
+          "version": "13.0.0",
+          "lock_path": "environments/torch-2.13-cpu/uv.lock",
+          "lock_sha256": "39b4e569d08f641bcd848f038c55a29250f3d5694d2e5039e11d85f0bc8b31d8",
+          "audit_inventory_sha256": "b44bb54d91807fa4d427df192b266e24006f60a8cb806565bd99d45f79d94627"
+        },
+        {
+          "profile": "torch-2.6-cu124",
+          "version": "13.0.0",
+          "lock_path": "environments/torch-2.6-cu124/uv.lock",
+          "lock_sha256": "46a127bf004833b97b44445111bc45c710da0892fae0f604c9e867b6a84780a0",
+          "audit_inventory_sha256": "39e88ce511b4cee23899e0890c708ba30884546c3eadef34765491f46ffffc9b"
+        },
+        {
+          "profile": "torch-2.7-cu126",
+          "version": "13.0.0",
+          "lock_path": "environments/torch-2.7-cu126/uv.lock",
+          "lock_sha256": "18709190b3d7b816a4343c2e33028bdce8b8bf2024b44566ae6f77873abaad3d",
+          "audit_inventory_sha256": "d76f2c236430c5f877118aa3a147d07ce4ec8a8086e74c68e4875f2fd4a25e8c"
+        },
+        {
+          "profile": "torch-2.8-cu126",
+          "version": "13.0.0",
+          "lock_path": "environments/torch-2.8-cu126/uv.lock",
+          "lock_sha256": "4efe3682a9c2b972b8ef865e6afabbe28ee8fe520c94c6b56b85d2ee83f01dfc",
+          "audit_inventory_sha256": "9be0941ea8421fc14993878e657a04af13a8af7bd624e79fa258afaeaa98c54d"
+        },
+        {
+          "profile": "torch-2.9-cu130",
+          "version": "13.0.0",
+          "lock_path": "environments/torch-2.9-cu130/uv.lock",
+          "lock_sha256": "50b446751c101e25deea87f1f3bf4e94043924586c03e31442af0a94bba445f0",
+          "audit_inventory_sha256": "6d01647e2292d6cae9bc2583f9c804555fcd0a5abc485001e2fefdec808bf81f"
+        },
+        {
+          "profile": "torch-2.10-cu130",
+          "version": "13.0.0",
+          "lock_path": "environments/torch-2.10-cu130/uv.lock",
+          "lock_sha256": "d7243add305793179d5e017aa7ddda93de3a9b0e0658da4baf888c8e6b83176f",
+          "audit_inventory_sha256": "4e82172e2da118d45c3e40d2b58da5c2dcd14d8ae2582c891cca14ce9de51457"
+        },
+        {
+          "profile": "torch-2.11-cu130",
+          "version": "13.0.0",
+          "lock_path": "environments/torch-2.11-cu130/uv.lock",
+          "lock_sha256": "8471198dbe637a3587a1f72e22774f6bdca734e55dd90797e9bcf466196537f9",
+          "audit_inventory_sha256": "e2626c21617bd81088628f427dcf31b787ba822fb46fd06c6329d174cc36ac67"
+        },
+        {
+          "profile": "torch-2.12-cu130",
+          "version": "13.0.0",
+          "lock_path": "environments/torch-2.12-cu130/uv.lock",
+          "lock_sha256": "08e60a41c3e06933a475bcbd58839273f37c8a63c99bc56d2fe5debd71aec390",
+          "audit_inventory_sha256": "fc1ae6ebb436eb2004b6b6e3e0d78355b1a3fabdb6953b355c062bbee7b63de7"
+        },
+        {
+          "profile": "torch-2.13-cu130",
+          "version": "13.0.0",
+          "lock_path": "environments/torch-2.13-cu130/uv.lock",
+          "lock_sha256": "a9c925cb1e95c3e347fe4ac5ce23e6f61c290f299b3aa9bb247788f5b09417df",
+          "audit_inventory_sha256": "dd78319094f9bdb67a97050383d83d3ddc88dad4bfcbea0801421ff0c5f1064a"
+        }
+      ],
+      "assessment": "Pillow 13.0.0 is the latest upstream PyPI release with no patched version available. The advisory affects PIL.ImageMath integer division and modulo evaluation; Facetorch does not import or call ImageMath anywhere in its production codebase.",
+      "risk_category": "unused_optional_module",
+      "mitigations": [
+        "Release contracts reject any Facetorch production-source use of ImageMath while this exception exists.",
+        "Facetorch uses Pillow strictly for standard image decoding and RGB conversion, not expression evaluation.",
+        "The exception is time-bounded and restricted to Pillow 13.0.0 pending an upstream patched release."
+      ],
+      "residual_risk": "Application code calling PIL.ImageMath directly in the same environment would still invoke Pillow 13.0.0 until upstream ships a patched version.",
+      "removal_condition": "Remove and upgrade all 17 lockfiles as soon as Pillow publishes a patched release addressing CVE-2026-137940."
+    },
+    {
+      "vulnerability_id": "GHSA-xmj3-9gf7-h52w",
+      "aliases": [
+        "GHSA-xmj3-9gf7-h52w"
+      ],
+      "package": "setuptools",
+      "status": "proposed_not_approved",
+      "subject": "setuptools Windows path escape via namespace_packages.txt during legacy wheel installation",
+      "upstream_record": "https://github.com/advisories/GHSA-xmj3-9gf7-h52w",
+      "scopes": [
+        {
+          "profile": "root",
+          "version": "81.0.0",
+          "lock_path": "uv.lock",
+          "lock_sha256": "c02ec9993692a6bde4d1b62de3ecfa6de9103b8469e9713820076a99d199cdee",
+          "audit_inventory_sha256": "443282a44ca2730eb7622556faa922ffc89e532b6f6d777b513d6f8b052da9c2"
+        },
+        {
+          "profile": "torch-2.11-cpu",
+          "version": "81.0.0",
+          "lock_path": "environments/torch-2.11-cpu/uv.lock",
+          "lock_sha256": "165743e56f68f677baad5b5b169d14bf8bcfee2689bfb4a33109898630017c1b",
+          "audit_inventory_sha256": "443282a44ca2730eb7622556faa922ffc89e532b6f6d777b513d6f8b052da9c2"
+        },
+        {
+          "profile": "torch-2.11-cu130",
+          "version": "81.0.0",
+          "lock_path": "environments/torch-2.11-cu130/uv.lock",
+          "lock_sha256": "8471198dbe637a3587a1f72e22774f6bdca734e55dd90797e9bcf466196537f9",
+          "audit_inventory_sha256": "e2626c21617bd81088628f427dcf31b787ba822fb46fd06c6329d174cc36ac67"
+        },
+        {
+          "profile": "torch-2.12-cpu",
+          "version": "81.0.0",
+          "lock_path": "environments/torch-2.12-cpu/uv.lock",
+          "lock_sha256": "9d7d6a4353e668faf8e35986af13b2f84bd2ed2f04349cf499a3ddf48b969037",
+          "audit_inventory_sha256": "c43ae7252c6f85597bedff9239638eabea1373b102e1236b6fedf8a323f8a93a"
+        },
+        {
+          "profile": "torch-2.12-cu130",
+          "version": "81.0.0",
+          "lock_path": "environments/torch-2.12-cu130/uv.lock",
+          "lock_sha256": "08e60a41c3e06933a475bcbd58839273f37c8a63c99bc56d2fe5debd71aec390",
+          "audit_inventory_sha256": "fc1ae6ebb436eb2004b6b6e3e0d78355b1a3fabdb6953b355c062bbee7b63de7"
+        }
+      ],
+      "assessment": "Torch 2.11.0 and 2.12.1 metadata pin setuptools<82, pinning these five profiles to 81.0.0 while all twelve other profiles and the isolated build backend run patched setuptools 84.2.1. The low-severity advisory affects Windows legacy wheel installation via namespace_packages.txt; Facetorch's official platform and release targets are Linux x86-64.",
+      "risk_category": "platform_and_packaging_path",
+      "mitigations": [
+        "Facetorch builds distributions with an isolated patched setuptools==84.2.1 build backend.",
+        "All twelve non-constrained dependency profiles are upgraded to patched setuptools 84.2.1.",
+        "Official release and runtime targets are Linux x86-64; runtime inference does not install legacy wheels."
+      ],
+      "residual_risk": "Experimental Windows installations manually installing untrusted legacy wheels in a Torch 2.11/2.12 environment remain exposed.",
+      "removal_condition": "Remove when validated Torch 2.11 and 2.12 patches no longer require setuptools<82, or when those runtime lines are retired."
+    }
+  ]
+}

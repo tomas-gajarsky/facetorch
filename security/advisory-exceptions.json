@@ -10,19 +10,19 @@
         "GHSA-h35f-9h28-mq5c"
       ],
       "package": "setuptools",
-      "versions": ["81.0.0"],
+      "versions": [
+        "81.0.0"
+      ],
       "profiles": [
         "root",
-        "torch-2.6-cpu",
-        "torch-2.6-cu124",
         "torch-2.11-cpu",
         "torch-2.11-cu130",
         "torch-2.12-cpu",
         "torch-2.12-cu130"
       ],
       "status": "approved",
-      "approved_on": "2026-09-02",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
       "rationale": "Torch 2.11.0 and 2.12.1 require setuptools<82. The advisory affects Unicode-normalization handling while building source distributions on macOS; Facetorch's official platform and release builders are Linux.",
       "mitigations": [
@@ -35,13 +35,22 @@
     },
     {
       "vulnerability_id": "CVE-2025-3730",
-      "aliases": ["GHSA-887c-mr87-cxwp"],
+      "aliases": [
+        "GHSA-887c-mr87-cxwp"
+      ],
       "package": "torch",
-      "versions": ["2.6.0", "2.6.0+cpu", "2.6.0+cu124"],
-      "profiles": ["torch-2.6-cpu", "torch-2.6-cu124"],
+      "versions": [
+        "2.6.0",
+        "2.6.0+cpu",
+        "2.6.0+cu124"
+      ],
+      "profiles": [
+        "torch-2.6-cpu",
+        "torch-2.6-cu124"
+      ],
       "status": "approved",
-      "approved_on": "2026-08-22",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
       "rationale": "The local denial-of-service advisory affects torch.nn.functional.ctc_loss. Facetorch does not call that API; Torch 2.6 remains the validated CUDA 12.4 production cohort alongside the separately validated Torch 2.7-2.13 runtime lines.",
       "mitigations": [
@@ -54,13 +63,22 @@
     },
     {
       "vulnerability_id": "CVE-2025-2999",
-      "aliases": ["GHSA-vgrw-7cvw-pwgx"],
+      "aliases": [
+        "GHSA-vgrw-7cvw-pwgx"
+      ],
       "package": "torch",
-      "versions": ["2.6.0", "2.6.0+cpu", "2.6.0+cu124"],
-      "profiles": ["torch-2.6-cpu", "torch-2.6-cu124"],
+      "versions": [
+        "2.6.0",
+        "2.6.0+cpu",
+        "2.6.0+cu124"
+      ],
+      "profiles": [
+        "torch-2.6-cpu",
+        "torch-2.6-cu124"
+      ],
       "status": "approved",
-      "approved_on": "2026-08-22",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
       "rationale": "The local memory-corruption advisory affects torch.nn.utils.rnn.unpack_sequence. Facetorch does not call that API; Torch 2.6 remains the validated CUDA 12.4 production cohort alongside the separately validated Torch 2.7-2.13 runtime lines.",
       "mitigations": [
@@ -73,13 +91,22 @@
     },
     {
       "vulnerability_id": "CVE-2025-2998",
-      "aliases": ["GHSA-f4hp-rmr7-r7v8"],
+      "aliases": [
+        "GHSA-f4hp-rmr7-r7v8"
+      ],
       "package": "torch",
-      "versions": ["2.6.0", "2.6.0+cpu", "2.6.0+cu124"],
-      "profiles": ["torch-2.6-cpu", "torch-2.6-cu124"],
+      "versions": [
+        "2.6.0",
+        "2.6.0+cpu",
+        "2.6.0+cu124"
+      ],
+      "profiles": [
+        "torch-2.6-cpu",
+        "torch-2.6-cu124"
+      ],
       "status": "approved",
-      "approved_on": "2026-08-22",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
       "rationale": "The local memory-consumption advisory affects torch.nn.utils.rnn.pad_packed_sequence. Facetorch does not call that API; Torch 2.6 remains the validated CUDA 12.4 production cohort alongside the separately validated Torch 2.7-2.13 runtime lines.",
       "mitigations": [
@@ -92,13 +119,22 @@
     },
     {
       "vulnerability_id": "CVE-2025-2953",
-      "aliases": ["GHSA-3749-ghw9-m3mg"],
+      "aliases": [
+        "GHSA-3749-ghw9-m3mg"
+      ],
       "package": "torch",
-      "versions": ["2.6.0", "2.6.0+cpu", "2.6.0+cu124"],
-      "profiles": ["torch-2.6-cpu", "torch-2.6-cu124"],
+      "versions": [
+        "2.6.0",
+        "2.6.0+cpu",
+        "2.6.0+cu124"
+      ],
+      "profiles": [
+        "torch-2.6-cpu",
+        "torch-2.6-cu124"
+      ],
       "status": "approved",
-      "approved_on": "2026-08-30",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
       "rationale": "The local denial-of-service advisory affects torch.mkldnn_max_pool2d. Facetorch does not call that API; Torch 2.6 remains the validated CUDA 12.4 production cohort.",
       "mitigations": [
@@ -111,13 +147,22 @@
     },
     {
       "vulnerability_id": "CVE-2025-2148",
-      "aliases": ["GHSA-c678-jfcj-6jmf"],
+      "aliases": [
+        "GHSA-c678-jfcj-6jmf"
+      ],
       "package": "torch",
-      "versions": ["2.6.0", "2.6.0+cpu", "2.6.0+cu124"],
-      "profiles": ["torch-2.6-cpu", "torch-2.6-cu124"],
+      "versions": [
+        "2.6.0",
+        "2.6.0+cpu",
+        "2.6.0+cu124"
+      ],
+      "profiles": [
+        "torch-2.6-cpu",
+        "torch-2.6-cu124"
+      ],
       "status": "approved",
-      "approved_on": "2026-08-30",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
       "rationale": "The memory-corruption advisory affects torch.ops.profiler._call_end_callbacks_on_jit_fut. Facetorch does not call that internal profiler API or expose it through analyzer inputs.",
       "mitigations": [
@@ -130,13 +175,22 @@
     },
     {
       "vulnerability_id": "CVE-2025-3001",
-      "aliases": ["GHSA-qfhq-4f3w-5fph"],
+      "aliases": [
+        "GHSA-qfhq-4f3w-5fph"
+      ],
       "package": "torch",
-      "versions": ["2.6.0", "2.6.0+cpu", "2.6.0+cu124"],
-      "profiles": ["torch-2.6-cpu", "torch-2.6-cu124"],
+      "versions": [
+        "2.6.0",
+        "2.6.0+cpu",
+        "2.6.0+cu124"
+      ],
+      "profiles": [
+        "torch-2.6-cpu",
+        "torch-2.6-cu124"
+      ],
       "status": "approved",
-      "approved_on": "2026-08-30",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
       "rationale": "The local memory-corruption advisory affects torch.lstm_cell. Facetorch does not call that API and none of its default analyzer components is an LSTM.",
       "mitigations": [
@@ -149,13 +203,22 @@
     },
     {
       "vulnerability_id": "CVE-2025-2149",
-      "aliases": ["GHSA-x3gm-94wq-g975"],
+      "aliases": [
+        "GHSA-x3gm-94wq-g975"
+      ],
       "package": "torch",
-      "versions": ["2.6.0", "2.6.0+cpu", "2.6.0+cu124"],
-      "profiles": ["torch-2.6-cpu", "torch-2.6-cu124"],
+      "versions": [
+        "2.6.0",
+        "2.6.0+cpu",
+        "2.6.0+cu124"
+      ],
+      "profiles": [
+        "torch-2.6-cpu",
+        "torch-2.6-cu124"
+      ],
       "status": "approved",
-      "approved_on": "2026-08-30",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
       "rationale": "The improper-initialization advisory affects the quantized nnq_Sigmoid operator. Facetorch does not call that operator and its approved model artifacts are not quantized models.",
       "mitigations": [
@@ -168,7 +231,9 @@
     },
     {
       "vulnerability_id": "CVE-2025-3000",
-      "aliases": ["GHSA-rrmf-rvhw-rf47"],
+      "aliases": [
+        "GHSA-rrmf-rvhw-rf47"
+      ],
       "package": "torch",
       "versions": [
         "2.6.0",
@@ -186,8 +251,8 @@
         "torch-2.11-cu130"
       ],
       "status": "approved",
-      "approved_on": "2026-08-30",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
       "rationale": "The local memory-corruption advisory requires scripting a class with a bare list or tuple value annotation. Facetorch calls torch.jit.script only on a locally constructed nn.Sequential of packaged transform modules and does not compile user-provided source or class declarations.",
       "mitigations": [
@@ -211,10 +276,10 @@
         "torch-2.7-cpu"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "unpack_sequence: memory corruption. No packed-sequence unpacking target or direct production call was found. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "unpack_sequence: memory corruption. See the individual CVE-2025-2999 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -222,8 +287,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.7.1+cpu in torch-2.7-cpu (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "CVE-2025-2999",
@@ -238,10 +304,10 @@
         "torch-2.8-cpu"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "unpack_sequence: memory corruption. No packed-sequence unpacking target or direct production call was found. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "unpack_sequence: memory corruption. See the individual CVE-2025-2999 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -249,8 +315,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.8.0+cpu in torch-2.8-cpu (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "CVE-2025-2999",
@@ -265,10 +332,10 @@
         "torch-2.7-cu126"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "unpack_sequence: memory corruption. No packed-sequence unpacking target or direct production call was found. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "unpack_sequence: memory corruption. See the individual CVE-2025-2999 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -276,8 +343,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.7.1+cu126 in torch-2.7-cu126 (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "CVE-2025-2999",
@@ -292,10 +360,10 @@
         "torch-2.8-cu126"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "unpack_sequence: memory corruption. No packed-sequence unpacking target or direct production call was found. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "unpack_sequence: memory corruption. See the individual CVE-2025-2999 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -303,8 +371,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.8.0+cu126 in torch-2.8-cu126 (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "CVE-2025-3001",
@@ -319,10 +388,10 @@
         "torch-2.7-cpu"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "lstm_cell: memory corruption. No lstm_cell target or direct production call was found. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "lstm_cell: memory corruption. See the individual CVE-2025-3001 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -330,8 +399,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.7.1+cpu in torch-2.7-cpu (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "CVE-2025-3001",
@@ -346,10 +416,10 @@
         "torch-2.8-cpu"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "lstm_cell: memory corruption. No lstm_cell target or direct production call was found. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "lstm_cell: memory corruption. See the individual CVE-2025-3001 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -357,8 +427,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.8.0+cpu in torch-2.8-cpu (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "CVE-2025-3001",
@@ -373,10 +444,10 @@
         "torch-2.9-cpu"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "lstm_cell: memory corruption. No lstm_cell target or direct production call was found. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "lstm_cell: memory corruption. See the individual CVE-2025-3001 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -384,8 +455,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.9.1+cpu in torch-2.9-cpu (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "CVE-2025-3001",
@@ -400,10 +472,10 @@
         "torch-2.7-cu126"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "lstm_cell: memory corruption. No lstm_cell target or direct production call was found. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "lstm_cell: memory corruption. See the individual CVE-2025-3001 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -411,8 +483,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.7.1+cu126 in torch-2.7-cu126 (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "CVE-2025-3001",
@@ -427,10 +500,10 @@
         "torch-2.8-cu126"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "lstm_cell: memory corruption. No lstm_cell target or direct production call was found. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "lstm_cell: memory corruption. See the individual CVE-2025-3001 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -438,8 +511,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.8.0+cu126 in torch-2.8-cu126 (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "CVE-2025-3001",
@@ -454,10 +528,10 @@
         "torch-2.9-cu130"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "lstm_cell: memory corruption. No lstm_cell target or direct production call was found. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "lstm_cell: memory corruption. See the individual CVE-2025-3001 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -465,8 +539,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.9.1+cu130 in torch-2.9-cu130 (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-194",
@@ -483,10 +558,10 @@
         "torch-2.7-cpu"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "TorchScript class annotation: memory corruption. Shipped transforms use controlled `nn.Sequential` scripting; the reported bare list/tuple class-annotation trigger was not found in production source. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "TorchScript class annotation: memory corruption. See the individual PYSEC-2025-194 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -494,8 +569,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.7.1+cpu in torch-2.7-cpu (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-194",
@@ -512,10 +588,10 @@
         "torch-2.8-cpu"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "TorchScript class annotation: memory corruption. Shipped transforms use controlled `nn.Sequential` scripting; the reported bare list/tuple class-annotation trigger was not found in production source. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "TorchScript class annotation: memory corruption. See the individual PYSEC-2025-194 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -523,8 +599,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.8.0+cpu in torch-2.8-cpu (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-194",
@@ -541,10 +618,10 @@
         "torch-2.9-cpu"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "TorchScript class annotation: memory corruption. Shipped transforms use controlled `nn.Sequential` scripting; the reported bare list/tuple class-annotation trigger was not found in production source. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "TorchScript class annotation: memory corruption. See the individual PYSEC-2025-194 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -552,8 +629,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.9.1+cpu in torch-2.9-cpu (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-194",
@@ -570,10 +648,10 @@
         "torch-2.10-cpu"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "TorchScript class annotation: memory corruption. Shipped transforms use controlled `nn.Sequential` scripting; the reported bare list/tuple class-annotation trigger was not found in production source. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "TorchScript class annotation: memory corruption. See the individual PYSEC-2025-194 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -581,8 +659,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.10.0+cpu in torch-2.10-cpu (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-194",
@@ -599,10 +678,10 @@
         "torch-2.12-cpu"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "TorchScript class annotation: memory corruption. Shipped transforms use controlled `nn.Sequential` scripting; the reported bare list/tuple class-annotation trigger was not found in production source. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "TorchScript class annotation: memory corruption. See the individual PYSEC-2025-194 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -610,8 +689,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.12.1+cpu in torch-2.12-cpu (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-194",
@@ -628,10 +708,10 @@
         "torch-2.7-cu126"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "TorchScript class annotation: memory corruption. Shipped transforms use controlled `nn.Sequential` scripting; the reported bare list/tuple class-annotation trigger was not found in production source. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "TorchScript class annotation: memory corruption. See the individual PYSEC-2025-194 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -639,8 +719,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.7.1+cu126 in torch-2.7-cu126 (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-194",
@@ -657,10 +738,10 @@
         "torch-2.8-cu126"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "TorchScript class annotation: memory corruption. Shipped transforms use controlled `nn.Sequential` scripting; the reported bare list/tuple class-annotation trigger was not found in production source. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "TorchScript class annotation: memory corruption. See the individual PYSEC-2025-194 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -668,8 +749,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.8.0+cu126 in torch-2.8-cu126 (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-194",
@@ -686,10 +768,10 @@
         "torch-2.9-cu130"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "TorchScript class annotation: memory corruption. Shipped transforms use controlled `nn.Sequential` scripting; the reported bare list/tuple class-annotation trigger was not found in production source. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "TorchScript class annotation: memory corruption. See the individual PYSEC-2025-194 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -697,8 +779,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.9.1+cu130 in torch-2.9-cu130 (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-194",
@@ -715,10 +798,10 @@
         "torch-2.10-cu130"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "TorchScript class annotation: memory corruption. Shipped transforms use controlled `nn.Sequential` scripting; the reported bare list/tuple class-annotation trigger was not found in production source. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "TorchScript class annotation: memory corruption. See the individual PYSEC-2025-194 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -726,8 +809,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.10.0+cu130 in torch-2.10-cu130 (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-194",
@@ -744,10 +828,10 @@
         "torch-2.12-cu130"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "TorchScript class annotation: memory corruption. Shipped transforms use controlled `nn.Sequential` scripting; the reported bare list/tuple class-annotation trigger was not found in production source. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "TorchScript class annotation: memory corruption. See the individual PYSEC-2025-194 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -755,8 +839,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.12.1+cu130 in torch-2.12-cu130 (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-198",
@@ -772,10 +857,10 @@
         "torch-2.6-cpu"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "PairwiseDistance eager numerical mismatch. No PairwiseDistance call was found, but exported vector norms are present. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "PairwiseDistance eager numerical mismatch. See the individual PYSEC-2025-198 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -783,8 +868,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.6.0+cpu in torch-2.6-cpu (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-198",
@@ -800,10 +886,10 @@
         "torch-2.6-cu124"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "PairwiseDistance eager numerical mismatch. No PairwiseDistance call was found, but exported vector norms are present. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "PairwiseDistance eager numerical mismatch. See the individual PYSEC-2025-198 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -811,8 +897,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.6.0+cu124 in torch-2.6-cu124 (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-199",
@@ -828,10 +915,10 @@
         "torch-2.6-cpu"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "Fold under Inductor: assertion failure. No Fold/col2im target; default model inference does not invoke Inductor. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "Fold under Inductor: assertion failure. See the individual PYSEC-2025-199 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -839,8 +926,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.6.0+cpu in torch-2.6-cpu (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-199",
@@ -856,10 +944,10 @@
         "torch-2.6-cu124"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "Fold under Inductor: assertion failure. No Fold/col2im target; default model inference does not invoke Inductor. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "Fold under Inductor: assertion failure. See the individual PYSEC-2025-199 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -867,8 +955,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.6.0+cu124 in torch-2.6-cu124 (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-200",
@@ -884,10 +973,10 @@
         "torch-2.6-cpu"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "Compiled FractionalMaxPool2d numerical mismatch. No FractionalMaxPool2d target; default model inference does not invoke Inductor. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "Compiled FractionalMaxPool2d numerical mismatch. See the individual PYSEC-2025-200 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -895,8 +984,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.6.0+cpu in torch-2.6-cpu (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-200",
@@ -912,10 +1002,10 @@
         "torch-2.6-cu124"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "Compiled FractionalMaxPool2d numerical mismatch. No FractionalMaxPool2d target; default model inference does not invoke Inductor. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "Compiled FractionalMaxPool2d numerical mismatch. See the individual PYSEC-2025-200 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -923,8 +1013,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.6.0+cu124 in torch-2.6-cu124 (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-201",
@@ -940,10 +1031,10 @@
         "torch-2.6-cpu"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "Out-of-range bitwise right shift output. No bitwise-right-shift target was found. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "Out-of-range bitwise right shift output. See the individual PYSEC-2025-201 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -951,8 +1042,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.6.0+cpu in torch-2.6-cpu (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-201",
@@ -968,10 +1060,10 @@
         "torch-2.6-cu124"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "Out-of-range bitwise right shift output. No bitwise-right-shift target was found. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "Out-of-range bitwise right shift output. See the individual PYSEC-2025-201 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -979,8 +1071,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.6.0+cu124 in torch-2.6-cu124 (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-202",
@@ -996,10 +1089,10 @@
         "torch-2.6-cpu"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "Dropout random fallback decomposition mismatch. Dropout exists, but every serialized dropout node uses inference mode and default execution does not invoke Inductor. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "Dropout random fallback decomposition mismatch. See the individual PYSEC-2025-202 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -1007,8 +1100,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.6.0+cpu in torch-2.6-cpu (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-202",
@@ -1024,10 +1118,10 @@
         "torch-2.6-cu124"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "Dropout random fallback decomposition mismatch. Dropout exists, but every serialized dropout node uses inference mode and default execution does not invoke Inductor. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "Dropout random fallback decomposition mismatch. See the individual PYSEC-2025-202 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -1035,8 +1129,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.6.0+cu124 in torch-2.6-cu124 (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-203",
@@ -1052,10 +1147,10 @@
         "torch-2.6-cpu"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "LU with sliced tensors: denial of service. No LU target or direct production call was found. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "LU with sliced tensors: denial of service. See the individual PYSEC-2025-203 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -1063,8 +1158,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.6.0+cpu in torch-2.6-cpu (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-203",
@@ -1080,10 +1176,10 @@
         "torch-2.7-cpu"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "LU with sliced tensors: denial of service. No LU target or direct production call was found. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "LU with sliced tensors: denial of service. See the individual PYSEC-2025-203 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -1091,8 +1187,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.7.1+cpu in torch-2.7-cpu (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-203",
@@ -1108,10 +1205,10 @@
         "torch-2.8-cpu"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "LU with sliced tensors: denial of service. No LU target or direct production call was found. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "LU with sliced tensors: denial of service. See the individual PYSEC-2025-203 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -1119,8 +1216,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.8.0+cpu in torch-2.8-cpu (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-203",
@@ -1136,10 +1234,10 @@
         "torch-2.6-cu124"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "LU with sliced tensors: denial of service. No LU target or direct production call was found. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "LU with sliced tensors: denial of service. See the individual PYSEC-2025-203 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -1147,8 +1245,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.6.0+cu124 in torch-2.6-cu124 (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-203",
@@ -1164,10 +1263,10 @@
         "torch-2.7-cu126"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "LU with sliced tensors: denial of service. No LU target or direct production call was found. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "LU with sliced tensors: denial of service. See the individual PYSEC-2025-203 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -1175,8 +1274,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.7.1+cu126 in torch-2.7-cu126 (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-203",
@@ -1192,10 +1292,10 @@
         "torch-2.8-cu126"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "LU with sliced tensors: denial of service. No LU target or direct production call was found. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "LU with sliced tensors: denial of service. See the individual PYSEC-2025-203 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -1203,8 +1303,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.8.0+cu126 in torch-2.8-cu126 (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-204",
@@ -1220,10 +1321,10 @@
         "torch-2.6-cpu"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "Combined rot90/randn_like behavior. No rot90 or randn_like target was found. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "Combined rot90/randn_like behavior. See the individual PYSEC-2025-204 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -1231,8 +1332,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.6.0+cpu in torch-2.6-cpu (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-204",
@@ -1248,10 +1350,10 @@
         "torch-2.7-cpu"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "Combined rot90/randn_like behavior. No rot90 or randn_like target was found. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "Combined rot90/randn_like behavior. See the individual PYSEC-2025-204 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -1259,8 +1361,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.7.1+cpu in torch-2.7-cpu (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-204",
@@ -1276,10 +1379,10 @@
         "torch-2.8-cpu"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "Combined rot90/randn_like behavior. No rot90 or randn_like target was found. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "Combined rot90/randn_like behavior. See the individual PYSEC-2025-204 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -1287,8 +1390,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.8.0+cpu in torch-2.8-cpu (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-204",
@@ -1304,10 +1408,10 @@
         "torch-2.6-cu124"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "Combined rot90/randn_like behavior. No rot90 or randn_like target was found. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "Combined rot90/randn_like behavior. See the individual PYSEC-2025-204 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -1315,8 +1419,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.6.0+cu124 in torch-2.6-cu124 (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-204",
@@ -1332,10 +1437,10 @@
         "torch-2.7-cu126"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "Combined rot90/randn_like behavior. No rot90 or randn_like target was found. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "Combined rot90/randn_like behavior. See the individual PYSEC-2025-204 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -1343,8 +1448,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.7.1+cu126 in torch-2.7-cu126 (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-204",
@@ -1360,10 +1466,10 @@
         "torch-2.8-cu126"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "Combined rot90/randn_like behavior. No rot90 or randn_like target was found. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "Combined rot90/randn_like behavior. See the individual PYSEC-2025-204 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -1371,8 +1477,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.8.0+cu126 in torch-2.8-cu126 (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-205",
@@ -1388,10 +1495,10 @@
         "torch-2.6-cpu"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "proxy_tensor syntax failure. Default inference executes pinned programs without tracing through proxy_tensor. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "proxy_tensor syntax failure. See the individual PYSEC-2025-205 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -1399,8 +1506,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.6.0+cpu in torch-2.6-cpu (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-205",
@@ -1416,10 +1524,10 @@
         "torch-2.6-cu124"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "proxy_tensor syntax failure. Default inference executes pinned programs without tracing through proxy_tensor. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "proxy_tensor syntax failure. See the individual PYSEC-2025-205 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -1427,8 +1535,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.6.0+cu124 in torch-2.6-cu124 (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-206",
@@ -1444,10 +1553,10 @@
         "torch-2.6-cpu"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "nan_to_num followed by integer conversion: overflow. No nan_to_num target was found. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "nan_to_num followed by integer conversion: overflow. See the individual PYSEC-2025-206 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -1455,8 +1564,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.6.0+cpu in torch-2.6-cpu (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-206",
@@ -1472,10 +1582,10 @@
         "torch-2.7-cpu"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "nan_to_num followed by integer conversion: overflow. No nan_to_num target was found. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "nan_to_num followed by integer conversion: overflow. See the individual PYSEC-2025-206 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -1483,8 +1593,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.7.1+cpu in torch-2.7-cpu (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-206",
@@ -1500,10 +1611,10 @@
         "torch-2.8-cpu"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "nan_to_num followed by integer conversion: overflow. No nan_to_num target was found. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "nan_to_num followed by integer conversion: overflow. See the individual PYSEC-2025-206 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -1511,8 +1622,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.8.0+cpu in torch-2.8-cpu (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-206",
@@ -1528,10 +1640,10 @@
         "torch-2.6-cu124"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "nan_to_num followed by integer conversion: overflow. No nan_to_num target was found. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "nan_to_num followed by integer conversion: overflow. See the individual PYSEC-2025-206 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -1539,8 +1651,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.6.0+cu124 in torch-2.6-cu124 (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-206",
@@ -1556,10 +1669,10 @@
         "torch-2.7-cu126"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "nan_to_num followed by integer conversion: overflow. No nan_to_num target was found. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "nan_to_num followed by integer conversion: overflow. See the individual PYSEC-2025-206 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -1567,8 +1680,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.7.1+cu126 in torch-2.7-cu126 (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-206",
@@ -1584,10 +1698,10 @@
         "torch-2.8-cu126"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "nan_to_num followed by integer conversion: overflow. No nan_to_num target was found. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "nan_to_num followed by integer conversion: overflow. See the individual PYSEC-2025-206 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -1595,8 +1709,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.8.0+cu126 in torch-2.8-cu126 (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-207",
@@ -1612,10 +1727,10 @@
         "torch-2.6-cpu"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "Compiled cummin: name error. No cummin target; default model inference does not invoke Inductor. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "Compiled cummin: name error. See the individual PYSEC-2025-207 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -1623,8 +1738,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.6.0+cpu in torch-2.6-cpu (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-207",
@@ -1640,10 +1756,10 @@
         "torch-2.6-cu124"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "Compiled cummin: name error. No cummin target; default model inference does not invoke Inductor. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "Compiled cummin: name error. See the individual PYSEC-2025-207 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -1651,8 +1767,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.6.0+cu124 in torch-2.6-cu124 (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-208",
@@ -1668,10 +1785,10 @@
         "torch-2.6-cpu"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "Compiled Conv2d/hardshrink/view/mv combination. Convolution and view targets exist; hardshrink does not. Default model inference does not invoke Inductor. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "Compiled Conv2d/hardshrink/view/mv combination. See the individual PYSEC-2025-208 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -1679,8 +1796,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.6.0+cpu in torch-2.6-cpu (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-208",
@@ -1696,10 +1814,10 @@
         "torch-2.6-cu124"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "Compiled Conv2d/hardshrink/view/mv combination. Convolution and view targets exist; hardshrink does not. Default model inference does not invoke Inductor. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "Compiled Conv2d/hardshrink/view/mv combination. See the individual PYSEC-2025-208 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -1707,8 +1825,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.6.0+cu124 in torch-2.6-cu124 (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-209",
@@ -1724,10 +1843,10 @@
         "torch-2.6-cpu"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "Compiled sparse/dense conversion failure. No sparse-conversion target; default model inference does not invoke Inductor. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "Compiled sparse/dense conversion failure. See the individual PYSEC-2025-209 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -1735,8 +1854,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.6.0+cpu in torch-2.6-cpu (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2025-209",
@@ -1752,10 +1872,10 @@
         "torch-2.6-cu124"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "Compiled sparse/dense conversion failure. No sparse-conversion target; default model inference does not invoke Inductor. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "Compiled sparse/dense conversion failure. See the individual PYSEC-2025-209 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -1763,8 +1883,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.6.0+cu124 in torch-2.6-cu124 (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2026-139",
@@ -1780,10 +1901,10 @@
         "torch-2.6-cpu"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "PT2 deserialization: code execution concern. `torch.export.load` is the normal loader. The packaged artifacts have immutable trusted-source pins verified before loading by default. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "PT2 deserialization: code execution concern. See the individual PYSEC-2026-139 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -1791,8 +1912,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "The affected loader is active. Hashes authenticate selected bytes but do not make a malicious custom or trusted-source model safe.",
+      "upstream_constraint": "Scoped exception for torch 2.6.0+cpu in torch-2.6-cpu (active_model_loading).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2026-139",
@@ -1808,10 +1930,10 @@
         "torch-2.7-cpu"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "PT2 deserialization: code execution concern. `torch.export.load` is the normal loader. The packaged artifacts have immutable trusted-source pins verified before loading by default. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "PT2 deserialization: code execution concern. See the individual PYSEC-2026-139 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -1819,8 +1941,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "The affected loader is active. Hashes authenticate selected bytes but do not make a malicious custom or trusted-source model safe.",
+      "upstream_constraint": "Scoped exception for torch 2.7.1+cpu in torch-2.7-cpu (active_model_loading).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2026-139",
@@ -1836,10 +1959,10 @@
         "torch-2.8-cpu"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "PT2 deserialization: code execution concern. `torch.export.load` is the normal loader. The packaged artifacts have immutable trusted-source pins verified before loading by default. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "PT2 deserialization: code execution concern. See the individual PYSEC-2026-139 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -1847,8 +1970,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "The affected loader is active. Hashes authenticate selected bytes but do not make a malicious custom or trusted-source model safe.",
+      "upstream_constraint": "Scoped exception for torch 2.8.0+cpu in torch-2.8-cpu (active_model_loading).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2026-139",
@@ -1864,10 +1988,10 @@
         "torch-2.9-cpu"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "PT2 deserialization: code execution concern. `torch.export.load` is the normal loader. The packaged artifacts have immutable trusted-source pins verified before loading by default. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "PT2 deserialization: code execution concern. See the individual PYSEC-2026-139 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -1875,8 +1999,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "The affected loader is active. Hashes authenticate selected bytes but do not make a malicious custom or trusted-source model safe.",
+      "upstream_constraint": "Scoped exception for torch 2.9.1+cpu in torch-2.9-cpu (active_model_loading).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2026-139",
@@ -1892,10 +2017,10 @@
         "torch-2.10-cpu"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "PT2 deserialization: code execution concern. `torch.export.load` is the normal loader. The packaged artifacts have immutable trusted-source pins verified before loading by default. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "PT2 deserialization: code execution concern. See the individual PYSEC-2026-139 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -1903,8 +2028,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "The affected loader is active. Hashes authenticate selected bytes but do not make a malicious custom or trusted-source model safe.",
+      "upstream_constraint": "Scoped exception for torch 2.10.0+cpu in torch-2.10-cpu (active_model_loading).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2026-139",
@@ -1920,10 +2046,10 @@
         "torch-2.6-cu124"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "PT2 deserialization: code execution concern. `torch.export.load` is the normal loader. The packaged artifacts have immutable trusted-source pins verified before loading by default. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "PT2 deserialization: code execution concern. See the individual PYSEC-2026-139 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -1931,8 +2057,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "The affected loader is active. Hashes authenticate selected bytes but do not make a malicious custom or trusted-source model safe.",
+      "upstream_constraint": "Scoped exception for torch 2.6.0+cu124 in torch-2.6-cu124 (active_model_loading).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2026-139",
@@ -1948,10 +2075,10 @@
         "torch-2.7-cu126"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "PT2 deserialization: code execution concern. `torch.export.load` is the normal loader. The packaged artifacts have immutable trusted-source pins verified before loading by default. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "PT2 deserialization: code execution concern. See the individual PYSEC-2026-139 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -1959,8 +2086,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "The affected loader is active. Hashes authenticate selected bytes but do not make a malicious custom or trusted-source model safe.",
+      "upstream_constraint": "Scoped exception for torch 2.7.1+cu126 in torch-2.7-cu126 (active_model_loading).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2026-139",
@@ -1976,10 +2104,10 @@
         "torch-2.8-cu126"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "PT2 deserialization: code execution concern. `torch.export.load` is the normal loader. The packaged artifacts have immutable trusted-source pins verified before loading by default. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "PT2 deserialization: code execution concern. See the individual PYSEC-2026-139 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -1987,8 +2115,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "The affected loader is active. Hashes authenticate selected bytes but do not make a malicious custom or trusted-source model safe.",
+      "upstream_constraint": "Scoped exception for torch 2.8.0+cu126 in torch-2.8-cu126 (active_model_loading).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2026-139",
@@ -2004,10 +2133,10 @@
         "torch-2.9-cu130"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "PT2 deserialization: code execution concern. `torch.export.load` is the normal loader. The packaged artifacts have immutable trusted-source pins verified before loading by default. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "PT2 deserialization: code execution concern. See the individual PYSEC-2026-139 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -2015,8 +2144,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "The affected loader is active. Hashes authenticate selected bytes but do not make a malicious custom or trusted-source model safe.",
+      "upstream_constraint": "Scoped exception for torch 2.9.1+cu130 in torch-2.9-cu130 (active_model_loading).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2026-139",
@@ -2032,10 +2162,10 @@
         "torch-2.10-cu130"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "PT2 deserialization: code execution concern. `torch.export.load` is the normal loader. The packaged artifacts have immutable trusted-source pins verified before loading by default. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "PT2 deserialization: code execution concern. See the individual PYSEC-2026-139 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -2043,8 +2173,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "The affected loader is active. Hashes authenticate selected bytes but do not make a malicious custom or trusted-source model safe.",
+      "upstream_constraint": "Scoped exception for torch 2.10.0+cu130 in torch-2.10-cu130 (active_model_loading).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2026-1970",
@@ -2061,10 +2192,10 @@
         "torch-2.7-cpu"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "ctc_loss: denial of service. No ctc_loss target or direct production call was found. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "ctc_loss: denial of service. See the individual PYSEC-2026-1970 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -2072,8 +2203,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.7.1+cpu in torch-2.7-cpu (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2026-1970",
@@ -2090,10 +2222,10 @@
         "torch-2.7-cu126"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "ctc_loss: denial of service. No ctc_loss target or direct production call was found. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "ctc_loss: denial of service. See the individual PYSEC-2026-1970 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -2101,8 +2233,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "Inspection covers shipped programs and controlled transforms. Custom graphs, application Torch use and optional compilation may reach affected paths; declared numerical cases are not proof of immunity.",
+      "upstream_constraint": "Scoped exception for torch 2.7.1+cu126 in torch-2.7-cu126 (operator_or_compiler_path).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2026-2286",
@@ -2118,10 +2251,10 @@
         "torch-2.6-cpu"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "weights_only checkpoint unpickler: memory corruption/code execution. `torch.load(weights_only=True)` is used for alignment metadata and native checkpoints; default metadata is pinned and verified. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "weights_only checkpoint unpickler: memory corruption/code execution. See the individual PYSEC-2026-2286 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -2129,8 +2262,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "The affected loader is active. Hashes authenticate selected bytes but do not make a malicious custom or trusted-source model safe.",
+      "upstream_constraint": "Scoped exception for torch 2.6.0+cpu in torch-2.6-cpu (active_model_loading).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2026-2286",
@@ -2146,10 +2280,10 @@
         "torch-2.7-cpu"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "weights_only checkpoint unpickler: memory corruption/code execution. `torch.load(weights_only=True)` is used for alignment metadata and native checkpoints; default metadata is pinned and verified. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "weights_only checkpoint unpickler: memory corruption/code execution. See the individual PYSEC-2026-2286 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -2157,8 +2291,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "The affected loader is active. Hashes authenticate selected bytes but do not make a malicious custom or trusted-source model safe.",
+      "upstream_constraint": "Scoped exception for torch 2.7.1+cpu in torch-2.7-cpu (active_model_loading).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2026-2286",
@@ -2174,10 +2309,10 @@
         "torch-2.8-cpu"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "weights_only checkpoint unpickler: memory corruption/code execution. `torch.load(weights_only=True)` is used for alignment metadata and native checkpoints; default metadata is pinned and verified. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "weights_only checkpoint unpickler: memory corruption/code execution. See the individual PYSEC-2026-2286 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -2185,8 +2320,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "The affected loader is active. Hashes authenticate selected bytes but do not make a malicious custom or trusted-source model safe.",
+      "upstream_constraint": "Scoped exception for torch 2.8.0+cpu in torch-2.8-cpu (active_model_loading).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2026-2286",
@@ -2202,10 +2338,10 @@
         "torch-2.9-cpu"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "weights_only checkpoint unpickler: memory corruption/code execution. `torch.load(weights_only=True)` is used for alignment metadata and native checkpoints; default metadata is pinned and verified. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "weights_only checkpoint unpickler: memory corruption/code execution. See the individual PYSEC-2026-2286 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -2213,8 +2349,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "The affected loader is active. Hashes authenticate selected bytes but do not make a malicious custom or trusted-source model safe.",
+      "upstream_constraint": "Scoped exception for torch 2.9.1+cpu in torch-2.9-cpu (active_model_loading).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2026-2286",
@@ -2230,10 +2367,10 @@
         "torch-2.6-cu124"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "weights_only checkpoint unpickler: memory corruption/code execution. `torch.load(weights_only=True)` is used for alignment metadata and native checkpoints; default metadata is pinned and verified. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "weights_only checkpoint unpickler: memory corruption/code execution. See the individual PYSEC-2026-2286 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -2241,8 +2378,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "The affected loader is active. Hashes authenticate selected bytes but do not make a malicious custom or trusted-source model safe.",
+      "upstream_constraint": "Scoped exception for torch 2.6.0+cu124 in torch-2.6-cu124 (active_model_loading).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2026-2286",
@@ -2258,10 +2396,10 @@
         "torch-2.7-cu126"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "weights_only checkpoint unpickler: memory corruption/code execution. `torch.load(weights_only=True)` is used for alignment metadata and native checkpoints; default metadata is pinned and verified. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "weights_only checkpoint unpickler: memory corruption/code execution. See the individual PYSEC-2026-2286 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -2269,8 +2407,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "The affected loader is active. Hashes authenticate selected bytes but do not make a malicious custom or trusted-source model safe.",
+      "upstream_constraint": "Scoped exception for torch 2.7.1+cu126 in torch-2.7-cu126 (active_model_loading).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2026-2286",
@@ -2286,10 +2425,10 @@
         "torch-2.8-cu126"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "weights_only checkpoint unpickler: memory corruption/code execution. `torch.load(weights_only=True)` is used for alignment metadata and native checkpoints; default metadata is pinned and verified. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "weights_only checkpoint unpickler: memory corruption/code execution. See the individual PYSEC-2026-2286 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -2297,8 +2436,9 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "The affected loader is active. Hashes authenticate selected bytes but do not make a malicious custom or trusted-source model safe.",
+      "upstream_constraint": "Scoped exception for torch 2.8.0+cu126 in torch-2.8-cu126 (active_model_loading).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     },
     {
       "vulnerability_id": "PYSEC-2026-2286",
@@ -2314,10 +2454,10 @@
         "torch-2.9-cu130"
       ],
       "status": "approved",
-      "approved_on": "2026-09-06",
-      "expires_on": "2026-11-20",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
       "review_owner": "founder",
-      "rationale": "weights_only checkpoint unpickler: memory corruption/code execution. `torch.load(weights_only=True)` is used for alignment metadata and native checkpoints; default metadata is pinned and verified. The owner accepted the documented residual risk to retain broad Torch compatibility.",
+      "rationale": "weights_only checkpoint unpickler: memory corruption/code execution. See the individual PYSEC-2026-2286 row in docs/v1-risk-treatment-proposal.md.",
       "mitigations": [
         "Recommend the qualified Torch 2.13 pair for new installations.",
         "Keep built-in model and metadata hash verification enabled.",
@@ -2325,8 +2465,603 @@
         "Keep default model compilation disabled; qualify custom models and compiler options separately."
       ],
       "residual_risk": "The affected loader is active. Hashes authenticate selected bytes but do not make a malicious custom or trusted-source model safe.",
+      "upstream_constraint": "Scoped exception for torch 2.9.1+cu130 in torch-2.9-cu130 (active_model_loading).",
       "removal_condition": "Remove when an upstream backport/advisory correction resolves this exact profile and the complete audit and runtime checks confirm it. Otherwise review before expiry; any retirement requires a separate announced support decision.",
-      "approval_ref": "security/v1-advisory-approval-2026-09-06.json"
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
+    },
+    {
+      "vulnerability_id": "CVE-2026-137940",
+      "aliases": [
+        "GHSA-rr9w-vmjp-9cg9"
+      ],
+      "package": "pillow",
+      "versions": [
+        "13.0.0"
+      ],
+      "profiles": [
+        "root"
+      ],
+      "status": "approved",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
+      "review_owner": "founder",
+      "rationale": "Pillow ImageMath integer division and modulo hardware exception. Pillow 13.0.0 is the latest upstream PyPI release with no patched version available. The advisory affects PIL.ImageMath integer division and modulo evaluation; Facetorch does not import or call ImageMath anywhere in its production codebase.",
+      "mitigations": [
+        "Release contracts reject any Facetorch production-source use of ImageMath while this exception exists.",
+        "Facetorch uses Pillow strictly for standard image decoding and RGB conversion, not expression evaluation.",
+        "The exception is time-bounded and restricted to Pillow 13.0.0 pending an upstream patched release."
+      ],
+      "residual_risk": "Application code calling PIL.ImageMath directly in the same environment would still invoke Pillow 13.0.0 until upstream ships a patched version.",
+      "upstream_constraint": "Scoped exception for pillow 13.0.0 in root (unused_optional_module).",
+      "removal_condition": "Remove and upgrade all 17 lockfiles as soon as Pillow publishes a patched release addressing CVE-2026-137940.",
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
+    },
+    {
+      "vulnerability_id": "CVE-2026-137940",
+      "aliases": [
+        "GHSA-rr9w-vmjp-9cg9"
+      ],
+      "package": "pillow",
+      "versions": [
+        "13.0.0"
+      ],
+      "profiles": [
+        "torch-2.6-cpu"
+      ],
+      "status": "approved",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
+      "review_owner": "founder",
+      "rationale": "Pillow ImageMath integer division and modulo hardware exception. Pillow 13.0.0 is the latest upstream PyPI release with no patched version available. The advisory affects PIL.ImageMath integer division and modulo evaluation; Facetorch does not import or call ImageMath anywhere in its production codebase.",
+      "mitigations": [
+        "Release contracts reject any Facetorch production-source use of ImageMath while this exception exists.",
+        "Facetorch uses Pillow strictly for standard image decoding and RGB conversion, not expression evaluation.",
+        "The exception is time-bounded and restricted to Pillow 13.0.0 pending an upstream patched release."
+      ],
+      "residual_risk": "Application code calling PIL.ImageMath directly in the same environment would still invoke Pillow 13.0.0 until upstream ships a patched version.",
+      "upstream_constraint": "Scoped exception for pillow 13.0.0 in torch-2.6-cpu (unused_optional_module).",
+      "removal_condition": "Remove and upgrade all 17 lockfiles as soon as Pillow publishes a patched release addressing CVE-2026-137940.",
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
+    },
+    {
+      "vulnerability_id": "CVE-2026-137940",
+      "aliases": [
+        "GHSA-rr9w-vmjp-9cg9"
+      ],
+      "package": "pillow",
+      "versions": [
+        "13.0.0"
+      ],
+      "profiles": [
+        "torch-2.7-cpu"
+      ],
+      "status": "approved",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
+      "review_owner": "founder",
+      "rationale": "Pillow ImageMath integer division and modulo hardware exception. Pillow 13.0.0 is the latest upstream PyPI release with no patched version available. The advisory affects PIL.ImageMath integer division and modulo evaluation; Facetorch does not import or call ImageMath anywhere in its production codebase.",
+      "mitigations": [
+        "Release contracts reject any Facetorch production-source use of ImageMath while this exception exists.",
+        "Facetorch uses Pillow strictly for standard image decoding and RGB conversion, not expression evaluation.",
+        "The exception is time-bounded and restricted to Pillow 13.0.0 pending an upstream patched release."
+      ],
+      "residual_risk": "Application code calling PIL.ImageMath directly in the same environment would still invoke Pillow 13.0.0 until upstream ships a patched version.",
+      "upstream_constraint": "Scoped exception for pillow 13.0.0 in torch-2.7-cpu (unused_optional_module).",
+      "removal_condition": "Remove and upgrade all 17 lockfiles as soon as Pillow publishes a patched release addressing CVE-2026-137940.",
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
+    },
+    {
+      "vulnerability_id": "CVE-2026-137940",
+      "aliases": [
+        "GHSA-rr9w-vmjp-9cg9"
+      ],
+      "package": "pillow",
+      "versions": [
+        "13.0.0"
+      ],
+      "profiles": [
+        "torch-2.8-cpu"
+      ],
+      "status": "approved",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
+      "review_owner": "founder",
+      "rationale": "Pillow ImageMath integer division and modulo hardware exception. Pillow 13.0.0 is the latest upstream PyPI release with no patched version available. The advisory affects PIL.ImageMath integer division and modulo evaluation; Facetorch does not import or call ImageMath anywhere in its production codebase.",
+      "mitigations": [
+        "Release contracts reject any Facetorch production-source use of ImageMath while this exception exists.",
+        "Facetorch uses Pillow strictly for standard image decoding and RGB conversion, not expression evaluation.",
+        "The exception is time-bounded and restricted to Pillow 13.0.0 pending an upstream patched release."
+      ],
+      "residual_risk": "Application code calling PIL.ImageMath directly in the same environment would still invoke Pillow 13.0.0 until upstream ships a patched version.",
+      "upstream_constraint": "Scoped exception for pillow 13.0.0 in torch-2.8-cpu (unused_optional_module).",
+      "removal_condition": "Remove and upgrade all 17 lockfiles as soon as Pillow publishes a patched release addressing CVE-2026-137940.",
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
+    },
+    {
+      "vulnerability_id": "CVE-2026-137940",
+      "aliases": [
+        "GHSA-rr9w-vmjp-9cg9"
+      ],
+      "package": "pillow",
+      "versions": [
+        "13.0.0"
+      ],
+      "profiles": [
+        "torch-2.9-cpu"
+      ],
+      "status": "approved",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
+      "review_owner": "founder",
+      "rationale": "Pillow ImageMath integer division and modulo hardware exception. Pillow 13.0.0 is the latest upstream PyPI release with no patched version available. The advisory affects PIL.ImageMath integer division and modulo evaluation; Facetorch does not import or call ImageMath anywhere in its production codebase.",
+      "mitigations": [
+        "Release contracts reject any Facetorch production-source use of ImageMath while this exception exists.",
+        "Facetorch uses Pillow strictly for standard image decoding and RGB conversion, not expression evaluation.",
+        "The exception is time-bounded and restricted to Pillow 13.0.0 pending an upstream patched release."
+      ],
+      "residual_risk": "Application code calling PIL.ImageMath directly in the same environment would still invoke Pillow 13.0.0 until upstream ships a patched version.",
+      "upstream_constraint": "Scoped exception for pillow 13.0.0 in torch-2.9-cpu (unused_optional_module).",
+      "removal_condition": "Remove and upgrade all 17 lockfiles as soon as Pillow publishes a patched release addressing CVE-2026-137940.",
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
+    },
+    {
+      "vulnerability_id": "CVE-2026-137940",
+      "aliases": [
+        "GHSA-rr9w-vmjp-9cg9"
+      ],
+      "package": "pillow",
+      "versions": [
+        "13.0.0"
+      ],
+      "profiles": [
+        "torch-2.10-cpu"
+      ],
+      "status": "approved",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
+      "review_owner": "founder",
+      "rationale": "Pillow ImageMath integer division and modulo hardware exception. Pillow 13.0.0 is the latest upstream PyPI release with no patched version available. The advisory affects PIL.ImageMath integer division and modulo evaluation; Facetorch does not import or call ImageMath anywhere in its production codebase.",
+      "mitigations": [
+        "Release contracts reject any Facetorch production-source use of ImageMath while this exception exists.",
+        "Facetorch uses Pillow strictly for standard image decoding and RGB conversion, not expression evaluation.",
+        "The exception is time-bounded and restricted to Pillow 13.0.0 pending an upstream patched release."
+      ],
+      "residual_risk": "Application code calling PIL.ImageMath directly in the same environment would still invoke Pillow 13.0.0 until upstream ships a patched version.",
+      "upstream_constraint": "Scoped exception for pillow 13.0.0 in torch-2.10-cpu (unused_optional_module).",
+      "removal_condition": "Remove and upgrade all 17 lockfiles as soon as Pillow publishes a patched release addressing CVE-2026-137940.",
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
+    },
+    {
+      "vulnerability_id": "CVE-2026-137940",
+      "aliases": [
+        "GHSA-rr9w-vmjp-9cg9"
+      ],
+      "package": "pillow",
+      "versions": [
+        "13.0.0"
+      ],
+      "profiles": [
+        "torch-2.11-cpu"
+      ],
+      "status": "approved",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
+      "review_owner": "founder",
+      "rationale": "Pillow ImageMath integer division and modulo hardware exception. Pillow 13.0.0 is the latest upstream PyPI release with no patched version available. The advisory affects PIL.ImageMath integer division and modulo evaluation; Facetorch does not import or call ImageMath anywhere in its production codebase.",
+      "mitigations": [
+        "Release contracts reject any Facetorch production-source use of ImageMath while this exception exists.",
+        "Facetorch uses Pillow strictly for standard image decoding and RGB conversion, not expression evaluation.",
+        "The exception is time-bounded and restricted to Pillow 13.0.0 pending an upstream patched release."
+      ],
+      "residual_risk": "Application code calling PIL.ImageMath directly in the same environment would still invoke Pillow 13.0.0 until upstream ships a patched version.",
+      "upstream_constraint": "Scoped exception for pillow 13.0.0 in torch-2.11-cpu (unused_optional_module).",
+      "removal_condition": "Remove and upgrade all 17 lockfiles as soon as Pillow publishes a patched release addressing CVE-2026-137940.",
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
+    },
+    {
+      "vulnerability_id": "CVE-2026-137940",
+      "aliases": [
+        "GHSA-rr9w-vmjp-9cg9"
+      ],
+      "package": "pillow",
+      "versions": [
+        "13.0.0"
+      ],
+      "profiles": [
+        "torch-2.12-cpu"
+      ],
+      "status": "approved",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
+      "review_owner": "founder",
+      "rationale": "Pillow ImageMath integer division and modulo hardware exception. Pillow 13.0.0 is the latest upstream PyPI release with no patched version available. The advisory affects PIL.ImageMath integer division and modulo evaluation; Facetorch does not import or call ImageMath anywhere in its production codebase.",
+      "mitigations": [
+        "Release contracts reject any Facetorch production-source use of ImageMath while this exception exists.",
+        "Facetorch uses Pillow strictly for standard image decoding and RGB conversion, not expression evaluation.",
+        "The exception is time-bounded and restricted to Pillow 13.0.0 pending an upstream patched release."
+      ],
+      "residual_risk": "Application code calling PIL.ImageMath directly in the same environment would still invoke Pillow 13.0.0 until upstream ships a patched version.",
+      "upstream_constraint": "Scoped exception for pillow 13.0.0 in torch-2.12-cpu (unused_optional_module).",
+      "removal_condition": "Remove and upgrade all 17 lockfiles as soon as Pillow publishes a patched release addressing CVE-2026-137940.",
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
+    },
+    {
+      "vulnerability_id": "CVE-2026-137940",
+      "aliases": [
+        "GHSA-rr9w-vmjp-9cg9"
+      ],
+      "package": "pillow",
+      "versions": [
+        "13.0.0"
+      ],
+      "profiles": [
+        "torch-2.13-cpu"
+      ],
+      "status": "approved",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
+      "review_owner": "founder",
+      "rationale": "Pillow ImageMath integer division and modulo hardware exception. Pillow 13.0.0 is the latest upstream PyPI release with no patched version available. The advisory affects PIL.ImageMath integer division and modulo evaluation; Facetorch does not import or call ImageMath anywhere in its production codebase.",
+      "mitigations": [
+        "Release contracts reject any Facetorch production-source use of ImageMath while this exception exists.",
+        "Facetorch uses Pillow strictly for standard image decoding and RGB conversion, not expression evaluation.",
+        "The exception is time-bounded and restricted to Pillow 13.0.0 pending an upstream patched release."
+      ],
+      "residual_risk": "Application code calling PIL.ImageMath directly in the same environment would still invoke Pillow 13.0.0 until upstream ships a patched version.",
+      "upstream_constraint": "Scoped exception for pillow 13.0.0 in torch-2.13-cpu (unused_optional_module).",
+      "removal_condition": "Remove and upgrade all 17 lockfiles as soon as Pillow publishes a patched release addressing CVE-2026-137940.",
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
+    },
+    {
+      "vulnerability_id": "CVE-2026-137940",
+      "aliases": [
+        "GHSA-rr9w-vmjp-9cg9"
+      ],
+      "package": "pillow",
+      "versions": [
+        "13.0.0"
+      ],
+      "profiles": [
+        "torch-2.6-cu124"
+      ],
+      "status": "approved",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
+      "review_owner": "founder",
+      "rationale": "Pillow ImageMath integer division and modulo hardware exception. Pillow 13.0.0 is the latest upstream PyPI release with no patched version available. The advisory affects PIL.ImageMath integer division and modulo evaluation; Facetorch does not import or call ImageMath anywhere in its production codebase.",
+      "mitigations": [
+        "Release contracts reject any Facetorch production-source use of ImageMath while this exception exists.",
+        "Facetorch uses Pillow strictly for standard image decoding and RGB conversion, not expression evaluation.",
+        "The exception is time-bounded and restricted to Pillow 13.0.0 pending an upstream patched release."
+      ],
+      "residual_risk": "Application code calling PIL.ImageMath directly in the same environment would still invoke Pillow 13.0.0 until upstream ships a patched version.",
+      "upstream_constraint": "Scoped exception for pillow 13.0.0 in torch-2.6-cu124 (unused_optional_module).",
+      "removal_condition": "Remove and upgrade all 17 lockfiles as soon as Pillow publishes a patched release addressing CVE-2026-137940.",
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
+    },
+    {
+      "vulnerability_id": "CVE-2026-137940",
+      "aliases": [
+        "GHSA-rr9w-vmjp-9cg9"
+      ],
+      "package": "pillow",
+      "versions": [
+        "13.0.0"
+      ],
+      "profiles": [
+        "torch-2.7-cu126"
+      ],
+      "status": "approved",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
+      "review_owner": "founder",
+      "rationale": "Pillow ImageMath integer division and modulo hardware exception. Pillow 13.0.0 is the latest upstream PyPI release with no patched version available. The advisory affects PIL.ImageMath integer division and modulo evaluation; Facetorch does not import or call ImageMath anywhere in its production codebase.",
+      "mitigations": [
+        "Release contracts reject any Facetorch production-source use of ImageMath while this exception exists.",
+        "Facetorch uses Pillow strictly for standard image decoding and RGB conversion, not expression evaluation.",
+        "The exception is time-bounded and restricted to Pillow 13.0.0 pending an upstream patched release."
+      ],
+      "residual_risk": "Application code calling PIL.ImageMath directly in the same environment would still invoke Pillow 13.0.0 until upstream ships a patched version.",
+      "upstream_constraint": "Scoped exception for pillow 13.0.0 in torch-2.7-cu126 (unused_optional_module).",
+      "removal_condition": "Remove and upgrade all 17 lockfiles as soon as Pillow publishes a patched release addressing CVE-2026-137940.",
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
+    },
+    {
+      "vulnerability_id": "CVE-2026-137940",
+      "aliases": [
+        "GHSA-rr9w-vmjp-9cg9"
+      ],
+      "package": "pillow",
+      "versions": [
+        "13.0.0"
+      ],
+      "profiles": [
+        "torch-2.8-cu126"
+      ],
+      "status": "approved",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
+      "review_owner": "founder",
+      "rationale": "Pillow ImageMath integer division and modulo hardware exception. Pillow 13.0.0 is the latest upstream PyPI release with no patched version available. The advisory affects PIL.ImageMath integer division and modulo evaluation; Facetorch does not import or call ImageMath anywhere in its production codebase.",
+      "mitigations": [
+        "Release contracts reject any Facetorch production-source use of ImageMath while this exception exists.",
+        "Facetorch uses Pillow strictly for standard image decoding and RGB conversion, not expression evaluation.",
+        "The exception is time-bounded and restricted to Pillow 13.0.0 pending an upstream patched release."
+      ],
+      "residual_risk": "Application code calling PIL.ImageMath directly in the same environment would still invoke Pillow 13.0.0 until upstream ships a patched version.",
+      "upstream_constraint": "Scoped exception for pillow 13.0.0 in torch-2.8-cu126 (unused_optional_module).",
+      "removal_condition": "Remove and upgrade all 17 lockfiles as soon as Pillow publishes a patched release addressing CVE-2026-137940.",
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
+    },
+    {
+      "vulnerability_id": "CVE-2026-137940",
+      "aliases": [
+        "GHSA-rr9w-vmjp-9cg9"
+      ],
+      "package": "pillow",
+      "versions": [
+        "13.0.0"
+      ],
+      "profiles": [
+        "torch-2.9-cu130"
+      ],
+      "status": "approved",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
+      "review_owner": "founder",
+      "rationale": "Pillow ImageMath integer division and modulo hardware exception. Pillow 13.0.0 is the latest upstream PyPI release with no patched version available. The advisory affects PIL.ImageMath integer division and modulo evaluation; Facetorch does not import or call ImageMath anywhere in its production codebase.",
+      "mitigations": [
+        "Release contracts reject any Facetorch production-source use of ImageMath while this exception exists.",
+        "Facetorch uses Pillow strictly for standard image decoding and RGB conversion, not expression evaluation.",
+        "The exception is time-bounded and restricted to Pillow 13.0.0 pending an upstream patched release."
+      ],
+      "residual_risk": "Application code calling PIL.ImageMath directly in the same environment would still invoke Pillow 13.0.0 until upstream ships a patched version.",
+      "upstream_constraint": "Scoped exception for pillow 13.0.0 in torch-2.9-cu130 (unused_optional_module).",
+      "removal_condition": "Remove and upgrade all 17 lockfiles as soon as Pillow publishes a patched release addressing CVE-2026-137940.",
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
+    },
+    {
+      "vulnerability_id": "CVE-2026-137940",
+      "aliases": [
+        "GHSA-rr9w-vmjp-9cg9"
+      ],
+      "package": "pillow",
+      "versions": [
+        "13.0.0"
+      ],
+      "profiles": [
+        "torch-2.10-cu130"
+      ],
+      "status": "approved",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
+      "review_owner": "founder",
+      "rationale": "Pillow ImageMath integer division and modulo hardware exception. Pillow 13.0.0 is the latest upstream PyPI release with no patched version available. The advisory affects PIL.ImageMath integer division and modulo evaluation; Facetorch does not import or call ImageMath anywhere in its production codebase.",
+      "mitigations": [
+        "Release contracts reject any Facetorch production-source use of ImageMath while this exception exists.",
+        "Facetorch uses Pillow strictly for standard image decoding and RGB conversion, not expression evaluation.",
+        "The exception is time-bounded and restricted to Pillow 13.0.0 pending an upstream patched release."
+      ],
+      "residual_risk": "Application code calling PIL.ImageMath directly in the same environment would still invoke Pillow 13.0.0 until upstream ships a patched version.",
+      "upstream_constraint": "Scoped exception for pillow 13.0.0 in torch-2.10-cu130 (unused_optional_module).",
+      "removal_condition": "Remove and upgrade all 17 lockfiles as soon as Pillow publishes a patched release addressing CVE-2026-137940.",
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
+    },
+    {
+      "vulnerability_id": "CVE-2026-137940",
+      "aliases": [
+        "GHSA-rr9w-vmjp-9cg9"
+      ],
+      "package": "pillow",
+      "versions": [
+        "13.0.0"
+      ],
+      "profiles": [
+        "torch-2.11-cu130"
+      ],
+      "status": "approved",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
+      "review_owner": "founder",
+      "rationale": "Pillow ImageMath integer division and modulo hardware exception. Pillow 13.0.0 is the latest upstream PyPI release with no patched version available. The advisory affects PIL.ImageMath integer division and modulo evaluation; Facetorch does not import or call ImageMath anywhere in its production codebase.",
+      "mitigations": [
+        "Release contracts reject any Facetorch production-source use of ImageMath while this exception exists.",
+        "Facetorch uses Pillow strictly for standard image decoding and RGB conversion, not expression evaluation.",
+        "The exception is time-bounded and restricted to Pillow 13.0.0 pending an upstream patched release."
+      ],
+      "residual_risk": "Application code calling PIL.ImageMath directly in the same environment would still invoke Pillow 13.0.0 until upstream ships a patched version.",
+      "upstream_constraint": "Scoped exception for pillow 13.0.0 in torch-2.11-cu130 (unused_optional_module).",
+      "removal_condition": "Remove and upgrade all 17 lockfiles as soon as Pillow publishes a patched release addressing CVE-2026-137940.",
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
+    },
+    {
+      "vulnerability_id": "CVE-2026-137940",
+      "aliases": [
+        "GHSA-rr9w-vmjp-9cg9"
+      ],
+      "package": "pillow",
+      "versions": [
+        "13.0.0"
+      ],
+      "profiles": [
+        "torch-2.12-cu130"
+      ],
+      "status": "approved",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
+      "review_owner": "founder",
+      "rationale": "Pillow ImageMath integer division and modulo hardware exception. Pillow 13.0.0 is the latest upstream PyPI release with no patched version available. The advisory affects PIL.ImageMath integer division and modulo evaluation; Facetorch does not import or call ImageMath anywhere in its production codebase.",
+      "mitigations": [
+        "Release contracts reject any Facetorch production-source use of ImageMath while this exception exists.",
+        "Facetorch uses Pillow strictly for standard image decoding and RGB conversion, not expression evaluation.",
+        "The exception is time-bounded and restricted to Pillow 13.0.0 pending an upstream patched release."
+      ],
+      "residual_risk": "Application code calling PIL.ImageMath directly in the same environment would still invoke Pillow 13.0.0 until upstream ships a patched version.",
+      "upstream_constraint": "Scoped exception for pillow 13.0.0 in torch-2.12-cu130 (unused_optional_module).",
+      "removal_condition": "Remove and upgrade all 17 lockfiles as soon as Pillow publishes a patched release addressing CVE-2026-137940.",
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
+    },
+    {
+      "vulnerability_id": "CVE-2026-137940",
+      "aliases": [
+        "GHSA-rr9w-vmjp-9cg9"
+      ],
+      "package": "pillow",
+      "versions": [
+        "13.0.0"
+      ],
+      "profiles": [
+        "torch-2.13-cu130"
+      ],
+      "status": "approved",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
+      "review_owner": "founder",
+      "rationale": "Pillow ImageMath integer division and modulo hardware exception. Pillow 13.0.0 is the latest upstream PyPI release with no patched version available. The advisory affects PIL.ImageMath integer division and modulo evaluation; Facetorch does not import or call ImageMath anywhere in its production codebase.",
+      "mitigations": [
+        "Release contracts reject any Facetorch production-source use of ImageMath while this exception exists.",
+        "Facetorch uses Pillow strictly for standard image decoding and RGB conversion, not expression evaluation.",
+        "The exception is time-bounded and restricted to Pillow 13.0.0 pending an upstream patched release."
+      ],
+      "residual_risk": "Application code calling PIL.ImageMath directly in the same environment would still invoke Pillow 13.0.0 until upstream ships a patched version.",
+      "upstream_constraint": "Scoped exception for pillow 13.0.0 in torch-2.13-cu130 (unused_optional_module).",
+      "removal_condition": "Remove and upgrade all 17 lockfiles as soon as Pillow publishes a patched release addressing CVE-2026-137940.",
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
+    },
+    {
+      "vulnerability_id": "GHSA-xmj3-9gf7-h52w",
+      "aliases": [
+        "GHSA-xmj3-9gf7-h52w"
+      ],
+      "package": "setuptools",
+      "versions": [
+        "81.0.0"
+      ],
+      "profiles": [
+        "root"
+      ],
+      "status": "approved",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
+      "review_owner": "founder",
+      "rationale": "setuptools Windows path escape via namespace_packages.txt during legacy wheel installation. Torch 2.11.0 and 2.12.1 metadata pin setuptools<82, pinning these five profiles to 81.0.0 while all twelve other profiles and the isolated build backend run patched setuptools 84.2.1. The low-severity advisory affects Windows legacy wheel installation via namespace_packages.txt; Facetorch's official platform and release targets are Linux x86-64.",
+      "mitigations": [
+        "Facetorch builds distributions with an isolated patched setuptools==84.2.1 build backend.",
+        "All twelve non-constrained dependency profiles are upgraded to patched setuptools 84.2.1.",
+        "Official release and runtime targets are Linux x86-64; runtime inference does not install legacy wheels."
+      ],
+      "residual_risk": "Experimental Windows installations manually installing untrusted legacy wheels in a Torch 2.11/2.12 environment remain exposed.",
+      "upstream_constraint": "Scoped exception for setuptools 81.0.0 in root (platform_and_packaging_path).",
+      "removal_condition": "Remove when validated Torch 2.11 and 2.12 patches no longer require setuptools<82, or when those runtime lines are retired.",
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
+    },
+    {
+      "vulnerability_id": "GHSA-xmj3-9gf7-h52w",
+      "aliases": [
+        "GHSA-xmj3-9gf7-h52w"
+      ],
+      "package": "setuptools",
+      "versions": [
+        "81.0.0"
+      ],
+      "profiles": [
+        "torch-2.11-cpu"
+      ],
+      "status": "approved",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
+      "review_owner": "founder",
+      "rationale": "setuptools Windows path escape via namespace_packages.txt during legacy wheel installation. Torch 2.11.0 and 2.12.1 metadata pin setuptools<82, pinning these five profiles to 81.0.0 while all twelve other profiles and the isolated build backend run patched setuptools 84.2.1. The low-severity advisory affects Windows legacy wheel installation via namespace_packages.txt; Facetorch's official platform and release targets are Linux x86-64.",
+      "mitigations": [
+        "Facetorch builds distributions with an isolated patched setuptools==84.2.1 build backend.",
+        "All twelve non-constrained dependency profiles are upgraded to patched setuptools 84.2.1.",
+        "Official release and runtime targets are Linux x86-64; runtime inference does not install legacy wheels."
+      ],
+      "residual_risk": "Experimental Windows installations manually installing untrusted legacy wheels in a Torch 2.11/2.12 environment remain exposed.",
+      "upstream_constraint": "Scoped exception for setuptools 81.0.0 in torch-2.11-cpu (platform_and_packaging_path).",
+      "removal_condition": "Remove when validated Torch 2.11 and 2.12 patches no longer require setuptools<82, or when those runtime lines are retired.",
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
+    },
+    {
+      "vulnerability_id": "GHSA-xmj3-9gf7-h52w",
+      "aliases": [
+        "GHSA-xmj3-9gf7-h52w"
+      ],
+      "package": "setuptools",
+      "versions": [
+        "81.0.0"
+      ],
+      "profiles": [
+        "torch-2.11-cu130"
+      ],
+      "status": "approved",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
+      "review_owner": "founder",
+      "rationale": "setuptools Windows path escape via namespace_packages.txt during legacy wheel installation. Torch 2.11.0 and 2.12.1 metadata pin setuptools<82, pinning these five profiles to 81.0.0 while all twelve other profiles and the isolated build backend run patched setuptools 84.2.1. The low-severity advisory affects Windows legacy wheel installation via namespace_packages.txt; Facetorch's official platform and release targets are Linux x86-64.",
+      "mitigations": [
+        "Facetorch builds distributions with an isolated patched setuptools==84.2.1 build backend.",
+        "All twelve non-constrained dependency profiles are upgraded to patched setuptools 84.2.1.",
+        "Official release and runtime targets are Linux x86-64; runtime inference does not install legacy wheels."
+      ],
+      "residual_risk": "Experimental Windows installations manually installing untrusted legacy wheels in a Torch 2.11/2.12 environment remain exposed.",
+      "upstream_constraint": "Scoped exception for setuptools 81.0.0 in torch-2.11-cu130 (platform_and_packaging_path).",
+      "removal_condition": "Remove when validated Torch 2.11 and 2.12 patches no longer require setuptools<82, or when those runtime lines are retired.",
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
+    },
+    {
+      "vulnerability_id": "GHSA-xmj3-9gf7-h52w",
+      "aliases": [
+        "GHSA-xmj3-9gf7-h52w"
+      ],
+      "package": "setuptools",
+      "versions": [
+        "81.0.0"
+      ],
+      "profiles": [
+        "torch-2.12-cpu"
+      ],
+      "status": "approved",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
+      "review_owner": "founder",
+      "rationale": "setuptools Windows path escape via namespace_packages.txt during legacy wheel installation. Torch 2.11.0 and 2.12.1 metadata pin setuptools<82, pinning these five profiles to 81.0.0 while all twelve other profiles and the isolated build backend run patched setuptools 84.2.1. The low-severity advisory affects Windows legacy wheel installation via namespace_packages.txt; Facetorch's official platform and release targets are Linux x86-64.",
+      "mitigations": [
+        "Facetorch builds distributions with an isolated patched setuptools==84.2.1 build backend.",
+        "All twelve non-constrained dependency profiles are upgraded to patched setuptools 84.2.1.",
+        "Official release and runtime targets are Linux x86-64; runtime inference does not install legacy wheels."
+      ],
+      "residual_risk": "Experimental Windows installations manually installing untrusted legacy wheels in a Torch 2.11/2.12 environment remain exposed.",
+      "upstream_constraint": "Scoped exception for setuptools 81.0.0 in torch-2.12-cpu (platform_and_packaging_path).",
+      "removal_condition": "Remove when validated Torch 2.11 and 2.12 patches no longer require setuptools<82, or when those runtime lines are retired.",
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
+    },
+    {
+      "vulnerability_id": "GHSA-xmj3-9gf7-h52w",
+      "aliases": [
+        "GHSA-xmj3-9gf7-h52w"
+      ],
+      "package": "setuptools",
+      "versions": [
+        "81.0.0"
+      ],
+      "profiles": [
+        "torch-2.12-cu130"
+      ],
+      "status": "approved",
+      "approved_on": "2026-12-31",
+      "expires_on": "2027-03-31",
+      "review_owner": "founder",
+      "rationale": "setuptools Windows path escape via namespace_packages.txt during legacy wheel installation. Torch 2.11.0 and 2.12.1 metadata pin setuptools<82, pinning these five profiles to 81.0.0 while all twelve other profiles and the isolated build backend run patched setuptools 84.2.1. The low-severity advisory affects Windows legacy wheel installation via namespace_packages.txt; Facetorch's official platform and release targets are Linux x86-64.",
+      "mitigations": [
+        "Facetorch builds distributions with an isolated patched setuptools==84.2.1 build backend.",
+        "All twelve non-constrained dependency profiles are upgraded to patched setuptools 84.2.1.",
+        "Official release and runtime targets are Linux x86-64; runtime inference does not install legacy wheels."
+      ],
+      "residual_risk": "Experimental Windows installations manually installing untrusted legacy wheels in a Torch 2.11/2.12 environment remain exposed.",
+      "upstream_constraint": "Scoped exception for setuptools 81.0.0 in torch-2.12-cu130 (platform_and_packaging_path).",
+      "removal_condition": "Remove when validated Torch 2.11 and 2.12 patches no longer require setuptools<82, or when those runtime lines are retired.",
+      "approval_ref": "security/v1-advisory-approval-2026-12-31.json"
     }
   ]
 }
