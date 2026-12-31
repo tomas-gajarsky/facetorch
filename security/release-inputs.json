@@ -17,15 +17,15 @@
   "github_actions": {
     "actions/attest-build-provenance": "4d101475d8b20a2381f78447822ac1eab6504dd8",
     "actions/checkout": "3d3c42e5aac5ba805825da76410c181273ba90b1",
-    "actions/dependency-review-action": "a1d282b36b6f3519aa1f3fc636f609c47dddb294",
-    "actions/download-artifact": "3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c",
-    "actions/setup-python": "5fda3b95a4ea91299a34e894583c3862153e4b97",
-    "actions/upload-artifact": "043fb46d1a93c77aae656e7c1c64a875d1fc6a0a",
-    "anchore/sbom-action": "aa80c8c5bd439a416a62804f2151ab38c671a638",
-    "conda-incubator/setup-miniconda": "8ee1f361103df19b6f8c8655fd3967a8ecb162d5",
-    "docker/setup-buildx-action": "37fe631027851001ddb9b187196cc803df7f5f0e",
+    "actions/dependency-review-action": "bbc44d14a204704ccc493733616cd1e93a0321ec",
+    "actions/download-artifact": "9000827ccba6bdab643e8b6fd33ac0654aef8333",
+    "actions/setup-python": "6d4fd22b20465ccc0f7354476588e8df7c9ca0e0",
+    "actions/upload-artifact": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
+    "anchore/sbom-action": "dfcb83b97731532d72be422cbc51ee64adb6fd56",
+    "conda-incubator/setup-miniconda": "be893c923ea9cf1cf7cd510fbdde27c7e18cbdcb",
+    "docker/setup-buildx-action": "f87e5991a6d7451dcb8d9637bfbc97413f497069",
     "gitleaks/gitleaks-action": "e0c47f4f8be36e29cdc102c57e68cb5cbf0e8d1e",
-    "pypa/gh-action-pypi-publish": "dc37677b2e1c63e2034f94d8a5b11f265b73ba33"
+    "pypa/gh-action-pypi-publish": "7245906fb61fa33a13554f9d5fb856fe61758086"
   },
   "container_inputs": {
     "ghcr.io/astral-sh/uv:0.9.14/linux-amd64": "sha256:ad3f022815822ee5124d1e3d77169ba4420ed8906815ecb486164a48fdba360b",
