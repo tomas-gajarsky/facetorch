@@ -859,6 +859,139 @@ def test_existing_program_validation_works_without_exporter_apis(
 
 
 @pytest.mark.release_blocker
+def test_rerun_into_same_output_directory_replaces_failure_bundle_consistently(
+    tmp_path, monkeypatch
+):
+    class _LargeOffset(torch.nn.Module):
+        def forward(self, x):
+            return x + 5.0
+
+    reference_path = tmp_path / "reference.pt"
+    torch.jit.script(_Identity()).save(str(reference_path))
+    spec = {
+        **_spec(),
+        "repo_id": "owner/test-model",
+        "validation_reference": {
+            "kind": "torchscript",
+            "source": str(reference_path),
+            "sha256": hashlib.sha256(reference_path.read_bytes()).hexdigest(),
+            "device": "cpu",
+        },
+    }
+    artifact_root = tmp_path / "artifacts"
+    artifact = artifact_root / spec["id"] / "model-torch2.11.pt2"
+    artifact.parent.mkdir(parents=True)
+    reports_root = tmp_path / "reports"
+
+    # First failing run writes bundle for _Offset (+1.0).
+    torch.export.save(
+        torch.export.export(_Offset(), (torch.ones(1, 3, 8, 8),)),
+        str(artifact),
+    )
+    summary1, failures1 = _run_for_specs(
+        specs=[spec],
+        mode="validate",
+        repo_root=Path.cwd(),
+        cohort="2.11",
+        out_root=reports_root,
+        artifacts_root=artifact_root,
+        upload=False,
+        hf_token_env="UNUSED_TOKEN",
+        batch_sizes=[1],
+        seeds=[0],
+        scales=[1.0],
+        validate_devices=["cpu"],
+    )
+    assert summary1["status"] == "failed" and len(failures1) == 1
+    retained = reports_root / "failure-evidence" / spec["id"]
+    first_case = torch.load(retained / "case.pt", weights_only=True)
+    first_meta_path = next(retained.glob("*.meta.json"))
+    first_meta = json.loads(first_meta_path.read_text())
+    assert first_meta["validation"]["failure_evidence"]["status"] == "retained"
+
+    # Second failing run into the SAME out_root with a different model (_LargeOffset)
+    # must replace case.pt, model bytes, and metadata together so they stay replayable.
+    torch.export.save(
+        torch.export.export(_LargeOffset(), (torch.ones(1, 3, 8, 8),)),
+        str(artifact),
+    )
+    second_bytes = artifact.read_bytes()
+    summary2, failures2 = _run_for_specs(
+        specs=[spec],
+        mode="validate",
+        repo_root=Path.cwd(),
+        cohort="2.11",
+        out_root=reports_root,
+        artifacts_root=artifact_root,
+        upload=False,
+        hf_token_env="UNUSED_TOKEN",
+        batch_sizes=[1],
+        seeds=[0],
+        scales=[1.0],
+        validate_devices=["cpu"],
+    )
+    assert summary2["status"] == "failed" and len(failures2) == 1
+    assert (retained / artifact.name).read_bytes() == second_bytes
+    second_case = torch.load(retained / "case.pt", weights_only=True)
+    assert not torch.equal(second_case["actual_output"], first_case["actual_output"])
+    restored = torch.export.load(retained / artifact.name).module()
+    assert torch.equal(restored(second_case["input"]), second_case["actual_output"])
+    second_meta = json.loads(first_meta_path.read_text())
+    assert second_meta["validation"]["failure_evidence"]["status"] == "retained"
+    assert second_meta["validation"]["failure_evidence"]["sha256"] == (
+        hashlib.sha256((retained / "case.pt").read_bytes()).hexdigest()
+    )
+
+    # If a later failing run cannot write case.pt, it must not keep the prior run's
+    # stale case.pt paired with the new model bytes.
+    def cannot_write(*_args, **_kwargs):
+        raise OSError("disk full")
+
+    monkeypatch.setattr(exporter, "_write_torch_atomic", cannot_write)
+    summary3, failures3 = _run_for_specs(
+        specs=[spec],
+        mode="validate",
+        repo_root=Path.cwd(),
+        cohort="2.11",
+        out_root=reports_root,
+        artifacts_root=artifact_root,
+        upload=False,
+        hf_token_env="UNUSED_TOKEN",
+        batch_sizes=[1],
+        seeds=[0],
+        scales=[1.0],
+        validate_devices=["cpu"],
+    )
+    assert summary3["status"] == "failed" and len(failures3) == 1
+    assert not (retained / "case.pt").exists()
+    assert (retained / artifact.name).read_bytes() == second_bytes
+    third_meta = json.loads(first_meta_path.read_text())
+    assert third_meta["validation"]["failure_evidence"]["status"] == "error"
+
+    # A subsequent passing run into the same out_root clears stale failure evidence.
+    torch.export.save(
+        torch.export.export(_Identity(), (torch.ones(1, 3, 8, 8),)),
+        str(artifact),
+    )
+    summary4, failures4 = _run_for_specs(
+        specs=[spec],
+        mode="validate",
+        repo_root=Path.cwd(),
+        cohort="2.11",
+        out_root=reports_root,
+        artifacts_root=artifact_root,
+        upload=False,
+        hf_token_env="UNUSED_TOKEN",
+        batch_sizes=[1],
+        seeds=[0],
+        scales=[1.0],
+        validate_devices=["cpu"],
+    )
+    assert summary4["status"] == "ok" and failures4 == []
+    assert not retained.exists()
+
+
+@pytest.mark.release_blocker
 def test_new_export_directories_are_traversable_with_restrictive_umask(
     tmp_path, monkeypatch
 ):
